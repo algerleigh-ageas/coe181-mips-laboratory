@@ -2,7 +2,11 @@
 
 **Source:** [Official Lab 1 manual](../LAB1/COE181.1%20Computer%20Organization%20and%20Architecture%20Laboratory%20-%20Lab%201.pdf). All boxes start unchecked; existing code is not tested. Extra tests are suggested workflow checks, not separate instructor deliverables. No deadline/platform assumed.
 
+**Lab completion status:** NOT DONE (completion not yet verified)
+
 **Progress:** Not assessed | **Last worked on:** ______ | **Blockers:** ______
+
+**Completion rule:** Change the lab completion status to DONE only after all instructor-required tasks and deliverables are completed and verified, including the interview where required. Optional recommendations do not block completion. An unverified lab remains NOT DONE in this tracker even if work exists elsewhere.
 
 ## Preparation
 - [ ] Open [MARS](../Mars4_5.jar); review Edit/Execute, registers, Text/Data segments and Run I/O. Read the [Supplemental Guide](../LAB1/COE181.1%20Computer%20Organization%20and%20Architecture%20Laboratory%20-%20Supplemental%20Guide.pdf) for assembly-to-machine-code context.
