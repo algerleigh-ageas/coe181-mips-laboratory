@@ -1,0 +1,36 @@
+# LAB 6 — Tracing the Datapath: To-do List
+
+**Source:** [Official Lab 6 manual](../LAB6/COE181.1%20Computer%20Organization%20and%20Architecture%20Laboratory%20-%20Lab%206.pdf). All boxes start unchecked; existing code is not tested. Extra tests are suggested workflow checks, not separate instructor deliverables. No deadline/platform assumed.
+
+**Progress:** Not assessed | **Last worked on:** ______ | **Blockers:** ______
+
+## Preparation — no coding required
+- [ ] Study Figures 6.1/6.2: fetch/decode/execute, PC, instruction memory, register file, ALU, data memory and muxes.
+- [ ] Review RegWrite, ALUSrc, MemtoReg, MemRead, MemWrite, ALUOp.
+- [ ] Use initial state $s1=100 (0x00000064), $s2=-10 (0xFFFFFFF6), memory[104]=9999 (0x0000270F).
+## Task 1 — addu $t1,$s1,$s2
+- [ ] Review manual encoding 0x02324821 and opcode,rs,rt,rd,shamt,funct fields.
+- [ ] (1) Register file: both read register numbers and 32-bit read values.
+- [ ] (2) ALU input: ALUSrc and both operands.
+- [ ] (3) ALU operation and 32-bit result.
+- [ ] (4) MemRead/MemWrite and whether memory acts.
+- [ ] (5) MemtoReg, RegWrite, destination register, written value and final $t1.
+## Task 2 — lw $t2,4($s1)
+- [ ] Review opcode,rs,rt,immediate. **Manual discrepancy:** printed code 0x8E320004 does not match stated rt=01010 ($t2). Verify with MARS or instructor rather than silently changing the instruction.
+- [ ] (1) Register file/sign extension: read number/value, 16-bit immediate and 32-bit extension.
+- [ ] (2) ALUSrc and both operands.
+- [ ] (3) ALU operation and calculated 32-bit address.
+- [ ] (4) MemRead/MemWrite and 32-bit value read from memory.
+- [ ] (5) MemtoReg, RegWrite, destination number, written value and final $t2.
+## Architect's Corner
+- [ ] Explain ALU reuse for arithmetic/address calculation and drawbacks of separate address calculator.
+## Required report
+- [ ] Single neatly formatted document with both five-step traces, explicit bus values/control signals, and Architect's Corner paragraph.
+- [ ] No coding or separate interview specified.
+
+## Completion log
+| Date | Completed work / evidence path | Remaining issues |
+|---|---|---|
+| | | |
+
+- [ ] Final review against manual before submission.
