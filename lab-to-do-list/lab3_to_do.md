@@ -2,11 +2,13 @@
 
 **Source:** [Official Lab 3 manual](../LAB3/COE181.1%20Computer%20Organization%20and%20Architecture%20Laboratory%20-%20Lab%203.pdf). All boxes start unchecked; existing code is not tested. Extra tests are suggested workflow checks, not separate instructor deliverables. No deadline/platform assumed.
 
-**Lab completion status:** NOT DONE (completion not yet verified)
+**Lab completion status:** DONE (user-confirmed)
 
-**Progress:** Not assessed | **Last worked on:** ______ | **Blockers:** ______
+**Progress:** Complete (user-confirmed) | **Last worked on:** ______ | **Blockers:** ______
 
-**Completion rule:** Change the lab completion status to DONE only after all instructor-required tasks and deliverables are completed and verified, including the interview where required. Optional recommendations do not block completion. An unverified lab remains NOT DONE in this tracker even if work exists elsewhere.
+**Completion evidence:** The user confirmed overall laboratory completion on 2026-11-29. Individual checklist items have not been independently reviewed; their existing checkboxes are retained.
+
+**Completion rule:** Change the lab completion status to DONE only after all instructor-required tasks and deliverables are completed and verified, including the interview where required. Optional recommendations do not block completion. An unverified lab remains NOT DONE unless the user explicitly confirms completion.
 
 ## Preparation
 - [ ] Review add/sub, overflow, AND/OR/XOR/NOR, SLL/SRL/SRA, shift/add constant multiplication; inspect [LAB3 code](../LAB3/).
