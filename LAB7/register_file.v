@@ -1,4 +1,3 @@
-// Question 1: MIPS general-purpose register file.
 module register_file (
     input clock,
     input write_en,
@@ -9,9 +8,22 @@ module register_file (
     output [31:0] read_data1,
     output [31:0] read_data2
 );
+
     reg [31:0] registers [0:31];
 
-    // TODO Q1: two independent asynchronous read ports.
-    // TODO Q1: write only on the rising edge when enabled.
-    // TODO Q1: register zero must always read zero and ignore writes.
+    // Asynchronous reading
+    assign read_data1 = (read_addr1 == 5'd0)
+                        ? 32'd0
+                        : registers[read_addr1];
+
+    assign read_data2 = (read_addr2 == 5'd0)
+                        ? 32'd0
+                        : registers[read_addr2];
+
+    // Synchronous writing
+    always @(posedge clock) begin
+        if ((write_en == 1'b1) && (write_addr != 5'd0))
+            registers[write_addr] <= write_data;
+    end
+
 endmodule
