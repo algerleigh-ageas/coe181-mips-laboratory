@@ -15,6 +15,16 @@ initial begin
 	forever #10 clock <= ~clock;
 end
 
+initial begin
+    #500;
+    $finish;
+end
+
+initial begin
+    $dumpfile("processor_fetch.vcd");
+    $dumpvars(0, testbench);
+end
+
 //Drop reset after 200 ns
 always begin
 	#200 reset <= 1'b0;

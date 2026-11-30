@@ -1,4 +1,3 @@
-// Question 2: exact top-level module and port names from the Lab 7 manual.
 module processor(
     input clock,
     input reset,
@@ -9,10 +8,103 @@ module processor(
     output serial_rden_out,
     output serial_wren_out
 );
-    // TODO Q2: declare datapath wires and instantiate modules.
-    // Instruction ROM addr_in must connect to PC_next, not PC.
-    // Data memory size_in must be 2'b11 for Lab 7.
-    // Connect serial ports directly to the data memory.
-    // Set all required INIT_PROGRAM parameters to blank.memh.
-    // Control implementation is deferred to Lab 8.
+
+    wire [31:0] instruction;
+    wire [31:0] pc_current;
+    wire [31:0] pc_next;
+    wire [4:0] rs;
+    wire [4:0] rt;
+    wire [4:0] rd;
+    wire reg_dst;
+    wire [15:0] immediate;
+    wire [31:0] extended_immediate;
+
+    assign rs = instruction[25:21];
+    assign rt = instruction[20:16];
+    assign rd = instruction[15:11];
+    assign immediate = instruction[15:0];
+
+    wire [31:0] read_data1;
+    wire [31:0] read_data2;
+    wire [4:0] write_addr;
+    wire [31:0] write_data;
+    wire reg_write;
+
+    wire alu_src;
+    wire [31:0] alu_operand_b;
+
+    wire [5:0] alu_func;
+    wire [31:0] alu_result;
+    wire branch;
+    wire jump;
+
+    sign_extender immediate_extender (
+    .immediate(immediate),
+    .extended(extended_immediate)
+    );
+
+    mux2 #(
+        .WIDTH(5)
+    ) destination_mux (
+        .a(rt),
+        .b(rd),
+        .select(reg_dst),
+        .y(write_addr)
+    );
+
+    mux2 #(
+    .WIDTH(32)
+    ) alu_source_mux (
+        .a(read_data2),
+        .b(extended_immediate),
+        .select(alu_src),
+        .y(alu_operand_b)
+    );
+
+    register_file regfile (
+        .clock(clock),
+        .write_en(reg_write),
+        .read_addr1(rs),
+        .read_addr2(rt),
+        .write_addr(write_addr),
+        .write_data(write_data),
+        .read_data1(read_data1),
+        .read_data2(read_data2)
+    );
+
+        // Program Counter
+
+    pc program_counter (
+        .clock(clock),
+        .reset(reset),
+        .pc_next(pc_next),
+        .pc_current(pc_current)
+    );
+
+    // PC + 4
+    adder pc_adder (
+        .a(pc_current),
+        .b(32'h4),
+        .sum(pc_next)
+    );
+
+    // Instruction Memory
+    inst_rom #(
+        .INIT_PROGRAM("blank.memh")
+    ) instruction_memory (
+        .clock(clock),
+        .reset(reset),
+        .addr_in(pc_next),
+        .data_out(instruction)
+    );
+
+    alu arithmetic_logic_unit (
+    .Func_in(alu_func),
+    .A_in(read_data1),
+    .B_in(alu_operand_b),
+    .O_out(alu_result),
+    .Branch_out(branch),
+    .Jump_out(jump)
+    );
+
 endmodule
