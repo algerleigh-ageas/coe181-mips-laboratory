@@ -4,5 +4,5 @@ module adder (
     input [31:0] b,
     output [31:0] sum
 );
-    // TODO Q2: implement combinational addition.
+    assign sum = a + b;
 endmodule
