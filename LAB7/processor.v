@@ -48,6 +48,9 @@ module processor(
     wire mem_write;
     wire [31:0] memory_read_data;
 
+    // write back signal
+    wire mem_to_reg;
+
     // sign extension
     sign_extender immediate_extender (
     .immediate(immediate),
@@ -143,5 +146,15 @@ module processor(
         .serial_out(serial_out),
         .serial_rden_out(serial_rden_out),
         .serial_wren_out(serial_wren_out)
+    );
+
+    // write back mux
+    mux2 #(
+        .WIDTH(32)
+    ) write_back_mux (
+        .a(alu_result),
+        .b(memory_read_data),
+        .select(mem_to_reg),
+        .y(write_data)
     );
 endmodule
