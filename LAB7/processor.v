@@ -9,6 +9,7 @@ module processor(
     output serial_wren_out
 );
 
+    // datapath wires
     wire [31:0] instruction;
     wire [31:0] pc_current;
     wire [31:0] pc_next;
@@ -19,30 +20,36 @@ module processor(
     wire [15:0] immediate;
     wire [31:0] extended_immediate;
 
+    // instruction fields
     assign rs = instruction[25:21];
     assign rt = instruction[20:16];
     assign rd = instruction[15:11];
     assign immediate = instruction[15:0];
 
+    // register signals
     wire [31:0] read_data1;
     wire [31:0] read_data2;
     wire [4:0] write_addr;
     wire [31:0] write_data;
     wire reg_write;
 
+    // operand selection
     wire alu_src;
     wire [31:0] alu_operand_b;
 
+    // alu signals
     wire [5:0] alu_func;
     wire [31:0] alu_result;
     wire branch;
     wire jump;
 
+    // sign extension
     sign_extender immediate_extender (
     .immediate(immediate),
     .extended(extended_immediate)
     );
 
+    // destination mux
     mux2 #(
         .WIDTH(5)
     ) destination_mux (
@@ -52,6 +59,7 @@ module processor(
         .y(write_addr)
     );
 
+    // alu source mux
     mux2 #(
     .WIDTH(32)
     ) alu_source_mux (
@@ -61,6 +69,7 @@ module processor(
         .y(alu_operand_b)
     );
 
+    // register file
     register_file regfile (
         .clock(clock),
         .write_en(reg_write),
@@ -72,8 +81,7 @@ module processor(
         .read_data2(read_data2)
     );
 
-        // Program Counter
-
+    // program counter
     pc program_counter (
         .clock(clock),
         .reset(reset),
@@ -81,14 +89,14 @@ module processor(
         .pc_current(pc_current)
     );
 
-    // PC + 4
+    // next address
     adder pc_adder (
         .a(pc_current),
         .b(32'h4),
         .sum(pc_next)
     );
 
-    // Instruction Memory
+    // instruction memory
     inst_rom #(
         .INIT_PROGRAM("blank.memh")
     ) instruction_memory (
@@ -98,6 +106,7 @@ module processor(
         .data_out(instruction)
     );
 
+    // alu operations
     alu arithmetic_logic_unit (
     .Func_in(alu_func),
     .A_in(read_data1),
