@@ -1,0 +1,4 @@
+# Local simulation artifacts
+*.out
+*.vcd
+*.vvp
