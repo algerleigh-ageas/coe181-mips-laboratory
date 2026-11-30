@@ -43,6 +43,11 @@ module processor(
     wire branch;
     wire jump;
 
+    // memory signals
+    wire mem_read;
+    wire mem_write;
+    wire [31:0] memory_read_data;
+
     // sign extension
     sign_extender immediate_extender (
     .immediate(immediate),
@@ -116,4 +121,27 @@ module processor(
     .Jump_out(jump)
     );
 
+    // data memory
+// data memory
+    data_memory #(
+        .INIT_PROGRAM0("blank.memh"),
+        .INIT_PROGRAM1("blank.memh"),
+        .INIT_PROGRAM2("blank.memh"),
+        .INIT_PROGRAM3("blank.memh")
+    ) data_mem (
+        .clock(clock),
+        .reset(reset),
+        .addr_in(alu_result),
+        .writedata_in(read_data2),
+        .re_in(mem_read),
+        .we_in(mem_write),
+        .size_in(2'b11),
+        .readdata_out(memory_read_data),
+        .serial_in(serial_in),
+        .serial_ready_in(serial_ready_in),
+        .serial_valid_in(serial_valid_in),
+        .serial_out(serial_out),
+        .serial_rden_out(serial_rden_out),
+        .serial_wren_out(serial_wren_out)
+    );
 endmodule
