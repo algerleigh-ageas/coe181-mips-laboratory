@@ -7,5 +7,5 @@ module mux2 #(
     input select,
     output [WIDTH-1:0] y
 );
-    // TODO Q2: select one of the two inputs.
+    assign y = select ? b : a;
 endmodule
