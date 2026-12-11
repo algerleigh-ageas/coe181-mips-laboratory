@@ -1,3 +1,5 @@
+`timescale 1ns/1ps
+
 module processor(
     input clock,
     input reset,
@@ -53,8 +55,8 @@ module processor(
 
     // sign extension
     sign_extender immediate_extender (
-    .immediate(immediate),
-    .extended(extended_immediate)
+        .immediate(immediate),
+        .extended(extended_immediate)
     );
 
     // destination mux
@@ -69,7 +71,7 @@ module processor(
 
     // alu source mux
     mux2 #(
-    .WIDTH(32)
+        .WIDTH(32)
     ) alu_source_mux (
         .a(read_data2),
         .b(extended_immediate),
@@ -90,7 +92,9 @@ module processor(
     );
 
     // program counter
-    pc program_counter (
+    pc #(
+        .RESET_VALUE(32'h003FFFFC)
+    ) program_counter (
         .clock(clock),
         .reset(reset),
         .pc_next(pc_next),
@@ -106,7 +110,7 @@ module processor(
 
     // instruction memory
     inst_rom #(
-        .INIT_PROGRAM("blank.memh")
+        .INIT_PROGRAM("benchmarks/lab7-test/lab7-test.inst_rom.memh")
     ) instruction_memory (
         .clock(clock),
         .reset(reset),
@@ -116,20 +120,20 @@ module processor(
 
     // alu operations
     alu arithmetic_logic_unit (
-    .Func_in(alu_func),
-    .A_in(read_data1),
-    .B_in(alu_operand_b),
-    .O_out(alu_result),
-    .Branch_out(branch),
-    .Jump_out(jump)
+        .Func_in(alu_func),
+        .A_in(read_data1),
+        .B_in(alu_operand_b),
+        .O_out(alu_result),
+        .Branch_out(branch),
+        .Jump_out(jump)
     );
 
     // data memory
     data_memory #(
-        .INIT_PROGRAM0("blank.memh"),
-        .INIT_PROGRAM1("blank.memh"),
-        .INIT_PROGRAM2("blank.memh"),
-        .INIT_PROGRAM3("blank.memh")
+        .INIT_PROGRAM0("benchmarks/lab7-test/lab7-test.data_ram0.memh"),
+        .INIT_PROGRAM1("benchmarks/lab7-test/lab7-test.data_ram1.memh"),
+        .INIT_PROGRAM2("benchmarks/lab7-test/lab7-test.data_ram2.memh"),
+        .INIT_PROGRAM3("benchmarks/lab7-test/lab7-test.data_ram3.memh")
     ) data_mem (
         .clock(clock),
         .reset(reset),
@@ -157,7 +161,7 @@ module processor(
         .y(write_data)
     );
 
-        // control unit
+    // control unit
     control control_unit (
         .instruction(instruction),
         .alu_src(alu_src),
@@ -168,4 +172,5 @@ module processor(
         .mem_read(mem_read),
         .mem_write(mem_write)
     );
+
 endmodule
