@@ -125,7 +125,6 @@ module processor(
     );
 
     // data memory
-// data memory
     data_memory #(
         .INIT_PROGRAM0("blank.memh"),
         .INIT_PROGRAM1("blank.memh"),

@@ -8,7 +8,7 @@ reg reset;
 wire [7:0] serial_out;
 wire serial_wren;
 
-//Generate clock at 100 MHz
+//Generate clock at 50 MHz
 initial begin
 	clock <= 1'b0;
 	reset <= 1'b1;

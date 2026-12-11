@@ -182,6 +182,17 @@ Quartus displays constant-zero values on several undriven control inputs in thes
 
 In a single-cycle MIPS processor, every instruction must complete within one clock cycle. Therefore, the clock period is determined by the execution time of the slowest instruction to ensure that all instructions execute correctly. A load instruction such as `lw` typically takes longer than an arithmetic instruction such as `addu` because it also accesses data memory. Faster instructions must still use the same clock period even if their operations finish earlier. This results in wasted time and reduces the overall efficiency of the processor.
 
+## Technical audit — December 11, 2026
+
+A read-only review of the Lab 7 source, module interfaces, testbench results, RTL evidence and Quartus settings found no blocking error in the student-designed datapath or its structural connections. The 36 recorded component checks passed; the integrated smoke test ran to completion, and Analysis & Synthesis reported zero errors and 33 warnings. These are recorded results, not a fresh simulation or synthesis run.
+
+- The undriven control signals and empty initialization file are intentional for Lab 7. Instruction execution is deferred to Lab 8.
+- The supplied `serial_buf.v` keeps its read-enable output low even on a read-data request. This is a potential serial-input issue for later labs; the instructor-provided hardware has been preserved.
+- The supplied processor testbench uses a 20 ns period (50 MHz); its frequency comment has been corrected without changing the timing.
+- The relative `blank.memh` path is retained for portability. Run from the LAB7 project directory.
+- The 33 synthesis warnings still require individual review. Full fitting, timing closure, formal submission and the interview remain unverified.
+- For Lab 8, review the required reset value `32'h003FFFFC` before executing programs. Keep the Lab 7 baseline unchanged.
+
 ---
 
 **Verification boundary:** The component tests, integrated simulation run, successful Analysis & Synthesis and RTL hierarchy are documented. Instruction execution, detailed synthesis-warning review, interview and formal submission remain unverified. No claim of final grading or completed processor functionality is made.

@@ -1,46 +1,57 @@
 # LAB 7 — Single Cycle Datapath: To-do List
 
-**Source:** [Official Lab 7 manual](../LAB7/COE181.1%20Computer%20Organization%20and%20Architecture%20Laboratory%20-%20Lab%207.pdf). All boxes start unchecked; existing code is not tested. Extra tests are suggested workflow checks, not separate instructor deliverables. No deadline/platform assumed.
+**Source:** [Official standalone manual](../LAB7/LAB7_Standalone.html) | [Laboratory report and evidence](../LAB7/README.md)
 
-**Lab completion status:** NOT DONE (completion not yet verified)
+**Lab completion status:** NOT DONE (final completion not yet verified)
 
-**Progress:** Not assessed | **Last worked on:** ______ | **Blockers:** ______
+**Progress:** Technical implementation and report documentation substantially complete | **Last worked on:** 2026-12-11 | **Outstanding:** Review 33 synthesis warnings; formal submission and interview.
 
-**Completion rule:** Change the lab completion status to DONE only after all instructor-required tasks and deliverables are completed and verified, including the interview where required. Optional recommendations do not block completion. An unverified lab remains NOT DONE in this tracker even if work exists elsewhere.
+**Completion rule:** Mark DONE only when all instructor-required tasks and deliverables, including the interview where required, are completed and verified. Optional work does not block completion.
 
 ## Prerequisites and resources
-- [ ] Complete LAB6 conceptual trace; read entire manual and [standalone HTML](../LAB7/LAB7_Standalone.html) including schematic and recovered ALU table.
-- [ ] Group of two; create Quartus II project for Cyclone V 5CSEMA5F31C6.
-- [ ] Obtain instructor's "Lab 6 modules" and blank.memh via Files links. Downloads are absent from repository at checklist creation.
-- [ ] Add inst_rom.v, alu.v, data_mem.v, async_memory.v, serial_buf.v and supplied testbench.
-- [ ] Use modular synthesizable RTL, exact processor port names, top-level instantiations/interconnections.
+- [x] LAB6 conceptual trace completed (previously reported).
+- [x] Create Quartus project targeting Cyclone V 5CSEMA5F31C6; project files committed.
+- [x] Obtain instructor modules and zero-length blank.memh.
+- [x] Include inst_rom.v, alu.v, data_memory.v, async_memory.v, serial_buf.v and processor testbench.
+- [x] Use modular synthesizable RTL and required processor interface.
+- [ ] Confirm group/interview requirements and any remaining manual review with instructor.
+
 ## Question 1 — Register file
-- [ ] Implement register_file.v: 32×32-bit GPRs; two simultaneous asynchronous reads; positive-edge writes only if enabled; correct register zero.
-- [ ] Write testbench; verify read/write, enable and zero behavior.
-- [ ] Capture waveform of all register file inputs/outputs.
+- [x] Implement 32 × 32-bit register file with asynchronous reads, positive-edge enabled writes and register-zero protection.
+- [x] Write self-checking testbench; all 11 recorded checks passed.
+- [x] Capture waveform of all register file ports, including the attempted write to register zero.
+
 ## Question 2 — Integration
-- [ ] Implement PC register, parameterized 2-input mux, adder, sign-extender.
-- [ ] PC reset value: manual recommends default 32'h00400000; LAB8 tests explicitly require 32'h003FFFFC. Verify reset/PC_next timing before subsequent lab.
-- [ ] Instantiate modules in processor.v; descriptive wires with correct widths; inst_rom.addr_in connects to PC_next, not PC.
-- [ ] Tie data_memory.size_in to 2'b11; route serial_* ports to same top-level ports.
-- [ ] Obtain empty blank.memh; path without spaces. Set inst_rom INIT_PROGRAM and data_memory INIT_PROGRAM0–3 to blank.memh.
-- [ ] Synthesize in Quartus; resolve errors and concerning warnings. Full instruction execution deferred until LAB8; rely on component testbenches.
+- [x] Implement PC, parameterized MUX, adder and sign extender; all 25 recorded checks passed.
+- [x] Preserve Lab 7 default PC reset address 32'h00400000.
+- [x] Instantiate all modules; use descriptive signals, correct widths and PC_next for the ROM address.
+- [x] Tie data_memory.size_in to 2'b11 and connect matching serial ports.
+- [x] Use empty blank.memh for the ROM and all four data-memory initialization parameters. Relative paths work from LAB7.
+- [x] Run integrated smoke simulation; completed at 500 ns with expected empty-file warnings.
+- [x] Run Quartus Analysis & Synthesis; zero errors, 33 warnings.
+- [ ] Inspect and resolve any concerning synthesis warnings.
+- [ ] Before Lab 8 program execution, verify reset address 32'h003FFFFC and PC_next timing (next-lab handoff; not a Lab 7 design change).
+
 ## Question 3 — Schematic and interview
-- [ ] Generate Quartus RTL schematic showing module names and wire names/widths.
-- [ ] Provide copy of code; demonstrate register file waveform, integrated datapath and schematic.
-- [ ] Optional: create control module stub for next lab.
+- [x] Generate RTL schematic and retain overview, stitched schematic and close-ups showing module labels and bus widths.
+- [ ] Demonstrate code, register file waveform, datapath and schematic in the required interview.
+- Optional control module stub deferred to Lab 8.
+
 ## Architect's Corner
-- [ ] Explain clock cycle length in relation to fastest/slowest instruction and single-cycle inefficiency.
+- [x] Explain slowest-instruction clock period and faster-instruction inefficiency.
+
 ## Required report
-- [ ] Final commented register_file.v and processor.v.
-- [ ] Register file testbench code and clear waveform screenshot including register zero.
-- [ ] Clear Quartus RTL schematic screenshot.
-- [ ] Written Architect's Corner answer.
-- [ ] Recommended: retain full project and modules for LAB8.
+- [x] Final commented register_file.v and processor.v available.
+- [x] Register file testbench and waveform available.
+- [x] RTL schematic and close-ups available.
+- [x] Architect's Corner answer included in README.
+- [x] Retain full Quartus project settings and modules for Lab 8.
+- [ ] Complete any separate formal submission document required by the instructor and confirm submission.
+- [ ] Final review of warning messages and submission/interview requirements before marking DONE.
 
 ## Completion log
-| Date | Completed work / evidence path | Remaining issues |
+| Date | Completed work / evidence | Remaining issues |
 |---|---|---|
-| | | |
+| 2026-12-11 | [Lab 7 report](../LAB7/README.md), 36 recorded component checks, integrated smoke test, Quartus Analysis & Synthesis, RTL schematic, Architect's Corner | 33 synthesis warnings unclassified; formal submission and interview unverified. |
 
-- [ ] Final review against manual before submission.
+Instruction execution is intentionally deferred to Lab 8; do not treat the Lab 7 smoke test as a functional CPU benchmark.
