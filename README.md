@@ -14,18 +14,15 @@ Source snapshot: [main at adb5476](https://github.com/algerleigh-ageas/coe181-mi
 
 The original PDF and HTML exports are retained inside each lab folder. The standalone HTML copies include the complete recovered List of Operations, Serial Port Registers and Subset of MIPS ISA worksheets. The official specifications govern; some file names and cross-references use older semester numbering.
 
-## Current handoff (2026-12-02 snapshot)
+## Current handoff (2026-12-12)
 
 | Stage | Observed status |
 |---|---|
-| Lab 7 Question 1 | Local register-file simulation documented: 11 checks passed; waveform and terminal evidence present |
-| Lab 7 Question 2 components | PC, adder, mux and sign extender documented: 25 checks passed; evidence present |
-| Lab 7 Question 2 integration | Latest processor.v instantiates ROM, PC, adder, register file, muxes, ALU, sign extender and data memory. The control wires are not driven yet; integrated compilation/fetch behavior is not independently verified. |
-| Lab 7 Question 3 and report | RTL schematic, Quartus synthesis, interview and final report completion not verified |
-| Lab 8 | No implementation in LAB8 folder at snapshot |
-| Lab 9 | No implementation in LAB9 folder at snapshot |
+| Lab 7 | Component tests (11 + 25 checks), integration smoke test, schematic and preliminary synthesis documented; formal submission/interview unconfirmed. |
+| Lab 8 | All required control types implemented; 15/15 control checks, 9/9 integrated benchmark checks, Hello World 11/11 characters at both 1 us and 5 us. Quartus full compilation succeeded; 323 ALMs, 124 registers; lower of two reported Fmax results 60.59 MHz. Final evidence, timing review, report/interview pending. |
+| Lab 9 | Manual/checklist present; implementation not started. |
 
-Read [LAB7/README.md](LAB7/README.md) for component-test evidence. Its final integration paragraph predates the latest source files: inst_rom.v, alu.v, data_memory.v, async_memory.v, serial_buf.v, testbench.v and blank.memh are now present. Do not re-download or recreate these unnecessarily; inspect their actual interfaces and versions first. The lab trackers remain NOT DONE and have not been reconciled with partial progress. No tests have been rerun during branch setup.
+See [LAB7 evidence](LAB7/README.md), [LAB8 evidence and reproduction commands](LAB8/README.md), and [LAB8 checklist](lab-to-do-list/lab8_to_do.md). No new simulations were performed during this documentation reconciliation.
 
 ## 1. Lab 7 — Finish the datapath
 
@@ -48,15 +45,14 @@ Inspect the testbench before interpreting timing: the present copy toggles clock
 
 ## 2. Lab 8 — Make the datapath execute instructions
 
-- [ ] Preserve LAB7 as its own milestone. Copy the verified RTL and relevant testbench/support files into LAB8 before extending them; do not compile both lab versions together.
-- [ ] Obtain the instructor's updated async_memory.v and actual Lab 7 test/No-Branch Hello World assets from the manual's Files links. Verify the memory initialization version; do not assume the LAB7 copy is the required updated one.
-- [ ] List all control outputs; implement a combinational control module driven by instruction bits. Connect every relevant signal in processor.v, including register destination, register write, ALU source/function, memory enables and writeback selection.
-- [ ] Support LW, SW, ADD, ADDI, SUB, AND, OR, NOR, XOR as specified. Use the actual provided ALU Func_in table, not a textbook ALU encoding. Assign all outputs on all paths; no x don't-care assignments.
-- [ ] Create a control testbench with at least one example of every required instruction type; verify all control outputs and capture a waveform.
-- [ ] Set PC reset to 32'h003FFFFC for the specified ROM/test timing; use actual .memh files and disassembly. Verify the first instruction, simulate the processor for 5 us, capture all registers and processor wires.
-- [ ] Run No-Branch Hello World with matching ROM and four data-memory images; simulate 1 us, capture serial messages and all processor wires. Complete the manual's 5 us interview repetition as applicable.
-- [ ] Run full synthesis/place and route; record Fmax, minimum period, total logic elements and total registers.
-- [ ] Deliver the labeled control/datapath schematic, control waveform, register and serial-output evidence, synthesis statistics and Architect's Corner. See the checklist for precise tasks and interview requirements.
+- [x] Preserve LAB7 and prepare isolated LAB8 RTL with nine required instruction decodes.
+- [x] Obtain instructor resources locally; see LAB8 README for original links and expected paths.
+- [x] Verify all seven control signals, 15/15 checks; archive schematic and waveform.
+- [x] Run Lab 7 benchmark for 5 us, 9/9 checks, and Hello World at 1 and 5 us, 11/11 bytes each.
+- [x] Run Quartus full compilation; archive Fmax and resource evidence, clock constraint, and actual terminal logs.
+- [ ] Complete labeled register screenshot, full Hello World waveforms and console screenshot, SPIM comparison, timing slack review, final report and interview.
+
+The [LAB8 README](LAB8/README.md) contains exact compile commands, known limitations and all evidence links. Use either processor.v or processor_hello.v, never both in one compile; both declare module processor. Keep the verified RTL baseline intact.
 
 ## 3. Lab 9 — Finish and evaluate the processor
 
@@ -76,7 +72,7 @@ Inspect the testbench before interpreting timing: the present copy toggles clock
 
 - Icarus Verilog + vvp + GTKWave for component verification; Quartus and ModelSim for the prescribed schematic/synthesis/benchmark evidence. Confirm instructor acceptance of alternatives if needed.
 - Keep combinational logic separate from clocked storage. Use named ports and descriptive signals; keep actual test results, not invented waveforms or metrics.
-- Keep each lab self-contained once its implementation begins; retain milestone source files, testbenches, memory images, README and images/ evidence. Ignore generated .out, .vcd and .vvp files unless specifically needed.
+- Keep each lab self-contained once its implementation begins; retain milestone source files, testbenches, authorized memory images or documented local-only resource paths, README and images/ evidence. Ignore generated .out, .vcd and .vvp files unless specifically needed.
 - Update the corresponding checklist and completion log after verified work. A lab is DONE only after required deliverables and interview requirements are satisfied or the user confirms completion.
 - Formal report: preserve the instructor's task wording, include source-file link, code, actual Display Out / waveform / schematic, written answers and Architect's Corner. The report template is maintained in the ChatGPT project.
 
@@ -97,4 +93,4 @@ Commit intended paths only; push to lab7-to-lab9. Do not merge this reduced tree
 
 ## Immediate next step
 
-Inspect the current LAB7 processor interconnections, compile the top-level with the supplied modules and testbench, and document actual fetch/reset observations. After the schematic/synthesis requirements are satisfied, extend the design in LAB8. The benchmark archives for Labs 8 and 9 are not present in this snapshot; obtain them before full program tests.
+Finish the outstanding LAB8 evidence and timing review listed in the [Lab 8 checklist](lab-to-do-list/lab8_to_do.md). Confirm the final report/interview requirements, then extend the preserved LAB8 baseline in LAB9. The instructor's local-only assets must be obtained before running the corresponding programs.

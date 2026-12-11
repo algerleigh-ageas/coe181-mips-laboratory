@@ -21,4 +21,6 @@ Original student screenshots, archived without resizing or retouching. The contr
 
 Control unit: 15/15 checks passed. Integrated Lab 7 benchmark: 9/9 checks passed at 5 us. Hello World: 11/11 characters at both 1 us and 5 us (reported terminal results). Worst of the two supplied Fmax results: 60.59 MHz, corresponding to a minimum period of approximately 16.50 ns. Post-SDC setup/hold slack has not been verified.
 
-Still needed: labeled register snapshot at 5 us, full Hello World processor waveforms at 1 us and 5 us, timing slack evidence, and report/interview completion. The course specifies ModelSim; approval of the Icarus/GTKWave alternative has not been confirmed.
+Actual terminal logs: [Lab 7 benchmark](../results/lab7-test_terminal.txt), [Hello World 1 us](../results/hello_1us_terminal.txt), [Hello World 5 us](../results/hello_5us_terminal.txt). [Timing record](../results/timing_summary.md).
+
+Still needed: labeled register snapshot at 5 us, full Hello World processor waveforms at 1 us and 5 us, Hello World console screenshot, timing slack evidence, SPIM comparison, and report/interview completion. The course specifies ModelSim; approval of the Icarus/GTKWave alternative has not been confirmed.

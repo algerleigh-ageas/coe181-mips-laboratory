@@ -2,85 +2,123 @@
 
 **COE181.1 — Computer Organization and Architecture Laboratory**
 
-[Official standalone manual](LAB8_Standalone.html) | [Lab 8 checklist](../lab-to-do-list/lab8_to_do.md)
+[Official standalone manual](LAB8_Standalone.html) | [Lab 8 checklist](../lab-to-do-list/lab8_to_do.md) | [Screenshot evidence](images/README.md) | [Architect's Corner](architects_corner.md)
 
-**Status:** Control implementation, 15/15 local control tests and RTL schematic inspection completed. The control source, processor integration and Quartus configuration are committed. Task 4 benchmark configuration and self-checking testbench prepared; integrated simulation, final synthesis/timing, Task 5, report and interview pending.
+**Status (2026-12-12):** Required controller implemented; local control tests 15/15, Lab 7 benchmark checks 9/9, and No-Branch Hello World 11/11 characters at both 1 and 5 us. Full Quartus compilation and Fmax/resource screenshots are recorded. All benchmark source/configuration files and terminal logs used by the student are committed, except instructor resources deliberately kept local. Remaining: labeled final register screenshot, full Hello World processor waveforms, setup/hold review, ModelSim or approved alternative evidence, SPIM comparison, final report and interview. Do not mark the lab DONE yet.
 
-## Workspace
+## Workspace and instructor resources
 
-The LAB8 scaffold was initially copied from LAB7 at commit `7b85f6e565fe127baae0ce06aaf93b76a61a0da8`. The project file is named `lab8.qpf`; the revision and top-level entity are still `processor`, target Cyclone V 5CSEMA5F31C6. LAB7 remains unchanged.
-
-### Required instructor resources (local only)
-
-The public repository does not include the updated instructor memory module or benchmark data because public redistribution permissions were not verified. The original files were retrieved and inspected; place them in the following paths, or extract the prepared instructor-resources ZIP into LAB8:
+The LAB8 scaffold was initially copied from LAB7 at commit `7b85f6e565fe127baae0ce06aaf93b76a61a0da8`. LAB7 and LAB9 milestone directories are unchanged. Open `lab8.qpf`; revision/top-level entity: `processor`; Cyclone V device: 5CSEMA5F31C6. The public repository intentionally excludes instructor memory source and benchmark images because redistribution permissions were not verified. Obtain these from the course links:
 
 - [Updated async_memory.v](https://drive.google.com/file/d/1FeKzB63fjwsFen11XBT--eH6yU6es5hM/view?usp=sharing) → `async_memory.v`
 - [Lab 7 Test](https://drive.google.com/file/d/1G4G4bl_uSOISLC_SdxSUoaa9Akb0QqKh/view?usp=sharing) → `benchmarks/lab7-test/`
 - [No-Branch Hello World](https://drive.google.com/file/d/1G4GvW6bwpPhFop-S3CGntJyCV5GymdK3/view?usp=sharing) → `benchmarks/nbhelloworld/`
 
-Each benchmark has seven original files; its four RAM initialization files are intentionally empty. The updated memory source initializes all four byte banks to 8'hAD before loading the initialization files. These paths are excluded from Git staging by the local .gitignore. The Quartus project requires the local updated memory module before compilation.
+Each benchmark contains a ROM image, four intentionally empty RAM images, a disassembly and a SPIM assembly file. The updated instructor memory source initializes byte banks to 8'hAD before loading RAM images. A clean checkout needs these local resources before either simulation or Quartus compilation. Use the updated instructor copy, not the older LAB7 memory file. Paths are relative to LAB8.
 
-## In-Lab Tasks
+**Important:** `processor.v` and `processor_hello.v` both declare module `processor`; they are separate benchmark configurations and differ only in their five memory-image paths. Compile exactly one at a time using the explicit commands below, not a wildcard such as `*.v`. Quartus uses only `processor.v` (Lab 7 benchmark). The tested configurations are intentionally preserved.
 
-### Task 1 — Control module and schematic
+## Task 1 — Control module and schematic
 
-The student created a combinational `control.v` with a 32-bit instruction input and seven control outputs (`reg_dst`, `reg_write`, `alu_src`, `alu_func` [6 bits], `mem_read`, `mem_write`, `mem_to_reg`), connected it to LAB8/processor.v, and committed the RTL and testbench. The correct integration was verified against the remote source after an earlier accidental LAB7 edit was restored. Quartus Analysis & Synthesis with blank instruction memory reported 0 errors and 174 warnings; substantial logic was optimized away, so these are not final utilization/timing results. Three local RTL Viewer screenshots show the control block and its seven connections; screenshot publication is pending.
+The combinational controller has a 32-bit instruction input and seven outputs. Its integration into the datapath is visible in the three archived RTL Viewer screenshots:
 
-### Task 2 — Instruction decoding
+![Instruction fetch and control](images/rtl_01_fetch_control.webp)
 
-The locally reviewed controller uses `always @(*)`, opcode and R-type function decoding, and definite default outputs to disable writes on unsupported instructions. All nine required instructions are covered in the test results below.
+![Control, registers and multiplexers](images/rtl_02_control_registers.webp)
 
-### Task 3 — Control module verification
+![ALU and data memory](images/rtl_03_alu_memory.webp)
 
-**Display Out — GTKWave waveform (actual student screenshot):**
+## Task 2 — Instruction decoding
 
-![Control unit verification waveform](images/control_tb_waveform.webp)
+The controller decodes the opcode and, for R-type instructions, the function field. All outputs have definite defaults, and unsupported instructions disable register and memory writes.
 
-The waveform contains the 32-bit instruction and all seven control outputs. Each test applies an instruction for 10 ns. The ALU function is displayed in hexadecimal (e.g., `20` = binary `100000`). The full simulation ran for 150 ns.
+| Instruction | reg_dst | reg_write | alu_src | alu_func (binary) | mem_read | mem_write | mem_to_reg |
+|---|---:|---:|---:|---|---:|---:|---:|
+| ADD | 1 | 1 | 0 | 100000 | 0 | 0 | 0 |
+| SUB | 1 | 1 | 0 | 100010 | 0 | 0 | 0 |
+| AND | 1 | 1 | 0 | 100100 | 0 | 0 | 0 |
+| OR | 1 | 1 | 0 | 100101 | 0 | 0 | 0 |
+| XOR | 1 | 1 | 0 | 100110 | 0 | 0 | 0 |
+| NOR | 1 | 1 | 0 | 100111 | 0 | 0 | 0 |
+| ADDI | 0 | 1 | 1 | 100000 | 0 | 0 | 0 |
+| LW | 0 | 1 | 1 | 100000 | 1 | 0 | 1 |
+| SW | 0 | 0 | 1 | 100000 | 0 | 1 | 0 |
 
-**Terminal output:** [Full actual/expected signal results](results/control_tb_terminal.txt).
+## Task 3 — Control verification
 
-| Coverage | Passed | Failed |
-|---|---:|---:|
-| ADD, ADDI, SUB, AND, OR, NOR, XOR, LW, SW | 9 | 0 |
-| Safe behavior: NOP, BEQ, ADDU | 3 | 0 |
-| Repeated transitions: LW, SW, ADD | 3 | 0 |
-| **Total** | **15** | **0** |
+![Control waveform](images/control_tb_waveform.webp)
 
-The terminal log records `ALL TESTS PASSED` and `$finish` at 150000 ps (150 ns). Each test checks all seven outputs against definite expected values; the case-equality comparison detects X/Z mismatches at the sampled times. These are the student's actual results, not a fresh simulation performed on the remote repository. The `Function` label in the original output prints bits [5:0] of every instruction; for I-type instructions those bits are part of the immediate, not an R-type function field.
+[Actual terminal log](results/control_tb_terminal.txt) | [Console screenshot](images/control_tb_terminal.webp)
 
-Commands used locally in LAB8:
+15/15 checks passed (nine required instruction types, three unsupported encodings, three repeated transitions), with zero failures at 150 ns. All seven control outputs were checked with case equality. The ALU function is hexadecimal in GTKWave. The terminal's Function label displays bits [5:0], which are part of the immediate for I-type instructions.
+
+Run locally from LAB8:
 
 ```powershell
 iverilog -g2012 -Wall -s control_tb -o control_tb.out control.v control_tb.v
+if ($LASTEXITCODE -ne 0) { throw "Control compilation failed" }
 vvp control_tb.out
 gtkwave control_tb.vcd
 ```
 
-### Task 4 — Integrated Lab 7 benchmark (prepared, not yet run)
+## Task 4 — Integrated Lab 7 benchmark
 
-The processor already uses PC reset `32'h003FFFFC`, the supplied Lab 7 ROM and the four matching RAM initialization paths. The Quartus project includes `control.v`. These user-pushed configurations are preserved. The new `testbench.v` runs for 5 us with a 50 MHz clock and reset released at 200 ns. It traces the 224 defined instructions, dumps all processor signals and individual architectural register views to `lab7-test.vcd`, checks the first fetch and first R[10] write, displays all 32 final registers, and checks six independently derived final values. The supplied ROM and disassembly agree for all 224 instructions. No simulation was executed for this revision because a Verilog simulator is not available in the preparation environment.
+[Actual 5 us terminal log](results/lab7-test_terminal.txt) | [All processor signals](images/lab7_test_processor_5us.webp) | [Register waveform (labels cropped)](images/lab7_test_registers_5us.webp)
 
-| Check | Expected hex |
-|---|---|
-| First PC | 00400000 |
-| First instruction | 200A4000 |
-| First R[10] write | 00004000 |
-| Final R[10] | 00000000 |
-| Final R[11] | 1AB00003 |
-| Final R[12] | 0DEC0DED |
-| Final R[13] | C0DE0ACE |
-| Final R[14] | 00000000 |
-| Final R[20] | 20000000 |
+The PC resets to 003FFFFC and ROM fetches pc_next. Clock period: 20 ns; reset released at 200 ns. The supplied local run traces 224 defined instructions at addresses 00400000–0040037C. The first instruction is ADDI t2,zero,16384; the log confirms that R10 receives 00004000 at the first write. All nine automatic checks passed at 5 us.
 
-Unwritten registers may be unknown (`xxxxxxxx`); the physical array element zero is not initialized, but architectural R[0] is hardwired to zero in the read logic. The last 32 ROM words are unspecified; the control defaults disable side effects on unknown opcodes. At 5 us the PC has not wrapped around the 256-word ROM. Icarus may warn about incomplete initialization files. Do not mistake these warnings for a verified successful test; inspect the nine checks and the waveform.
+| Check | Expected | Actual |
+|---|---|---|
+| First PC | 00400000 | 00400000 |
+| First instruction | 200A4000 | 200A4000 |
+| First R10 write | 00004000 | 00004000 |
+| Final R10 | 00000000 | 00000000 |
+| Final R11 | 1AB00003 | 1AB00003 |
+| Final R12 | 0DEC0DED | 0DEC0DED |
+| Final R13 | C0DE0ACE | C0DE0ACE |
+| Final R14 | 00000000 | 00000000 |
+| Final R20 | 20000000 | 20000000 |
 
-Run from LAB8 in PowerShell:
+The log also displays all 32 architectural registers. R0 is hardwired to zero at the read ports; the physical array entry is not initialized. The remaining 25 registers are unwritten (xxxxxxxx). Four RAM readmemh warnings reflect intentionally empty input images. After the defined program the ROM can return unknown instructions; controller defaults prevent writes in this simulation. The integrated benchmark does not exercise AND; its decoding is covered by Task 3. The register waveform needs a replacement screenshot with names and the cursor at 5 us.
 
 ```powershell
 iverilog -g2012 -Wall -s testbench -o processor.out processor.v control.v pc.v adder.v mux2.v sign_extender.v register_file.v inst_rom.v alu.v data_memory.v async_memory.v serial_buf.v testbench.v
+if ($LASTEXITCODE -ne 0) { throw "Processor compilation failed" }
 vvp processor.out | Tee-Object -FilePath results/lab7-test_terminal.txt
+if ($LASTEXITCODE -ne 0) { throw "Lab 7 benchmark failed" }
 gtkwave lab7-test.vcd
 ```
 
-The expected summary is 9 passed, 0 failed. Capture all processor wires and register values; use Quartus full compilation and review timing constraints and optimization warnings before recording Fmax, minimum period and resources. ModelSim or instructor-approved alternative evidence is still required. The local instructor resources are not published. Task 5 remains pending; this testbench is specifically for the Lab 7 benchmark.
+### Quartus results
+
+[Timing and synthesis record](results/timing_summary.md)
+
+The initial blank-ROM synthesis (174 warnings) is not the resource baseline. The initial loaded-program full compile reported 0 errors and 37 warnings before the SDC update. The successful post-SDC compilation reports 323 ALMs, 124 registers and 67,584 block-memory bits. The 50 MHz clock constraint is committed in processor.sdc and registered in processor.qsf. The lower of the two supplied Fmax values is 60.59 MHz (16.50 ns reciprocal period). Setup and hold slack and external I/O constraints remain unverified. No claim of full timing closure or physical board execution is made.
+
+## Task 5 — No-Branch Hello World
+
+[Actual 1 us terminal log](results/hello_1us_terminal.txt) | [Actual 5 us terminal log](results/hello_5us_terminal.txt)
+
+![Serial output in ASCII with write pulses](images/hello_serial_ascii_1us.webp)
+
+Both runs produced the exact string Hello World (11/11 characters, PASS). The first character was observed at 370 ns and the last at 770 ns, with 40 ns between observed bytes. The testbench holds serial_ready_in high, as prescribed for the simulated fast serial link. The program does not poll Write Ready; the course manual explains why this can lose characters on real hardware and why SPIM may print only the first character. A separate local SPIM comparison has not been supplied.
+
+```powershell
+iverilog -g2012 -Wall -s hello_tb -o hello.out processor_hello.v control.v pc.v adder.v mux2.v sign_extender.v register_file.v inst_rom.v alu.v data_memory.v async_memory.v serial_buf.v hello_tb.v
+if ($LASTEXITCODE -ne 0) { throw "Hello World compilation failed" }
+vvp hello.out +duration=1000 | Tee-Object -FilePath results/hello_1us_terminal.txt
+if ($LASTEXITCODE -ne 0) { throw "Hello World 1 us failed" }
+vvp hello.out +duration=5000 | Tee-Object -FilePath results/hello_5us_terminal.txt
+if ($LASTEXITCODE -ne 0) { throw "Hello World 5 us failed" }
+gtkwave hello_1us.vcd
+gtkwave hello_5us.vcd
+```
+
+The full 32-signal processor waveforms at 1 and 5 us and a console screenshot for the report remain pending. The archived serial screenshot is supplementary, not a substitute for all processor wires.
+
+## Known limitations and handoff to LAB9
+
+- The inherited instructor serial_buf.v assigns read_en <= 1'b0 both by default and on a Read Data access. Therefore serial_rden_out never asserts. This does not invalidate the output-only Hello World test, but needs review and an input-handshake test before changing the module for future use. The write path also assumes the host is ready; this benchmark is not a general backpressure test. The instructor source is preserved to keep the recorded synthesis and simulation evidence tied to the same RTL.
+- Branches, jumps, subword operations and overflow exceptions are outside the implemented Lab 8 subset. Uninitialized registers and post-program fetches are not evidence of hardware reset values.
+- The instructor specifies ModelSim; the actual evidence was obtained using Icarus Verilog and GTKWave. Approval of alternatives, final report and interview are not confirmed.
+- This reconciliation reviewed existing repository source and student-produced logs/screenshots. No new simulation or Quartus compilation was run, and no existing RTL, timing configuration, screenshots or logs were modified.
