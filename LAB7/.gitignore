@@ -2,3 +2,9 @@
 *.out
 *.vcd
 *.vvp
+
+# quartus generated files
+db/
+incremental_db/
+output_files/
+*.qws
