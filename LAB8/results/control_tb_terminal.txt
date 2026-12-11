@@ -1,0 +1,248 @@
+VCD info: dumpfile control_tb.vcd opened for output.
+------------------------------------------
+Instruction: ADD
+Machine Code: 012a4020
+Opcode: 000000
+Function: 100000
+
+Signal       Actual    Expected
+reg_dst      1         1
+reg_write    1         1
+alu_src      0         0
+alu_func     100000    100000
+mem_read     0         0
+mem_write    0         0
+mem_to_reg   0         0
+Result: PASS
+
+------------------------------------------
+Instruction: ADDI
+Machine Code: 200a4000
+Opcode: 001000
+Function: 000000
+
+Signal       Actual    Expected
+reg_dst      0         0
+reg_write    1         1
+alu_src      1         1
+alu_func     100000    100000
+mem_read     0         0
+mem_write    0         0
+mem_to_reg   0         0
+Result: PASS
+
+------------------------------------------
+Instruction: SUB
+Machine Code: 012a4022
+Opcode: 000000
+Function: 100010
+
+Signal       Actual    Expected
+reg_dst      1         1
+reg_write    1         1
+alu_src      0         0
+alu_func     100010    100010
+mem_read     0         0
+mem_write    0         0
+mem_to_reg   0         0
+Result: PASS
+
+------------------------------------------
+Instruction: AND
+Machine Code: 012a4024
+Opcode: 000000
+Function: 100100
+
+Signal       Actual    Expected
+reg_dst      1         1
+reg_write    1         1
+alu_src      0         0
+alu_func     100100    100100
+mem_read     0         0
+mem_write    0         0
+mem_to_reg   0         0
+Result: PASS
+
+------------------------------------------
+Instruction: OR
+Machine Code: 012a4025
+Opcode: 000000
+Function: 100101
+
+Signal       Actual    Expected
+reg_dst      1         1
+reg_write    1         1
+alu_src      0         0
+alu_func     100101    100101
+mem_read     0         0
+mem_write    0         0
+mem_to_reg   0         0
+Result: PASS
+
+------------------------------------------
+Instruction: NOR
+Machine Code: 012a4027
+Opcode: 000000
+Function: 100111
+
+Signal       Actual    Expected
+reg_dst      1         1
+reg_write    1         1
+alu_src      0         0
+alu_func     100111    100111
+mem_read     0         0
+mem_write    0         0
+mem_to_reg   0         0
+Result: PASS
+
+------------------------------------------
+Instruction: XOR
+Machine Code: 012a4026
+Opcode: 000000
+Function: 100110
+
+Signal       Actual    Expected
+reg_dst      1         1
+reg_write    1         1
+alu_src      0         0
+alu_func     100110    100110
+mem_read     0         0
+mem_write    0         0
+mem_to_reg   0         0
+Result: PASS
+
+------------------------------------------
+Instruction: LW
+Machine Code: 8d280004
+Opcode: 100011
+Function: 000100
+
+Signal       Actual    Expected
+reg_dst      0         0
+reg_write    1         1
+alu_src      1         1
+alu_func     100000    100000
+mem_read     1         1
+mem_write    0         0
+mem_to_reg   1         1
+Result: PASS
+
+------------------------------------------
+Instruction: SW
+Machine Code: ad280004
+Opcode: 101011
+Function: 000100
+
+Signal       Actual    Expected
+reg_dst      0         0
+reg_write    0         0
+alu_src      1         1
+alu_func     100000    100000
+mem_read     0         0
+mem_write    1         1
+mem_to_reg   0         0
+Result: PASS
+
+------------------------------------------
+Instruction: NOP
+Machine Code: 00000000
+Opcode: 000000
+Function: 000000
+
+Signal       Actual    Expected
+reg_dst      0         0
+reg_write    0         0
+alu_src      0         0
+alu_func     100000    100000
+mem_read     0         0
+mem_write    0         0
+mem_to_reg   0         0
+Result: PASS
+
+------------------------------------------
+Instruction: BEQ
+Machine Code: 112a0001
+Opcode: 000100
+Function: 000001
+
+Signal       Actual    Expected
+reg_dst      0         0
+reg_write    0         0
+alu_src      0         0
+alu_func     100000    100000
+mem_read     0         0
+mem_write    0         0
+mem_to_reg   0         0
+Result: PASS
+
+------------------------------------------
+Instruction: ADDU
+Machine Code: 012a4021
+Opcode: 000000
+Function: 100001
+
+Signal       Actual    Expected
+reg_dst      0         0
+reg_write    0         0
+alu_src      0         0
+alu_func     100000    100000
+mem_read     0         0
+mem_write    0         0
+mem_to_reg   0         0
+Result: PASS
+
+------------------------------------------
+Instruction: LW repeat
+Machine Code: 8d280004
+Opcode: 100011
+Function: 000100
+
+Signal       Actual    Expected
+reg_dst      0         0
+reg_write    1         1
+alu_src      1         1
+alu_func     100000    100000
+mem_read     1         1
+mem_write    0         0
+mem_to_reg   1         1
+Result: PASS
+
+------------------------------------------
+Instruction: SW repeat
+Machine Code: ad280004
+Opcode: 101011
+Function: 000100
+
+Signal       Actual    Expected
+reg_dst      0         0
+reg_write    0         0
+alu_src      1         1
+alu_func     100000    100000
+mem_read     0         0
+mem_write    1         1
+mem_to_reg   0         0
+Result: PASS
+
+------------------------------------------
+Instruction: ADD repeat
+Machine Code: 012a4020
+Opcode: 000000
+Function: 100000
+
+Signal       Actual    Expected
+reg_dst      1         1
+reg_write    1         1
+alu_src      0         0
+alu_func     100000    100000
+mem_read     0         0
+mem_write    0         0
+mem_to_reg   0         0
+Result: PASS
+
+==========================================
+Total Tests : 15
+Passed      : 15
+Failed      : 0
+==========================================
+ALL TESTS PASSED
+control_tb.v:119: $finish called at 150000 (1ps)
