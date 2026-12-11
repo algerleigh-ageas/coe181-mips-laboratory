@@ -4,14 +4,15 @@
 
 **Lab completion status:** NOT DONE (completion not yet verified)
 
-**Progress:** Not assessed | **Last worked on:** ______ | **Blockers:** ______
+**Progress:** Sprint 0 scaffold prepared; local installation pending | **Last worked on:** 2026-12-11 | **Blockers:** Local extraction of instructor resources; Tasks 1–5, synthesis, evidence and interview pending.
 
 **Completion rule:** Change the lab completion status to DONE only after all instructor-required tasks and deliverables are completed and verified, including the interview where required. Optional recommendations do not block completion. An unverified lab remains NOT DONE in this tracker even if work exists elsewhere.
 
 ## Prerequisites and resources
 - [ ] Continue LAB7 project; group of two; synthesizable RTL except testbenches.
-- [ ] Read [standalone HTML](../LAB8/LAB8_Standalone.html) for ALU and serial register tables.
-- [ ] Download updated async_memory.v (initializes memory to 32'hADADADAD), Lab 7 tests and No-Branch Hello World via instructor Files links; not yet in repository.
+- [x] Read [standalone HTML](../LAB8/LAB8_Standalone.html) for ALU and serial register tables.
+- [ ] Install updated async_memory.v (initializes memory to 32'hADADADAD), Lab 7 tests and No-Branch Hello World locally. Original instructor files retrieved and verified; local-only because public redistribution permissions are unverified. See [LAB8 README](../LAB8/README.md).
+- [x] Prepare isolated LAB8 scaffold from LAB7; preserve LAB7 source and evidence.
 ## Task 1 — Control module/schematic
 - [ ] List mux selects, ALU function code, register write and memory control signals.
 - [ ] Create control module with instruction input and all output ports; connect to datapath and update labeled schematic.
@@ -50,6 +51,6 @@
 ## Completion log
 | Date | Completed work / evidence path | Remaining issues |
 |---|---|---|
-| | | |
+| 2026-12-11 | LAB8 scaffold and Quartus project prepared; official resources retrieved and verified separately. | Local extraction and tool verification; control and all Lab 8 tests pending. |
 
 - [ ] Final review against manual before submission.
