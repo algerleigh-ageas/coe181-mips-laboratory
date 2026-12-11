@@ -156,4 +156,16 @@ module processor(
         .select(mem_to_reg),
         .y(write_data)
     );
+
+        // control unit
+    control control_unit (
+        .instruction(instruction),
+        .alu_src(alu_src),
+        .alu_func(alu_func),
+        .reg_dst(reg_dst),
+        .mem_to_reg(mem_to_reg),
+        .reg_write(reg_write),
+        .mem_read(mem_read),
+        .mem_write(mem_write)
+    );
 endmodule
