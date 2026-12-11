@@ -4,7 +4,7 @@
 
 **Lab completion status:** NOT DONE (completion not yet verified)
 
-**Progress:** Local control implementation and integration compiled; Task 3 verified (15/15); waveform and terminal evidence recorded | **Last worked on:** 2026-12-11 | **Blockers:** Local RTL/testbench publication, updated RTL schematic, Tasks 4–5, synthesis/timing, report and interview pending.
+**Progress:** Control tests 15/15; correct integrated source and QSF committed; RTL schematic visually reviewed; Task 4 benchmark testbench prepared | **Blockers:** Archive RTL screenshots; execute Task 4, final synthesis/timing, Task 5, report and interview.
 
 **Completion rule:** Change the lab completion status to DONE only after all instructor-required tasks and deliverables are completed and verified, including the interview where required. Optional recommendations do not block completion. An unverified lab remains NOT DONE in this tracker even if work exists elsewhere.
 
@@ -16,8 +16,8 @@
 ## Task 1 — Control module/schematic
 - [x] List mux selects, ALU function code, register write and memory control signals.
 - [x] Create control module with instruction input and all output ports; connect to local datapath (Icarus compilation reported successful).
-- [ ] Add control.v to Quartus project and generate updated labeled schematic.
-- [ ] Commit local control.v, control_tb.v and integrated processor changes.
+- [x] Add control.v to Quartus project and generate updated labeled schematic (three local screenshots visually reviewed; archive pending).
+- [x] Commit local control.v, control_tb.v and integrated processor changes.
 ## Task 2 — Control implementation
 - [x] Decode LW, SW, ADD, ADDI, SUB, AND, OR, NOR, XOR.
 - [x] Combinational always @(*); assign every output on every path; no x don't-care assignments.
@@ -26,8 +26,9 @@
 - [x] Create control testbench covering at least one of each required instruction type; verify every output and capture waveform. Local simulation: 15/15 passed, 0 failed, 150 ns. [Waveform](../LAB8/images/control_tb_waveform.webp) | [Terminal results](../LAB8/results/control_tb_terminal.txt).
 ## Task 4 — Processor test, 5 us
 - [x] Extract lab7-test.inst_rom.memh, lab7-test.data_ram0–3.memh, .dis and .spim.s; path without spaces. Manual example uses older lab6-test filename; use actual supplied filename.
-- [ ] Set INIT_PROGRAM and INIT_PROGRAM0–3 to matching ROM/RAM images.
-- [ ] Use testbench.v; confirm PC reset to 32'h003FFFFC.
+- [x] Set INIT_PROGRAM and INIT_PROGRAM0–3 to matching ROM/RAM images.
+- [x] Prepare testbench.v for 5 us; confirm PC reset to 32'h003FFFFC in source.
+- [x] Derive benchmark register expectations from all 224 ROM/disassembly words; add nine automatic checks. Actual integrated simulation pending.
 - [ ] Compare .dis with waveforms: first instruction at 0x00400000 is 0x200a4000 (addi t2,zero,16384); verify register 10 receives 0x4000.
 - [ ] Simulate 5 us; capture all register values including human-readable hex words in registers 11–13, and waveform of all processor.v wires.
 - [ ] Run synthesis/place and route; record Fmax, minimum period (ns), total logic elements and total registers.
@@ -42,7 +43,7 @@
 ## Architect's Corner
 - [ ] Discuss opcode/control logic complexity and effect of additional complex instructions on clock speed (also repeated in In-Lab Tasks).
 ## Required report
-- [ ] Labeled updated schematic (Task 1).
+- [ ] Archive labeled updated schematic (Task 1; local screenshots reviewed).
 - [x] Control testbench waveform (Task 3).
 - [ ] lab7-test register screenshot at 5 us and nbhelloworld console screenshot.
 - [ ] Task 4/5 all-wire waveforms and synthesis statistics including minimum period.
@@ -55,5 +56,7 @@
 |---|---|---|
 | 2026-12-11 | LAB8 scaffold and Quartus project prepared; official resources retrieved and verified separately. | Local extraction and tool verification; control and all Lab 8 tests pending at scaffold stage. |
 | 2026-12-11 | Local control unit/integration compiled; 15/15 control tests passed; actual waveform and terminal output archived. | Publish local source changes, update Quartus schematic, complete benchmarks and synthesis. |
+
+| 2026-12-11 | Correct LAB8 integration and QSF published; RTL schematic inspected; Task 4 benchmark configuration and nine-check testbench prepared. | Run 5 us simulation, capture evidence, rerun full Quartus compilation with benchmark ROM, then Task 5. |
 
 - [ ] Final review against manual before submission.
