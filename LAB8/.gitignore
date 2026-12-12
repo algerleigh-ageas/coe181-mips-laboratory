@@ -12,3 +12,6 @@ output_files/
 # instructor resources (local only)
 /async_memory.v
 /benchmarks/
+
+/c5_pin_model_dump.txt
+/simulation/
