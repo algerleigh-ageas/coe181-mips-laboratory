@@ -4,7 +4,7 @@
 
 [Official standalone manual](LAB8_Standalone.html) | [Lab 8 checklist](../lab-to-do-list/lab8_to_do.md) | [Screenshot evidence](images/README.md) | [Architect's Corner](architects_corner.md)
 
-**Status (2026-12-12):** Required controller implemented; local control tests 15/15, Lab 7 benchmark checks 9/9, and No-Branch Hello World 11/11 characters at both 1 and 5 us. Full Quartus compilation and Fmax/resource screenshots are recorded. All benchmark source/configuration files and terminal logs used by the student are committed, except instructor resources deliberately kept local. Remaining: labeled final register screenshot, full Hello World processor waveforms, setup/hold review, ModelSim or approved alternative evidence, SPIM comparison, final report and interview. Do not mark the lab DONE yet.
+**Status (2026-12-12):** Required controller implemented; local control tests 15/15, Lab 7 benchmark checks 9/9, and No-Branch Hello World 11/11 characters at both 1 and 5 us. Full Quartus compilation and Fmax/resource screenshots are recorded. All benchmark source/configuration files and terminal logs used by the student are committed, except instructor resources deliberately kept local. All functional screenshots, multicorner internal-clock timing results and actual QtSPIM comparison are archived. Remaining: final report, interview, confirmation of group requirement and instructor acceptance of alternative simulation tools. External I/O constraints remain unverified. Do not mark the lab DONE yet.
 
 ## Workspace and instructor resources
 
@@ -63,7 +63,7 @@ gtkwave control_tb.vcd
 
 ## Task 4 — Integrated Lab 7 benchmark
 
-[Actual 5 us terminal log](results/lab7-test_terminal.txt) | [All processor signals](images/lab7_test_processor_5us.webp) | [Register waveform (labels cropped)](images/lab7_test_registers_5us.webp)
+[Actual 5 us terminal log](results/lab7-test_terminal.txt) | [All processor signals](images/lab7_test_processor_5us.webp) | [All 32 registers at 5 us (R0–R31 top to bottom)](images/lab7_test_registers_ordered_5us.webp)
 
 The PC resets to 003FFFFC and ROM fetches pc_next. Clock period: 20 ns; reset released at 200 ns. The supplied local run traces 224 defined instructions at addresses 00400000–0040037C. The first instruction is ADDI t2,zero,16384; the log confirms that R10 receives 00004000 at the first write. All nine automatic checks passed at 5 us.
 
@@ -79,7 +79,7 @@ The PC resets to 003FFFFC and ROM fetches pc_next. Clock period: 20 ns; reset re
 | Final R14 | 00000000 | 00000000 |
 | Final R20 | 20000000 | 20000000 |
 
-The log also displays all 32 architectural registers. R0 is hardwired to zero at the read ports; the physical array entry is not initialized. The remaining 25 registers are unwritten (xxxxxxxx). Four RAM readmemh warnings reflect intentionally empty input images. After the defined program the ROM can return unknown instructions; controller defaults prevent writes in this simulation. The integrated benchmark does not exercise AND; its decoding is covered by Task 3. The register waveform needs a replacement screenshot with names and the cursor at 5 us.
+The log also displays all 32 architectural registers. R0 is hardwired to zero at the read ports; the physical array entry is not initialized. The remaining 25 registers are unwritten (xxxxxxxx). Four RAM readmemh warnings reflect intentionally empty input images. After the defined program the ROM can return unknown instructions; controller defaults prevent writes in this simulation. The integrated benchmark does not exercise AND; its decoding is covered by Task 3. The replacement register waveform shows all 32 values in R0–R31 order from top to bottom, as confirmed by the student; GTKWave displays the same leaf signal name value[31:0] for each row. The terminal log identifies each register explicitly.
 
 ```powershell
 iverilog -g2012 -Wall -s testbench -o processor.out processor.v control.v pc.v adder.v mux2.v sign_extender.v register_file.v inst_rom.v alu.v data_memory.v async_memory.v serial_buf.v testbench.v
@@ -93,7 +93,7 @@ gtkwave lab7-test.vcd
 
 [Timing and synthesis record](results/timing_summary.md)
 
-The initial blank-ROM synthesis (174 warnings) is not the resource baseline. The initial loaded-program full compile reported 0 errors and 37 warnings before the SDC update. The successful post-SDC compilation reports 323 ALMs, 124 registers and 67,584 block-memory bits. The 50 MHz clock constraint is committed in processor.sdc and registered in processor.qsf. The lower of the two supplied Fmax values is 60.59 MHz (16.50 ns reciprocal period). Setup and hold slack and external I/O constraints remain unverified. No claim of full timing closure or physical board execution is made.
+The initial blank-ROM synthesis (174 warnings) is not the resource baseline. The initial loaded-program full compile reported 0 errors and 37 warnings before the SDC update. The successful post-SDC compilation reports 323 ALMs, 124 registers and 67,584 block-memory bits. The 50 MHz clock constraint is committed in processor.sdc and registered in processor.qsf. The lower of the two supplied Fmax values is 60.59 MHz (16.50 ns reciprocal period). The multicorner summary reports worst-case setup +1.748 ns, hold +0.241 ns and minimum pulse width +8.782 ns, with zero TNS. The slow 85 C model reports setup +1.748 ns and hold +0.519 ns. All reported internal-clock timing checks pass at 50 MHz. External I/O constraints remain unverified; no claim of full design timing closure or physical board execution is made.
 
 ## Task 5 — No-Branch Hello World
 
@@ -101,7 +101,7 @@ The initial blank-ROM synthesis (174 warnings) is not the resource baseline. The
 
 ![Serial output in ASCII with write pulses](images/hello_serial_ascii_1us.webp)
 
-Both runs produced the exact string Hello World (11/11 characters, PASS). The first character was observed at 370 ns and the last at 770 ns, with 40 ns between observed bytes. The testbench holds serial_ready_in high, as prescribed for the simulated fast serial link. The program does not poll Write Ready; the course manual explains why this can lose characters on real hardware and why SPIM may print only the first character. A separate local SPIM comparison has not been supplied.
+Both runs produced the exact string Hello World (11/11 characters, PASS). The first character was observed at 370 ns and the last at 770 ns, with 40 ns between observed bytes. The testbench holds serial_ready_in high, as prescribed for the simulated fast serial link. The program does not poll Write Ready; the course manual explains why this can lose characters on real hardware and why SPIM may print only the first character. The student also ran the original assembly in QtSPIM 9.1.24 with mapped I/O enabled, delayed branches/loads disabled, exception handler disabled and start address 0x00400000. The actual console displayed only H, matching the manual's prediction.
 
 ```powershell
 iverilog -g2012 -Wall -s hello_tb -o hello.out processor_hello.v control.v pc.v adder.v mux2.v sign_extender.v register_file.v inst_rom.v alu.v data_memory.v async_memory.v serial_buf.v hello_tb.v
@@ -114,7 +114,19 @@ gtkwave hello_1us.vcd
 gtkwave hello_5us.vcd
 ```
 
-The full 32-signal processor waveforms at 1 and 5 us and a console screenshot for the report remain pending. The archived serial screenshot is supplementary, not a substitute for all processor wires.
+### Display Out and SPIM comparison
+
+[Full processor waveform at 1 us](images/hello_processor_1us.webp) | [Full processor waveform at 5 us](images/hello_processor_5us.webp) | [1 us console screenshot](images/hello_terminal_1us.webp)
+
+| Simulator | Actual output | Characters |
+|---|---|---:|
+| Verilog / Icarus, 1 us | Hello World | 11/11 |
+| Verilog / Icarus, 5 us | Hello World | 11/11 |
+| QtSPIM 9.1.24 | H | 1/11 |
+
+![Actual QtSPIM console showing H](images/spim_hello_console.webp)
+
+The assembly writes each byte to 0xFFFF000C without polling the Write Ready register at 0xFFFF0008. The Verilog testbench assumes an always-ready serial link; SPIM models transmitter delay, so subsequent writes while busy are lost. This comparison is not a physical UART throughput measurement. No assembly changes were needed.
 
 ## Known limitations and handoff to LAB9
 

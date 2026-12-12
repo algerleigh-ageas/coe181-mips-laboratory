@@ -2,9 +2,9 @@
 
 **Source:** [Official standalone manual](../LAB8/LAB8_Standalone.html). See [LAB8 README](../LAB8/README.md) and [evidence index](../LAB8/images/README.md).
 
-**Lab completion status:** NOT DONE (functional tests successful; final evidence/report/interview not yet complete).
+**Lab completion status:** NOT DONE (technical exercises and evidence complete; formal report/interview not yet confirmed).
 
-**Progress (2026-12-12):** 15/15 control checks, 9/9 integrated checks, Hello World 11/11 characters at 1 us and 5 us, full compilation and two Fmax results recorded. All locally produced benchmark source/configuration and terminal logs are committed. Do not mark DONE until instructor-required evidence and interview are complete.
+**Progress (2026-12-12):** 15/15 control checks, 9/9 integrated checks, Hello World 11/11 characters at 1 us and 5 us, full compilation, two Fmax results, positive multicorner slack and actual QtSPIM output H recorded. All locally produced benchmark source/configuration and terminal logs are committed. Do not mark DONE until instructor-required evidence and interview are complete.
 
 ## Prerequisites and resources
 - [x] Preserve LAB7 and prepare LAB8 scaffold.
@@ -29,9 +29,9 @@
 - [x] Verify first PC, instruction and R10 write; simulate 5 us and compare all expected register values (9/9 checks).
 - [x] Archive [full terminal log](../LAB8/results/lab7-test_terminal.txt) and [all processor wires waveform](../LAB8/images/lab7_test_processor_5us.webp).
 - [x] Archive initial register waveform.
-- [ ] Replace register screenshot with all 32 named signals and cursor at 5 us.
+- [x] Archive [all 32 register waveforms at 5 us](../LAB8/images/lab7_test_registers_ordered_5us.webp), ordered R0–R31 top to bottom; names are explicit in the terminal log.
 - [x] Run full synthesis/place and route and record Fmax, minimum period, ALMs and registers. [Timing summary](../LAB8/results/timing_summary.md).
-- [ ] Review setup and hold slack, applicable timing models and remaining warnings/unconstrained I/O; no full closure claim yet.
+- [x] Review [multicorner internal-clock timing](../LAB8/images/quartus_multicorner_timing.webp): positive setup/hold/pulse-width margins, zero TNS at 50 MHz. External I/O constraints and final warning count remain unverified; no full design closure claim.
 
 ## Task 5 — No-Branch Hello World
 - [x] Configure separate processor_hello.v and hello_tb.v with matching memory images.
@@ -39,9 +39,9 @@
 - [x] Run 1 us simulation; exact Hello World output, 11/11 bytes. [Log](../LAB8/results/hello_1us_terminal.txt).
 - [x] Run 5 us interview repetition; exact Hello World output, 11/11 bytes. [Log](../LAB8/results/hello_5us_terminal.txt).
 - [x] Archive [ASCII serial output waveform](../LAB8/images/hello_serial_ascii_1us.webp).
-- [ ] Capture full processor wire waveforms at 1 us and 5 us.
-- [ ] Capture required console screenshot (ModelSim or approved alternative).
-- [ ] Compare with actual SPIM execution; manual predicts only first character prints in SPIM.
+- [x] Archive full processor wire waveforms at [1 us](../LAB8/images/hello_processor_1us.webp) and [5 us](../LAB8/images/hello_processor_5us.webp).
+- [x] Archive [Icarus console screenshot](../LAB8/images/hello_terminal_1us.webp); instructor approval of alternative remains pending.
+- [x] Compare with actual [QtSPIM execution](../LAB8/images/spim_hello_console.webp): H only, matching the manual.
 
 ## Architect's Corner
 - [x] Prepare [draft explanation](../LAB8/architects_corner.md).
@@ -49,7 +49,7 @@
 
 ## Report and interview
 - [x] Schematic, control tests, full logs and synthesis statistics archived.
-- [ ] Complete remaining screenshots above and final laboratory report.
+- [ ] Complete final laboratory report using the archived evidence.
 - [ ] Demonstrate both Hello World runs, all processor wires and synthesis statistics; answer Architect's Corner.
 - [ ] Confirm actual submission and interview completion.
 
@@ -62,3 +62,4 @@ The inherited instructor serial_buf.v never asserts serial read enable on Read D
 | 2026-12-11 | Scaffold, local instructor resources, 15/15 controller checks and integrated RTL schematic. | Benchmarks and full synthesis. |
 | 2026-12-12 | Lab 7 5 us 9/9; Hello World at 1 and 5 us 11/11 each; successful Quartus flow and Fmax screenshots; source, logs and screenshot archive published. | Remaining screenshots, slack review, SPIM, report and interview. |
 | 2026-12-12 | Repository documentation reconciled with actual recorded results; Architect's Corner draft and timing record added. | No fresh simulation/compilation performed; unresolved evidence remains open. |
+| 2026-12-12 | All 32 ordered registers, full Hello World waveforms and console, multicorner timing and QtSPIM H-only comparison verified and archived. | Final report, interview and alternative simulator approval. |

@@ -23,4 +23,16 @@ Evidence:
 - [0 C Fmax](../images/quartus_fmax_slow_0c.webp)
 - [Earlier pre-SDC full compilation](../images/quartus_full_compilation.png): 0 errors, 37 warnings. This count must not be attributed to the post-SDC run.
 
-The SDC file defines the internal clock only. Remaining setup/hold slack, all applicable timing corners, unconstrained external I/O and any other reported violations need review. The red Timing Analyzer label is not proof of a particular violation without the reports. No board programming is required by the Lab 8 manual. No fresh Quartus run was performed for this record.
+## Actual multicorner timing verification
+
+| Report | Slack (ns) | Endpoint/design-wide TNS (ns) |
+|---|---:|---:|
+| Slow 1100 mV 85 C setup | +1.748 | 0.000 |
+| Slow 1100 mV 85 C hold | +0.519 | 0.000 |
+| Multicorner worst-case setup | +1.748 | 0.000 |
+| Multicorner worst-case hold | +0.241 | 0.000 |
+| Multicorner minimum pulse width | +8.782 | 0.000 |
+
+[Setup summary](../images/quartus_setup_slow_85c.webp) | [Hold summary](../images/quartus_hold_slow_85c.webp) | [Multicorner summary](../images/quartus_multicorner_timing.webp)
+
+The reported internal-clock setup, hold and pulse-width checks pass at the 20 ns target period. Recovery/removal are N/A in the multicorner summary. The SDC defines the internal clock only, and the Unconstrained Paths section is red; external I/O timing is not established. No full design timing closure claim is made. The final post-SDC warning count was not supplied. No board programming is required by the Lab 8 manual. No fresh Quartus run was performed for this record.

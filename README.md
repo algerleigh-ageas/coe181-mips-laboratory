@@ -19,7 +19,7 @@ The original PDF and HTML exports are retained inside each lab folder. The stand
 | Stage | Observed status |
 |---|---|
 | Lab 7 | Component tests (11 + 25 checks), integration smoke test, schematic and preliminary synthesis documented; formal submission/interview unconfirmed. |
-| Lab 8 | All required control types implemented; 15/15 control checks, 9/9 integrated benchmark checks, Hello World 11/11 characters at both 1 us and 5 us. Quartus full compilation succeeded; 323 ALMs, 124 registers; lower of two reported Fmax results 60.59 MHz. Final evidence, timing review, report/interview pending. |
+| Lab 8 | All required control types implemented; 15/15 control checks, 9/9 integrated benchmark checks, Hello World 11/11 characters at both 1 us and 5 us. Quartus full compilation succeeded; 323 ALMs, 124 registers; lower of two reported Fmax results 60.59 MHz. All functional screenshots archived; internal-clock timing passes at 50 MHz; QtSPIM prints H as expected. Final report/interview and alternative simulator approval pending. |
 | Lab 9 | Manual/checklist present; implementation not started. |
 
 See [LAB7 evidence](LAB7/README.md), [LAB8 evidence and reproduction commands](LAB8/README.md), and [LAB8 checklist](lab-to-do-list/lab8_to_do.md). No new simulations were performed during this documentation reconciliation.
@@ -50,7 +50,8 @@ Inspect the testbench before interpreting timing: the present copy toggles clock
 - [x] Verify all seven control signals, 15/15 checks; archive schematic and waveform.
 - [x] Run Lab 7 benchmark for 5 us, 9/9 checks, and Hello World at 1 and 5 us, 11/11 bytes each.
 - [x] Run Quartus full compilation; archive Fmax and resource evidence, clock constraint, and actual terminal logs.
-- [ ] Complete labeled register screenshot, full Hello World waveforms and console screenshot, SPIM comparison, timing slack review, final report and interview.
+- [x] Archive ordered register screenshot, full Hello World waveforms and console, multicorner timing and actual QtSPIM comparison.
+- [ ] Complete final report and interview; confirm simulator acceptance.
 
 The [LAB8 README](LAB8/README.md) contains exact compile commands, known limitations and all evidence links. Use either processor.v or processor_hello.v, never both in one compile; both declare module processor. Keep the verified RTL baseline intact.
 
@@ -93,4 +94,4 @@ Commit intended paths only; push to lab7-to-lab9. Do not merge this reduced tree
 
 ## Immediate next step
 
-Finish the outstanding LAB8 evidence and timing review listed in the [Lab 8 checklist](lab-to-do-list/lab8_to_do.md). Confirm the final report/interview requirements, then extend the preserved LAB8 baseline in LAB9. The instructor's local-only assets must be obtained before running the corresponding programs.
+Finish the LAB8 report and interview listed in the [Lab 8 checklist](lab-to-do-list/lab8_to_do.md). Confirm the final report/interview requirements, then extend the preserved LAB8 baseline in LAB9. The instructor's local-only assets must be obtained before running the corresponding programs.
