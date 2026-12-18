@@ -1,0 +1,5 @@
+"Benchmark","Status","ROMWords","StaticNonNOP","Cycles","Executed","ExecutedNOPs","ExecutedZeroAdds","ExecutedNonNOP","SLL","SRA","SerialBytes","CPI","Execution_ns","Details"
+"nbhelloworld","PASS","40","27","40","40","13","0","27","0","0","11","1","800",""
+"hello_world","PASS","348","266","554","554","126","0","428","0","0","12","1","11080",""
+"fib","PASS","400","308","4159","4159","900","0","3259","30","30","27","1","83180",""
+"lab8-test","PASS","68","62","89","89","7","11","82","0","0","11","1","1780",""

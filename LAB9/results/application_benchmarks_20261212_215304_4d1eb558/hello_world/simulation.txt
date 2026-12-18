@@ -1,0 +1,24 @@
+﻿VCD info: dumpfile application_benchmark.vcd opened for output.
+SERIAL cycle=58 pc=004004ec byte=48
+SERIAL cycle=100 pc=004004ec byte=65
+SERIAL cycle=142 pc=004004ec byte=6c
+SERIAL cycle=184 pc=004004ec byte=6c
+SERIAL cycle=226 pc=004004ec byte=6f
+SERIAL cycle=268 pc=004004ec byte=20
+SERIAL cycle=310 pc=004004ec byte=57
+SERIAL cycle=352 pc=004004ec byte=6f
+SERIAL cycle=394 pc=004004ec byte=72
+SERIAL cycle=436 pc=004004ec byte=6c
+SERIAL cycle=478 pc=004004ec byte=64
+SERIAL cycle=520 pc=004004ec byte=0a
+Completion PC: 00400020
+Cycles: 554
+Executed instructions: 554
+Executed canonical NOPs: 126
+Executed add zero,zero,zero: 0
+Executed SLL: 0
+Executed SRA: 0
+Serial bytes: 12
+Execution time ns: 11080
+APPLICATION BENCHMARK PASSED
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\application_benchmark_tb.v:112: $finish called at 11291000 (1ps)

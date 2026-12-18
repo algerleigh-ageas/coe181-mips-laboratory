@@ -1,0 +1,43 @@
+Instruction,Outcome,VCD,Commit_ns,PC,Machine_word,Next_PC,Result,Figure
+ADD,,regression_waveforms/baseline_processor/lab7-test.vcd,250.0,00400004,014A5020,00400008,A=00004000; B=00004000; R10=00008000.,01_ADD.png
+ADDU,,regression_waveforms/immediate_logic/immediate_logic_tb.vcd,410.0,00400024,012A8821,00400028,A=00008001; B=0000FFFF; R17=00018000.,02_ADDU.png
+SUB,,regression_waveforms/baseline_processor/lab7-test.vcd,2190.0,00400188,01946022,0040018C,A=FFFFFFFF; B=08000000; R12=F7FFFFFF.,03_SUB.png
+SUBU,,regression_waveforms/immediate_logic/immediate_logic_tb.vcd,430.0,00400028,012A9023,0040002C,A=00008001; B=0000FFFF; R18=FFFF8002.,04_SUBU.png
+AND,,regression_waveforms/immediate_logic/immediate_logic_tb.vcd,450.0,0040002C,010F9824,00400030,A=FFFFFFFF; B=FFFF8000; R19=FFFF8000.,05_AND.png
+OR,,regression_waveforms/baseline_processor/lab7-test.vcd,1830.0,00400140,01745825,00400144,A=10000000; B=08000000; R11=18000000.,06_OR.png
+XOR,,regression_waveforms/baseline_processor/lab7-test.vcd,3210.0,00400254,018D6026,00400258,A=F213FFFF; B=FFFFF212; R12=0DEC0DED.,07_XOR.png
+NOR,,regression_waveforms/baseline_processor/lab7-test.vcd,4630.0,00400370,01AE6827,00400374,A=0621A410; B=3D00F531; R13=C0DE0ACE.,08_NOR.png
+SLT,,regression_waveforms/upper_compare/upper_compare_tb.vcd,370.0,0040001C,01AE782A,00400020,A=FFFFFFFF; B=00000001; R15=00000001.,09_SLT.png
+SLTU,,regression_waveforms/upper_compare/upper_compare_tb.vcd,430.0,00400028,01CD902B,0040002C,A=00000001; B=FFFFFFFF; R18=00000001.,10_SLTU.png
+ADDI,,regression_waveforms/baseline_processor/lab7-test.vcd,2090.0,00400174,216B0003,00400178,A=1AB00000; B=00000003; R11=1AB00003.,11_ADDI.png
+ADDIU,,regression_waveforms/immediate_logic/immediate_logic_tb.vcd,370.0,0040001C,240F8000,00400020,A=00000000; B=FFFF8000; R15=FFFF8000.,12_ADDIU.png
+ANDI,,regression_waveforms/immediate_logic/immediate_logic_tb.vcd,250.0,00400004,31098001,00400008,A=FFFFFFFF; B=00008001; R9=00008001.,13_ANDI.png
+ORI,,regression_waveforms/immediate_logic/immediate_logic_tb.vcd,330.0,00400014,352D7FFE,00400018,A=00008001; B=00007FFE; R13=0000FFFF.,14_ORI.png
+XORI,,regression_waveforms/immediate_logic/immediate_logic_tb.vcd,290.0,0040000C,390BFFFF,00400010,A=FFFFFFFF; B=0000FFFF; R11=FFFF0000.,15_XORI.png
+LUI,,regression_waveforms/upper_compare/upper_compare_tb.vcd,230.0,00400000,3C081234,00400004,Immediate=1234; R8=12340000.,16_LUI.png
+LW,,regression_waveforms/load_size/load_size_tb.vcd,750.0,00400068,8D0F0004,0040006C,Address=10000004; memory word=7F018000; R15=7F018000.,17_LW.png
+LB,,regression_waveforms/load_size/load_size_tb.vcd,410.0,00400024,810B0001,00400028,Address=10000001; memory word=8000FF78; R11=FFFFFFFF.,18_LB.png
+LBU,,regression_waveforms/load_size/load_size_tb.vcd,430.0,00400028,910C0001,0040002C,Address=10000001; memory word=8000FF78; R12=000000FF.,19_LBU.png
+LH,,regression_waveforms/load_size/load_size_tb.vcd,570.0,00400044,850D0002,00400048,Address=10000002; memory word=8000FF78; R13=FFFF8000.,20_LH.png
+LHU,,regression_waveforms/load_size/load_size_tb.vcd,590.0,00400048,950E0002,0040004C,Address=10000002; memory word=8000FF78; R14=00008000.,21_LHU.png
+SW,,regression_waveforms/store_size/store_size_tb.vcd,350.0,00400018,AD090004,0040001C,Address=10000004; store data=12345678; size=11; write enabled.,22_SW.png
+SB,,regression_waveforms/store_size/store_size_tb.vcd,430.0,00400028,A10A0001,0040002C,Address=10000001; store data=A1B2C3D4; size=00; write enabled.,23_SB.png
+SH,,regression_waveforms/store_size/store_size_tb.vcd,610.0,0040004C,A50A0002,00400050,Address=10000002; store data=A1B2C3D4; size=01; write enabled.,24_SH.png
+BEQ,taken,regression_waveforms/branch_equal/branch_equal_tb.vcd,350.0,00400018,11090001,00400020,A=00000005; B=00000005; branch_taken=1; next PC=00400020.,25_BEQ.png
+BEQ,not taken,regression_waveforms/branch_equal/branch_equal_tb.vcd,370.0,00400020,110A0001,00400024,A=00000005; B=FFFFFFFF; branch_taken=0; next PC=00400024.,25_BEQ.png
+BNE,taken,regression_waveforms/branch_equal/branch_equal_tb.vcd,410.0,00400028,150A0001,00400030,A=00000005; B=FFFFFFFF; branch_taken=1; next PC=00400030.,26_BNE.png
+BNE,not taken,regression_waveforms/branch_equal/branch_equal_tb.vcd,430.0,00400030,15090001,00400034,A=00000005; B=00000005; branch_taken=0; next PC=00400034.,26_BNE.png
+BLTZ,taken,regression_waveforms/branch_signed/branch_signed_tb.vcd,370.0,0040001C,05000001,00400024,A=FFFFFFFF; branch_taken=1; next PC=00400024.,27_BLTZ.png
+BLTZ,not taken,regression_waveforms/branch_signed/branch_signed_tb.vcd,430.0,0040002C,05200001,00400030,A=00000001; branch_taken=0; next PC=00400030.,27_BLTZ.png
+BGEZ,taken,regression_waveforms/branch_signed/branch_signed_tb.vcd,590.0,00400054,05210001,0040005C,A=00000001; branch_taken=1; next PC=0040005C.,28_BGEZ.png
+BGEZ,not taken,regression_waveforms/branch_signed/branch_signed_tb.vcd,530.0,00400044,05010001,00400048,A=FFFFFFFF; branch_taken=0; next PC=00400048.,28_BGEZ.png
+BLEZ,taken,regression_waveforms/branch_signed/branch_signed_tb.vcd,670.0,0040006C,19000001,00400074,A=FFFFFFFF; branch_taken=1; next PC=00400074.,29_BLEZ.png
+BLEZ,not taken,regression_waveforms/branch_signed/branch_signed_tb.vcd,710.0,0040007C,19200001,00400080,A=00000001; branch_taken=0; next PC=00400080.,29_BLEZ.png
+BGTZ,taken,regression_waveforms/branch_signed/branch_signed_tb.vcd,890.0,004000A4,1D200001,004000AC,A=00000001; branch_taken=1; next PC=004000AC.,30_BGTZ.png
+BGTZ,not taken,regression_waveforms/branch_signed/branch_signed_tb.vcd,810.0,00400094,1D000001,00400098,A=FFFFFFFF; branch_taken=0; next PC=00400098.,30_BGTZ.png
+J,,regression_waveforms/jump_basic/jump_basic_tb.vcd,290.0,0040000C,08100006,00400018,Jump to 00400018; register write disabled.,31_J.png
+JR,,regression_waveforms/jump_basic/jump_basic_tb.vcd,310.0,00400018,01200008,00400020,Jump to 00400020; register write disabled.,32_JR.png
+JAL,,regression_waveforms/jump_link/jump_link_tb.vcd,310.0,00400010,0C100028,004000A0,Jump to 004000A0; link R31=PC+4=00400014.,33_JAL.png
+JALR,,regression_waveforms/jump_link/jump_link_tb.vcd,550.0,00400020,01408009,004000C0,Jump to 004000C0; link R16=PC+4=00400024.,34_JALR.png
+SLL,,regression_waveforms/shift_main/shift_tb.vcd,1230.0,004000C8,00084E00,004000CC,R[rt]=80000080; shamt=24; R9=80000000.,35_SLL.png
+SRA,,regression_waveforms/shift_main/shift_tb.vcd,1250.0,004000CC,00085603,004000D0,R[rt]=80000080; shamt=24; R10=FFFFFF80.,36_SRA.png

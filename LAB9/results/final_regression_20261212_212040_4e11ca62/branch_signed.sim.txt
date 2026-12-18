@@ -1,0 +1,160 @@
+﻿WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:64: $readmemh(benchmarks/lab7-test/lab7-test.data_ram0.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:65: $readmemh(benchmarks/lab7-test/lab7-test.data_ram1.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:66: $readmemh(benchmarks/lab7-test/lab7-test.data_ram2.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:67: $readmemh(benchmarks/lab7-test/lab7-test.data_ram3.memh): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile branch_signed_tb.vcd opened for output.
+negative -1 PC=00400000 INST=2008ffff A=00000000 taken=0 target=00400000 next=00400004 expected=00400004
+PASS: negative -1
+positive +1 PC=00400004 INST=20090001 A=00000000 taken=0 target=0040000c next=00400008 expected=00400008
+PASS: positive +1
+minimum signed PC=00400008 INST=3c0a8000 A=00000000 taken=0 target=003e000c next=0040000c expected=0040000c
+PASS: minimum signed
+maximum signed upper PC=0040000c INST=3c0b7fff A=00000000 taken=0 target=0042000c next=00400010 expected=00400010
+PASS: maximum signed upper
+maximum signed lower PC=00400010 INST=356bffff A=7fff0000 taken=0 target=00400010 next=00400014 expected=00400014
+PASS: maximum signed lower
+fallthrough counter PC=00400014 INST=200c0000 A=00000000 taken=0 target=00400018 next=00400018 expected=00400018
+PASS: fallthrough counter
+poison sentinel PC=00400018 INST=200d0000 A=00000000 taken=0 target=0040001c next=0040001c expected=0040001c
+PASS: poison sentinel
+BLTZ negative PC=0040001c INST=05000001 A=ffffffff taken=1 target=00400024 next=00400024 expected=00400024
+PASS: BLTZ negative
+BLTZ zero PC=00400024 INST=04000001 A=00000000 taken=0 target=0040002c next=00400028 expected=00400028
+PASS: BLTZ zero
+fallthrough BLTZ zero PC=00400028 INST=218c0001 A=00000000 taken=0 target=00400030 next=0040002c expected=0040002c
+PASS: fallthrough BLTZ zero
+BLTZ positive PC=0040002c INST=05200001 A=00000001 taken=0 target=00400034 next=00400030 expected=00400030
+PASS: BLTZ positive
+fallthrough BLTZ positive PC=00400030 INST=218c0001 A=00000001 taken=0 target=00400038 next=00400034 expected=00400034
+PASS: fallthrough BLTZ positive
+BLTZ minimum signed PC=00400034 INST=05400001 A=80000000 taken=1 target=0040003c next=0040003c expected=0040003c
+PASS: BLTZ minimum signed
+BLTZ maximum signed PC=0040003c INST=05600001 A=7fffffff taken=0 target=00400044 next=00400040 expected=00400040
+PASS: BLTZ maximum signed
+fallthrough BLTZ maximum signed PC=00400040 INST=218c0001 A=00000002 taken=0 target=00400048 next=00400044 expected=00400044
+PASS: fallthrough BLTZ maximum signed
+BGEZ negative PC=00400044 INST=05010001 A=ffffffff taken=0 target=0040004c next=00400048 expected=00400048
+PASS: BGEZ negative
+fallthrough BGEZ negative PC=00400048 INST=218c0001 A=00000003 taken=0 target=00400050 next=0040004c expected=0040004c
+PASS: fallthrough BGEZ negative
+BGEZ zero PC=0040004c INST=04010001 A=00000000 taken=1 target=00400054 next=00400054 expected=00400054
+PASS: BGEZ zero
+BGEZ positive PC=00400054 INST=05210001 A=00000001 taken=1 target=0040005c next=0040005c expected=0040005c
+PASS: BGEZ positive
+BGEZ minimum signed PC=0040005c INST=05410001 A=80000000 taken=0 target=00400064 next=00400060 expected=00400060
+PASS: BGEZ minimum signed
+fallthrough BGEZ minimum signed PC=00400060 INST=218c0001 A=00000004 taken=0 target=00400068 next=00400064 expected=00400064
+PASS: fallthrough BGEZ minimum signed
+BGEZ maximum signed PC=00400064 INST=05610001 A=7fffffff taken=1 target=0040006c next=0040006c expected=0040006c
+PASS: BGEZ maximum signed
+BLEZ negative PC=0040006c INST=19000001 A=ffffffff taken=1 target=00400074 next=00400074 expected=00400074
+PASS: BLEZ negative
+BLEZ zero PC=00400074 INST=18000001 A=00000000 taken=1 target=0040007c next=0040007c expected=0040007c
+PASS: BLEZ zero
+BLEZ positive PC=0040007c INST=19200001 A=00000001 taken=0 target=00400084 next=00400080 expected=00400080
+PASS: BLEZ positive
+fallthrough BLEZ positive PC=00400080 INST=218c0001 A=00000005 taken=0 target=00400088 next=00400084 expected=00400084
+PASS: fallthrough BLEZ positive
+BLEZ minimum signed PC=00400084 INST=19400001 A=80000000 taken=1 target=0040008c next=0040008c expected=0040008c
+PASS: BLEZ minimum signed
+BLEZ maximum signed PC=0040008c INST=19600001 A=7fffffff taken=0 target=00400094 next=00400090 expected=00400090
+PASS: BLEZ maximum signed
+fallthrough BLEZ maximum signed PC=00400090 INST=218c0001 A=00000006 taken=0 target=00400098 next=00400094 expected=00400094
+PASS: fallthrough BLEZ maximum signed
+BGTZ negative PC=00400094 INST=1d000001 A=ffffffff taken=0 target=0040009c next=00400098 expected=00400098
+PASS: BGTZ negative
+fallthrough BGTZ negative PC=00400098 INST=218c0001 A=00000007 taken=0 target=004000a0 next=0040009c expected=0040009c
+PASS: fallthrough BGTZ negative
+BGTZ zero PC=0040009c INST=1c000001 A=00000000 taken=0 target=004000a4 next=004000a0 expected=004000a0
+PASS: BGTZ zero
+fallthrough BGTZ zero PC=004000a0 INST=218c0001 A=00000008 taken=0 target=004000a8 next=004000a4 expected=004000a4
+PASS: fallthrough BGTZ zero
+BGTZ positive PC=004000a4 INST=1d200001 A=00000001 taken=1 target=004000ac next=004000ac expected=004000ac
+PASS: BGTZ positive
+BGTZ minimum signed PC=004000ac INST=1d400001 A=80000000 taken=0 target=004000b4 next=004000b0 expected=004000b0
+PASS: BGTZ minimum signed
+fallthrough BGTZ minimum signed PC=004000b0 INST=218c0001 A=00000009 taken=0 target=004000b8 next=004000b4 expected=004000b4
+PASS: fallthrough BGTZ minimum signed
+BGTZ maximum signed PC=004000b4 INST=1d600001 A=7fffffff taken=1 target=004000bc next=004000bc expected=004000bc
+PASS: BGTZ maximum signed
+BLTZ skip poison register PC=004000bc INST=05000001 A=ffffffff taken=1 target=004000c4 next=004000c4 expected=004000c4
+PASS: BLTZ skip poison register
+data base PC=004000c4 INST=3c0e1000 A=00000000 taken=0 target=004040c8 next=004000c8 expected=004000c8
+PASS: data base
+store -1 PC=004000c8 INST=adc80000 A=10000000 taken=0 target=004000cc next=004000cc expected=004000cc
+PASS: store -1
+load -1 PC=004000cc INST=8dcf0000 A=10000000 taken=0 target=004000d0 next=004000d0 expected=004000d0
+PASS: load -1
+BLTZ immediately after LW PC=004000d0 INST=05e00001 A=ffffffff taken=1 target=004000d8 next=004000d8 expected=004000d8
+PASS: BLTZ immediately after LW
+read preserved memory PC=004000d8 INST=8dd00000 A=10000000 taken=0 target=004000dc next=004000dc expected=004000dc
+PASS: read preserved memory
+negative loop initial PC=004000dc INST=2011fffd A=00000000 taken=0 target=004000d4 next=004000e0 expected=004000e0
+PASS: negative loop initial
+negative loop increment PC=004000e0 INST=22310001 A=fffffffd taken=0 target=004000e8 next=004000e4 expected=004000e4
+PASS: negative loop increment
+BLTZ backward loop PC=004000e4 INST=0620fffe A=fffffffe taken=1 target=004000e0 next=004000e0 expected=004000e0
+PASS: BLTZ backward loop
+negative loop increment PC=004000e0 INST=22310001 A=fffffffe taken=0 target=004000e8 next=004000e4 expected=004000e4
+PASS: negative loop increment
+BLTZ backward loop PC=004000e4 INST=0620fffe A=ffffffff taken=1 target=004000e0 next=004000e0 expected=004000e0
+PASS: BLTZ backward loop
+negative loop increment PC=004000e0 INST=22310001 A=ffffffff taken=0 target=004000e8 next=004000e4 expected=004000e4
+PASS: negative loop increment
+BLTZ backward loop PC=004000e4 INST=0620fffe A=00000000 taken=0 target=004000e0 next=004000e8 expected=004000e8
+PASS: BLTZ backward loop
+positive loop initial PC=004000e8 INST=20120003 A=00000000 taken=0 target=004000f8 next=004000ec expected=004000ec
+PASS: positive loop initial
+positive loop decrement PC=004000ec INST=2252ffff A=00000003 taken=0 target=004000ec next=004000f0 expected=004000f0
+PASS: positive loop decrement
+BGTZ backward loop PC=004000f0 INST=1e40fffe A=00000002 taken=1 target=004000ec next=004000ec expected=004000ec
+PASS: BGTZ backward loop
+positive loop decrement PC=004000ec INST=2252ffff A=00000002 taken=0 target=004000ec next=004000f0 expected=004000f0
+PASS: positive loop decrement
+BGTZ backward loop PC=004000f0 INST=1e40fffe A=00000001 taken=1 target=004000ec next=004000ec expected=004000ec
+PASS: BGTZ backward loop
+positive loop decrement PC=004000ec INST=2252ffff A=00000001 taken=0 target=004000ec next=004000f0 expected=004000f0
+PASS: positive loop decrement
+BGTZ backward loop PC=004000f0 INST=1e40fffe A=00000000 taken=0 target=004000ec next=004000f4 expected=004000f4
+PASS: BGTZ backward loop
+nonnegative loop initial PC=004000f4 INST=20130001 A=00000000 taken=0 target=004000fc next=004000f8 expected=004000f8
+PASS: nonnegative loop initial
+nonnegative loop decrement PC=004000f8 INST=2273ffff A=00000001 taken=0 target=004000f8 next=004000fc expected=004000fc
+PASS: nonnegative loop decrement
+BGEZ backward loop PC=004000fc INST=0661fffe A=00000000 taken=1 target=004000f8 next=004000f8 expected=004000f8
+PASS: BGEZ backward loop
+nonnegative loop decrement PC=004000f8 INST=2273ffff A=00000000 taken=0 target=004000f8 next=004000fc expected=004000fc
+PASS: nonnegative loop decrement
+BGEZ backward loop PC=004000fc INST=0661fffe A=ffffffff taken=0 target=004000f8 next=00400100 expected=00400100
+PASS: BGEZ backward loop
+nonpositive loop initial PC=00400100 INST=2014ffff A=00000000 taken=0 target=00400100 next=00400104 expected=00400104
+PASS: nonpositive loop initial
+nonpositive loop increment PC=00400104 INST=22940001 A=ffffffff taken=0 target=0040010c next=00400108 expected=00400108
+PASS: nonpositive loop increment
+BLEZ backward loop PC=00400108 INST=1a80fffe A=00000000 taken=1 target=00400104 next=00400104 expected=00400104
+PASS: BLEZ backward loop
+nonpositive loop increment PC=00400104 INST=22940001 A=00000000 taken=0 target=0040010c next=00400108 expected=00400108
+PASS: nonpositive loop increment
+BLEZ backward loop PC=00400108 INST=1a80fffe A=00000001 taken=0 target=00400104 next=0040010c expected=0040010c
+PASS: BLEZ backward loop
+BGEZ zero displacement PC=0040010c INST=04010000 A=00000000 taken=1 target=00400110 next=00400110 expected=00400110
+PASS: BGEZ zero displacement
+BGTZ zero not taken backward PC=00400110 INST=1c00ffff A=00000000 taken=0 target=00400110 next=00400114 expected=00400114
+PASS: BGTZ zero not taken backward
+unsupported REGIMM rt=2 PC=00400114 INST=05020001 A=ffffffff taken=0 target=0040011c next=00400118 expected=00400118
+PASS: unsupported REGIMM rt=2
+unsupported BLEZ rt=1 PC=00400118 INST=19010001 A=ffffffff taken=0 target=00400120 next=0040011c expected=0040011c
+PASS: unsupported BLEZ rt=1
+unsupported BGTZ rt=1 PC=0040011c INST=1d210001 A=00000001 taken=0 target=00400124 next=00400120 expected=00400120
+PASS: unsupported BGTZ rt=1
+completion marker PC=00400120 INST=20151234 A=00000000 taken=0 target=004049f4 next=00400124 expected=00400124
+PASS: completion marker
+BGEZ self branch PC=00400124 INST=0401ffff A=00000000 taken=1 target=00400124 next=00400124 expected=00400124
+PASS: BGEZ self branch
+Reset/restart and final state checks passed
+==========================================
+Total Tests : 74
+Passed      : 74
+Failed      : 0
+ALL 74 SIGNED BRANCH CHECKS PASSED
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\branch_signed_tb.v:277: $finish called at 1731000 (1ps)

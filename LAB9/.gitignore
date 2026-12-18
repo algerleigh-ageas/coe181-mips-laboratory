@@ -1,0 +1,39 @@
+# Local simulation artifacts
+*.out
+*.vcd
+*.vvp
+
+# quartus generated files
+db/
+incremental_db/
+output_files/
+*.qws
+
+# instructor resources (local only)
+/async_memory.v
+/benchmarks/
+
+/c5_pin_model_dump.txt
+/simulation/
+
+# Recursive instructor-provided resource exclusions
+**/async_memory.v
+**/benchmarks/
+**/c5_pin_model_dump.txt
+**/simulation/
+
+# Generated Quartus and simulation artifacts
+**/db/
+**/incremental_db/
+**/output_files/
+**/*.qws
+**/*.vcd
+**/*.vvp
+**/*.out
+**/*.sof
+**/*.pof
+**/*.jic
+
+# Temporary backups
+**/uart_backup_*/
+**/backup_*/

@@ -1,0 +1,88 @@
+﻿WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:64: $readmemh(benchmarks/lab7-test/lab7-test.data_ram0.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:65: $readmemh(benchmarks/lab7-test/lab7-test.data_ram1.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:66: $readmemh(benchmarks/lab7-test/lab7-test.data_ram2.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:67: $readmemh(benchmarks/lab7-test/lab7-test.data_ram3.memh): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile branch_equal_tb.vcd opened for output.
+A setup PC=00400000 INST=20080005 A=00000000 B=xxxxxxxx taken=0 target=00400018 next=00400004 expected=00400004
+PASS: A setup
+Equal setup PC=00400004 INST=20090005 A=00000000 B=xxxxxxxx taken=0 target=0040001c next=00400008 expected=00400008
+PASS: Equal setup
+Negative setup PC=00400008 INST=200affff A=00000000 B=xxxxxxxx taken=0 target=00400008 next=0040000c expected=0040000c
+PASS: Negative setup
+Poison sentinel PC=0040000c INST=200b0000 A=00000000 B=xxxxxxxx taken=0 target=00400010 next=00400010 expected=00400010
+PASS: Poison sentinel
+Loop counter PC=00400010 INST=200c0000 A=00000000 B=xxxxxxxx taken=0 target=00400014 next=00400014 expected=00400014
+PASS: Loop counter
+Loop limit PC=00400014 INST=200d0003 A=00000000 B=xxxxxxxx taken=0 target=00400024 next=00400018 expected=00400018
+PASS: Loop limit
+BEQ equal forward PC=00400018 INST=11090001 A=00000005 B=00000005 taken=1 target=00400020 next=00400020 expected=00400020
+PASS: BEQ equal forward
+BEQ unequal fallthrough PC=00400020 INST=110a0001 A=00000005 B=ffffffff taken=0 target=00400028 next=00400024 expected=00400024
+PASS: BEQ unequal fallthrough
+Fallthrough after BEQ PC=00400024 INST=216b0001 A=00000000 B=00000000 taken=0 target=0040002c next=00400028 expected=00400028
+PASS: Fallthrough after BEQ
+BNE unequal forward PC=00400028 INST=150a0001 A=00000005 B=ffffffff taken=1 target=00400030 next=00400030 expected=00400030
+PASS: BNE unequal forward
+BNE equal fallthrough PC=00400030 INST=15090001 A=00000005 B=00000005 taken=0 target=00400038 next=00400034 expected=00400034
+PASS: BNE equal fallthrough
+Fallthrough after BNE PC=00400034 INST=216b0001 A=00000001 B=00000001 taken=0 target=0040003c next=00400038 expected=00400038
+PASS: Fallthrough after BNE
+BEQ zero displacement PC=00400038 INST=10000000 A=00000000 B=00000000 taken=1 target=0040003c next=0040003c expected=0040003c
+PASS: BEQ zero displacement
+BNE zero registers not taken PC=0040003c INST=14000001 A=00000000 B=00000000 taken=0 target=00400044 next=00400040 expected=00400040
+PASS: BNE zero registers not taken
+Loop increment PC=00400040 INST=218c0001 A=00000000 B=00000000 taken=0 target=00400048 next=00400044 expected=00400044
+PASS: Loop increment
+BNE backward loop PC=00400044 INST=158dfffe A=00000001 B=00000003 taken=1 target=00400040 next=00400040 expected=00400040
+PASS: BNE backward loop
+Loop increment PC=00400040 INST=218c0001 A=00000001 B=00000001 taken=0 target=00400048 next=00400044 expected=00400044
+PASS: Loop increment
+BNE backward loop PC=00400044 INST=158dfffe A=00000002 B=00000003 taken=1 target=00400040 next=00400040 expected=00400040
+PASS: BNE backward loop
+Loop increment PC=00400040 INST=218c0001 A=00000002 B=00000002 taken=0 target=00400048 next=00400044 expected=00400044
+PASS: Loop increment
+BNE backward loop PC=00400044 INST=158dfffe A=00000003 B=00000003 taken=0 target=00400040 next=00400048 expected=00400048
+PASS: BNE backward loop
+BEQ loop setup PC=00400048 INST=200e0002 A=00000000 B=xxxxxxxx taken=0 target=00400054 next=0040004c expected=0040004c
+PASS: BEQ loop setup
+Loop decrement PC=0040004c INST=21ceffff A=00000002 B=00000002 taken=0 target=0040004c next=00400050 expected=00400050
+PASS: Loop decrement
+BEQ loop exit PC=00400050 INST=11c00002 A=00000001 B=00000000 taken=0 target=0040005c next=00400054 expected=00400054
+PASS: BEQ loop exit
+BEQ backward PC=00400054 INST=1000fffd A=00000000 B=00000000 taken=1 target=0040004c next=0040004c expected=0040004c
+PASS: BEQ backward
+Loop decrement PC=0040004c INST=21ceffff A=00000001 B=00000001 taken=0 target=0040004c next=00400050 expected=00400050
+PASS: Loop decrement
+BEQ loop exit PC=00400050 INST=11c00002 A=00000000 B=00000000 taken=1 target=0040005c next=0040005c expected=0040005c
+PASS: BEQ loop exit
+BEQ negative equality PC=0040005c INST=114a0001 A=ffffffff B=ffffffff taken=1 target=00400064 next=00400064 expected=00400064
+PASS: BEQ negative equality
+BNE negative vs positive PC=00400064 INST=15480001 A=ffffffff B=00000005 taken=1 target=0040006c next=0040006c expected=0040006c
+PASS: BNE negative vs positive
+Data base PC=0040006c INST=3c0f1000 A=00000000 B=xxxxxxxx taken=0 target=00404070 next=00400070 expected=00400070
+PASS: Data base
+SW seed PC=00400070 INST=ade80000 A=10000000 B=00000005 taken=0 target=00400074 next=00400074 expected=00400074
+PASS: SW seed
+LW immediately before BEQ PC=00400074 INST=8df00000 A=10000000 B=xxxxxxxx taken=0 target=00400078 next=00400078 expected=00400078
+PASS: LW immediately before BEQ
+BEQ dependent on load PC=00400078 INST=12080001 A=00000005 B=00000005 taken=1 target=00400080 next=00400080 expected=00400080
+PASS: BEQ dependent on load
+LW memory preservation PC=00400080 INST=8df10000 A=10000000 B=xxxxxxxx taken=0 target=00400084 next=00400084 expected=00400084
+PASS: LW memory preservation
+BNE dependent on load not taken PC=00400084 INST=16280001 A=00000005 B=00000005 taken=0 target=0040008c next=00400088 expected=00400088
+PASS: BNE dependent on load not taken
+Fallthrough marker PC=00400088 INST=216b0001 A=00000002 B=00000002 taken=0 target=00400090 next=0040008c expected=0040008c
+PASS: Fallthrough marker
+BNE zero vs nonzero PC=0040008c INST=14080001 A=00000000 B=00000005 taken=1 target=00400094 next=00400094 expected=00400094
+PASS: BNE zero vs nonzero
+Completion marker PC=00400094 INST=20121234 A=00000000 B=xxxxxxxx taken=0 target=00404968 next=00400098 expected=00400098
+PASS: Completion marker
+BNE self branch minus one PC=00400098 INST=1500ffff A=00000005 B=00000000 taken=1 target=00400098 next=00400098 expected=00400098
+PASS: BNE self branch minus one
+Reset/restart and final state checks passed
+==========================================
+Total Tests : 38
+Passed      : 38
+Failed      : 0
+ALL 38 BRANCH EQUALITY CHECKS PASSED
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\branch_equal_tb.v:200: $finish called at 1011000 (1ps)

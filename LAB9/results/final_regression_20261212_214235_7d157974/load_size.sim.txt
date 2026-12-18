@@ -1,0 +1,173 @@
+﻿WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:64: $readmemh(benchmarks/lab7-test/lab7-test.data_ram0.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:65: $readmemh(benchmarks/lab7-test/lab7-test.data_ram1.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:66: $readmemh(benchmarks/lab7-test/lab7-test.data_ram2.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:67: $readmemh(benchmarks/lab7-test/lab7-test.data_ram3.memh): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile load_size_tb.vcd opened for output.
+Data base PC=00400000 INST=3c081000 size=11 unsigned=0 address=00001000 raw=00000000 load=00000000 WB=10000000
+  R8=10000000 expected=10000000
+PASS: Data base
+Seed word upper PC=00400004 INST=3c098000 size=11 unsigned=0 address=ffff8000 raw=00000000 load=00000000 WB=80000000
+  R9=80000000 expected=80000000
+PASS: Seed word upper
+Seed word lower PC=00400008 INST=3529ff78 size=11 unsigned=0 address=8000ff78 raw=00000000 load=00000000 WB=8000ff78
+  R9=8000ff78 expected=8000ff78
+PASS: Seed word lower
+SW seed word PC=0040000c INST=ad090000 size=11 unsigned=0 address=10000000 raw=adadadad load=adadadad WB=10000000
+  memory=8000ff78 expected=8000ff78
+PASS: SW seed word
+Adjacent word upper PC=00400010 INST=3c0a7f01 size=11 unsigned=0 address=00007f01 raw=00000000 load=00000000 WB=7f010000
+  R10=7f010000 expected=7f010000
+PASS: Adjacent word upper
+Adjacent word lower PC=00400014 INST=354a8000 size=11 unsigned=0 address=7f018000 raw=00000000 load=00000000 WB=7f018000
+  R10=7f018000 expected=7f018000
+PASS: Adjacent word lower
+SW adjacent word PC=00400018 INST=ad0a0004 size=11 unsigned=0 address=10000004 raw=adadadad load=adadadad WB=10000004
+  memory=7f018000 expected=7f018000
+PASS: SW adjacent word
+LB offset 0 PC=0040001c INST=810b0000 size=00 unsigned=0 address=10000000 raw=8000ff78 load=00000078 WB=00000078
+  R11=00000078 expected=00000078
+PASS: LB offset 0
+LBU offset 0 PC=00400020 INST=910c0000 size=00 unsigned=1 address=10000000 raw=8000ff78 load=00000078 WB=00000078
+  R12=00000078 expected=00000078
+PASS: LBU offset 0
+LB offset 1 PC=00400024 INST=810b0001 size=00 unsigned=0 address=10000001 raw=8000ff78 load=ffffffff WB=ffffffff
+  R11=ffffffff expected=ffffffff
+PASS: LB offset 1
+LBU offset 1 PC=00400028 INST=910c0001 size=00 unsigned=1 address=10000001 raw=8000ff78 load=000000ff WB=000000ff
+  R12=000000ff expected=000000ff
+PASS: LBU offset 1
+LB offset 2 PC=0040002c INST=810b0002 size=00 unsigned=0 address=10000002 raw=8000ff78 load=00000000 WB=00000000
+  R11=00000000 expected=00000000
+PASS: LB offset 2
+LBU offset 2 PC=00400030 INST=910c0002 size=00 unsigned=1 address=10000002 raw=8000ff78 load=00000000 WB=00000000
+  R12=00000000 expected=00000000
+PASS: LBU offset 2
+LB offset 3 PC=00400034 INST=810b0003 size=00 unsigned=0 address=10000003 raw=8000ff78 load=ffffff80 WB=ffffff80
+  R11=ffffff80 expected=ffffff80
+PASS: LB offset 3
+LBU offset 3 PC=00400038 INST=910c0003 size=00 unsigned=1 address=10000003 raw=8000ff78 load=00000080 WB=00000080
+  R12=00000080 expected=00000080
+PASS: LBU offset 3
+LH offset 0 PC=0040003c INST=850d0000 size=01 unsigned=0 address=10000000 raw=8000ff78 load=ffffff78 WB=ffffff78
+  R13=ffffff78 expected=ffffff78
+PASS: LH offset 0
+LHU offset 0 PC=00400040 INST=950e0000 size=01 unsigned=1 address=10000000 raw=8000ff78 load=0000ff78 WB=0000ff78
+  R14=0000ff78 expected=0000ff78
+PASS: LHU offset 0
+LH offset 2 PC=00400044 INST=850d0002 size=01 unsigned=0 address=10000002 raw=8000ff78 load=ffff8000 WB=ffff8000
+  R13=ffff8000 expected=ffff8000
+PASS: LH offset 2
+LHU offset 2 PC=00400048 INST=950e0002 size=01 unsigned=1 address=10000002 raw=8000ff78 load=00008000 WB=00008000
+  R14=00008000 expected=00008000
+PASS: LHU offset 2
+LH offset 4 PC=0040004c INST=850d0004 size=01 unsigned=0 address=10000004 raw=7f018000 load=ffff8000 WB=ffff8000
+  R13=ffff8000 expected=ffff8000
+PASS: LH offset 4
+LHU offset 4 PC=00400050 INST=950e0004 size=01 unsigned=1 address=10000004 raw=7f018000 load=00008000 WB=00008000
+  R14=00008000 expected=00008000
+PASS: LHU offset 4
+LH offset 6 PC=00400054 INST=850d0006 size=01 unsigned=0 address=10000006 raw=7f018000 load=00007f01 WB=00007f01
+  R13=00007f01 expected=00007f01
+PASS: LH offset 6
+LHU offset 6 PC=00400058 INST=950e0006 size=01 unsigned=1 address=10000006 raw=7f018000 load=00007f01 WB=00007f01
+  R14=00007f01 expected=00007f01
+PASS: LHU offset 6
+LB adjacent 80 boundary PC=0040005c INST=810b0005 size=00 unsigned=0 address=10000005 raw=7f018000 load=ffffff80 WB=ffffff80
+  R11=ffffff80 expected=ffffff80
+PASS: LB adjacent 80 boundary
+LB adjacent 7F boundary PC=00400060 INST=810b0007 size=00 unsigned=0 address=10000007 raw=7f018000 load=0000007f WB=0000007f
+  R11=0000007f expected=0000007f
+PASS: LB adjacent 7F boundary
+LW seed regression PC=00400064 INST=8d0f0000 size=11 unsigned=0 address=10000000 raw=8000ff78 load=8000ff78 WB=8000ff78
+  R15=8000ff78 expected=8000ff78
+PASS: LW seed regression
+LW adjacent regression PC=00400068 INST=8d0f0004 size=11 unsigned=0 address=10000004 raw=7f018000 load=7f018000 WB=7f018000
+  R15=7f018000 expected=7f018000
+PASS: LW adjacent regression
+Base plus 4 PC=0040006c INST=25100004 size=11 unsigned=0 address=10000004 raw=7f018000 load=7f018000 WB=10000004
+  R16=10000004 expected=10000004
+PASS: Base plus 4
+LB negative address offset PC=00400070 INST=8211ffff size=00 unsigned=0 address=10000003 raw=8000ff78 load=ffffff80 WB=ffffff80
+  R17=ffffff80 expected=ffffff80
+PASS: LB negative address offset
+LHU negative address offset PC=00400074 INST=9612fffe size=01 unsigned=1 address=10000002 raw=8000ff78 load=00008000 WB=00008000
+  R18=00008000 expected=00008000
+PASS: LHU negative address offset
+Load-use setup PC=00400078 INST=81130001 size=00 unsigned=0 address=10000001 raw=8000ff78 load=ffffffff WB=ffffffff
+  R19=ffffffff expected=ffffffff
+PASS: Load-use setup
+Immediate use of loaded register PC=0040007c INST=22740002 size=11 unsigned=0 address=00000001 raw=00000000 load=00000000 WB=00000001
+  R20=00000001 expected=00000001
+PASS: Immediate use of loaded register
+LBU targeting architectural zero PC=00400080 INST=91000003 size=00 unsigned=1 address=10000003 raw=8000ff78 load=00000080 WB=00000080
+  R0 write suppressed; expected WB=00000080
+PASS: LBU targeting architectural zero
+Read zero after LBU PC=00400084 INST=20150001 size=11 unsigned=0 address=00000001 raw=00000000 load=00000000 WB=00000001
+  R21=00000001 expected=00000001
+PASS: Read zero after LBU
+Load before dependent store PC=00400088 INST=91160000 size=00 unsigned=1 address=10000000 raw=8000ff78 load=00000078 WB=00000078
+  R22=00000078 expected=00000078
+PASS: Load before dependent store
+Dependent SB into adjacent word PC=0040008c INST=a1160005 size=00 unsigned=0 address=10000005 raw=7f018000 load=ffffff80 WB=10000005
+  memory=7f017800 expected=7f017800
+PASS: Dependent SB into adjacent word
+LW after dependent SB PC=00400090 INST=8d170004 size=11 unsigned=0 address=10000004 raw=7f017800 load=7f017800 WB=7f017800
+  R23=7f017800 expected=7f017800
+PASS: LW after dependent SB
+SH low half into adjacent word PC=00400094 INST=a5090004 size=01 unsigned=0 address=10000004 raw=7f017800 load=00007800 WB=10000004
+  memory=7f01ff78 expected=7f01ff78
+PASS: SH low half into adjacent word
+LH after SH PC=00400098 INST=85180004 size=01 unsigned=0 address=10000004 raw=7f01ff78 load=ffffff78 WB=ffffff78
+  R24=ffffff78 expected=ffffff78
+PASS: LH after SH
+LHU after SH PC=0040009c INST=95190004 size=01 unsigned=1 address=10000004 raw=7f01ff78 load=0000ff78 WB=0000ff78
+  R25=0000ff78 expected=0000ff78
+PASS: LHU after SH
+Original word preserved PC=004000a0 INST=8d170000 size=11 unsigned=0 address=10000000 raw=8000ff78 load=8000ff78 WB=8000ff78
+  R23=8000ff78 expected=8000ff78
+PASS: Original word preserved
+Stack base upper PC=004000a4 INST=3c1a7fff size=11 unsigned=0 address=00007fff raw=00000000 load=00000000 WB=7fff0000
+  R26=7fff0000 expected=7fff0000
+PASS: Stack base upper
+Stack base lower PC=004000a8 INST=375af000 size=11 unsigned=0 address=7ffff000 raw=adadadad load=adadadad WB=7ffff000
+  R26=7ffff000 expected=7ffff000
+PASS: Stack base lower
+Stack SW seed PC=004000ac INST=af4a0000 size=11 unsigned=0 address=7ffff000 raw=adadadad load=adadadad WB=7ffff000
+  memory=7f018000 expected=7f018000
+PASS: Stack SW seed
+Stack LH signed PC=004000b0 INST=875b0000 size=01 unsigned=0 address=7ffff000 raw=7f018000 load=ffff8000 WB=ffff8000
+  R27=ffff8000 expected=ffff8000
+PASS: Stack LH signed
+Stack LHU positive PC=004000b4 INST=975b0002 size=01 unsigned=1 address=7ffff002 raw=7f018000 load=00007f01 WB=00007f01
+  R27=00007f01 expected=00007f01
+PASS: Stack LHU positive
+Stack LBU PC=004000b8 INST=935c0001 size=00 unsigned=1 address=7ffff001 raw=7f018000 load=00000080 WB=00000080
+  R28=00000080 expected=00000080
+PASS: Stack LBU
+Stack LB PC=004000bc INST=835c0003 size=00 unsigned=0 address=7ffff003 raw=7f018000 load=0000007f WB=0000007f
+  R28=0000007f expected=0000007f
+PASS: Stack LB
+Stack SH positive PC=004000c0 INST=a75b0000 size=01 unsigned=0 address=7ffff000 raw=7f018000 load=ffff8000 WB=7ffff000
+  memory=7f017f01 expected=7f017f01
+PASS: Stack SH positive
+LH positive low half PC=004000c4 INST=875d0000 size=01 unsigned=0 address=7ffff000 raw=7f017f01 load=00007f01 WB=00007f01
+  R29=00007f01 expected=00007f01
+PASS: LH positive low half
+LHU positive low half PC=004000c8 INST=975d0000 size=01 unsigned=1 address=7ffff000 raw=7f017f01 load=00007f01 WB=00007f01
+  R29=00007f01 expected=00007f01
+PASS: LHU positive low half
+Stack LW regression PC=004000cc INST=8f5e0000 size=11 unsigned=0 address=7ffff000 raw=7f017f01 load=7f017f01 WB=7f017f01
+  R30=7f017f01 expected=7f017f01
+PASS: Stack LW regression
+Load destination equals base PC=004000d0 INST=9210ffff size=00 unsigned=1 address=10000003 raw=8000ff78 load=00000080 WB=00000080
+  R16=00000080 expected=00000080
+PASS: Load destination equals base
+Dependent ADDIU after load PC=004000d4 INST=261f0001 size=11 unsigned=0 address=00000081 raw=00000000 load=00000000 WB=00000081
+  R31=00000081 expected=00000081
+PASS: Dependent ADDIU after load
+==========================================
+Total Tests : 54
+Passed      : 54
+Failed      : 0
+ALL 54 LOAD SIZE CHECKS PASSED
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\load_size_tb.v:226: $finish called at 1291000 (1ps)

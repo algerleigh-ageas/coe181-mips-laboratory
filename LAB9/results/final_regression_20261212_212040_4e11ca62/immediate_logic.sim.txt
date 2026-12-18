@@ -1,0 +1,39 @@
+﻿WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:64: $readmemh(benchmarks/lab7-test/lab7-test.data_ram0.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:65: $readmemh(benchmarks/lab7-test/lab7-test.data_ram1.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:66: $readmemh(benchmarks/lab7-test/lab7-test.data_ram2.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:67: $readmemh(benchmarks/lab7-test/lab7-test.data_ram3.memh): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile immediate_logic_tb.vcd opened for output.
+ADDI setup / sign extension PC=00400000 INST=2008ffff zero=0 src=1 ALU=100000 A=00000000 B=ffffffff result=ffffffff expected=ffffffff dest=8
+PASS: ADDI setup / sign extension
+ANDI high bit set PC=00400004 INST=31098001 zero=1 src=1 ALU=100100 A=ffffffff B=00008001 result=00008001 expected=00008001 dest=9
+PASS: ANDI high bit set
+ORI all immediate bits set PC=00400008 INST=340affff zero=1 src=1 ALU=100101 A=00000000 B=0000ffff result=0000ffff expected=0000ffff dest=10
+PASS: ORI all immediate bits set
+XORI high bits preserved PC=0040000c INST=390bffff zero=1 src=1 ALU=100110 A=ffffffff B=0000ffff result=ffff0000 expected=ffff0000 dest=11
+PASS: XORI high bits preserved
+ANDI zero immediate PC=00400010 INST=310c0000 zero=1 src=1 ALU=100100 A=ffffffff B=00000000 result=00000000 expected=00000000 dest=12
+PASS: ANDI zero immediate
+ORI combines bits PC=00400014 INST=352d7ffe zero=1 src=1 ALU=100101 A=00008001 B=00007ffe result=0000ffff expected=0000ffff dest=13
+PASS: ORI combines bits
+XORI equal operands PC=00400018 INST=394effff zero=1 src=1 ALU=100110 A=0000ffff B=0000ffff result=00000000 expected=00000000 dest=14
+PASS: XORI equal operands
+ADDIU sign extension regression PC=0040001c INST=240f8000 zero=0 src=1 ALU=100001 A=00000000 B=ffff8000 result=ffff8000 expected=ffff8000 dest=15
+PASS: ADDIU sign extension regression
+ADDI sign extension regression PC=00400020 INST=2150ffff zero=0 src=1 ALU=100000 A=0000ffff B=ffffffff result=0000fffe expected=0000fffe dest=16
+PASS: ADDI sign extension regression
+ADDU integrated regression PC=00400024 INST=012a8821 zero=0 src=0 ALU=100001 A=00008001 B=0000ffff result=00018000 expected=00018000 dest=17
+PASS: ADDU integrated regression
+SUBU integrated regression PC=00400028 INST=012a9023 zero=0 src=0 ALU=100011 A=00008001 B=0000ffff result=ffff8002 expected=ffff8002 dest=18
+PASS: SUBU integrated regression
+AND register operand regression PC=0040002c INST=010f9824 zero=0 src=0 ALU=100100 A=ffffffff B=ffff8000 result=ffff8000 expected=ffff8000 dest=19
+PASS: AND register operand regression
+ORI targets architectural zero PC=00400030 INST=3500ffff zero=1 src=1 ALU=100101 A=ffffffff B=0000ffff result=ffffffff expected=ffffffff dest=0
+PASS: ORI targets architectural zero
+Read architectural zero after ORI PC=00400034 INST=20140001 zero=0 src=1 ALU=100000 A=00000000 B=00000001 result=00000001 expected=00000001 dest=20
+PASS: Read architectural zero after ORI
+==========================================
+Total Tests : 14
+Passed      : 14
+Failed      : 0
+ALL 14 IMMEDIATE LOGIC CHECKS PASSED
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\immediate_logic_tb.v:131: $finish called at 491000 (1ps)

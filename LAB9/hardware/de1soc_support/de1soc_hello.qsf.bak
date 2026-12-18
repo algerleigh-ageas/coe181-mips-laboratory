@@ -1,0 +1,47 @@
+set_global_assignment -name FAMILY "Cyclone V"
+set_global_assignment -name DEVICE 5CSEMA5F31C6
+set_global_assignment -name TOP_LEVEL_ENTITY de1soc_hello
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+set_global_assignment -name SDC_FILE de1soc_hello.sdc
+set_global_assignment -name VERILOG_FILE processor.v
+set_global_assignment -name VERILOG_FILE control.v
+set_global_assignment -name VERILOG_FILE pc.v
+set_global_assignment -name VERILOG_FILE adder.v
+set_global_assignment -name VERILOG_FILE mux2.v
+set_global_assignment -name VERILOG_FILE sign_extender.v
+set_global_assignment -name VERILOG_FILE zero_extender.v
+set_global_assignment -name VERILOG_FILE load_extender.v
+set_global_assignment -name VERILOG_FILE register_file.v
+set_global_assignment -name VERILOG_FILE inst_rom.v
+set_global_assignment -name VERILOG_FILE alu.v
+set_global_assignment -name VERILOG_FILE data_memory.v
+set_global_assignment -name VERILOG_FILE async_memory.v
+set_global_assignment -name VERILOG_FILE serial_buf.v
+set_global_assignment -name VERILOG_FILE de1soc_hello.v
+set_location_assignment PIN_AF14 -to {CLOCK_50}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {CLOCK_50}
+set_location_assignment PIN_AA14 -to {KEY0_N}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {KEY0_N}
+set_location_assignment PIN_V16 -to {LEDR[0]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {LEDR[0]}
+set_location_assignment PIN_W16 -to {LEDR[1]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {LEDR[1]}
+set_location_assignment PIN_V17 -to {LEDR[2]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {LEDR[2]}
+set_location_assignment PIN_V18 -to {LEDR[3]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {LEDR[3]}
+set_location_assignment PIN_W17 -to {LEDR[4]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {LEDR[4]}
+set_location_assignment PIN_W19 -to {LEDR[5]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {LEDR[5]}
+set_location_assignment PIN_Y19 -to {LEDR[6]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {LEDR[6]}
+set_location_assignment PIN_W20 -to {LEDR[7]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {LEDR[7]}
+set_location_assignment PIN_W21 -to {LEDR[8]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {LEDR[8]}
+set_location_assignment PIN_Y21 -to {LEDR[9]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {LEDR[9]}

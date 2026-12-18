@@ -1,0 +1,84 @@
+﻿WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:64: $readmemh(benchmarks/lab7-test/lab7-test.data_ram0.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:65: $readmemh(benchmarks/lab7-test/lab7-test.data_ram1.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:66: $readmemh(benchmarks/lab7-test/lab7-test.data_ram2.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:67: $readmemh(benchmarks/lab7-test/lab7-test.data_ram3.memh): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile jump_basic_tb.vcd opened for output.
+initialize poison sentinel PC=00400000 INST=20080000 branch=0 jump=0 next=00400004 expected=00400004
+PASS: initialize poison sentinel
+load JR target upper PC=00400004 INST=3c090040 branch=0 jump=0 next=00400008 expected=00400008
+PASS: load JR target upper
+load JR target lower PC=00400008 INST=35290020 branch=0 jump=0 next=0040000c expected=0040000c
+PASS: load JR target lower
+J forward skips writes PC=0040000c INST=08100006 branch=0 jump=1 next=00400018 expected=00400018
+PASS: J forward skips writes
+JR forward through t1 PC=00400018 INST=01200008 branch=0 jump=1 next=00400020 expected=00400020
+PASS: JR forward through t1
+initialize direct jump loop PC=00400020 INST=200a0003 branch=0 jump=0 next=00400024 expected=00400024
+PASS: initialize direct jump loop
+direct jump loop decrement PC=00400024 INST=214affff branch=0 jump=0 next=00400028 expected=00400028
+PASS: direct jump loop decrement
+BEQ exit direct loop PC=00400028 INST=11400002 branch=0 jump=0 next=0040002c expected=0040002c
+PASS: BEQ exit direct loop
+J backward loop PC=0040002c INST=08100009 branch=0 jump=1 next=00400024 expected=00400024
+PASS: J backward loop
+direct jump loop decrement PC=00400024 INST=214affff branch=0 jump=0 next=00400028 expected=00400028
+PASS: direct jump loop decrement
+BEQ exit direct loop PC=00400028 INST=11400002 branch=0 jump=0 next=0040002c expected=0040002c
+PASS: BEQ exit direct loop
+J backward loop PC=0040002c INST=08100009 branch=0 jump=1 next=00400024 expected=00400024
+PASS: J backward loop
+direct jump loop decrement PC=00400024 INST=214affff branch=0 jump=0 next=00400028 expected=00400028
+PASS: direct jump loop decrement
+BEQ exit direct loop PC=00400028 INST=11400002 branch=1 jump=0 next=00400034 expected=00400034
+PASS: BEQ exit direct loop
+data base PC=00400034 INST=3c0b1000 branch=0 jump=0 next=00400038 expected=00400038
+PASS: data base
+memory target upper PC=00400038 INST=3c0c0040 branch=0 jump=0 next=0040003c expected=0040003c
+PASS: memory target upper
+memory target lower PC=0040003c INST=358c0050 branch=0 jump=0 next=00400040 expected=00400040
+PASS: memory target lower
+SW jump target PC=00400040 INST=ad6c0000 branch=0 jump=0 next=00400044 expected=00400044
+PASS: SW jump target
+LW jump target PC=00400044 INST=8d6d0000 branch=0 jump=0 next=00400048 expected=00400048
+PASS: LW jump target
+JR immediately after LW PC=00400048 INST=01a00008 branch=0 jump=1 next=00400050 expected=00400050
+PASS: JR immediately after LW
+ra upper PC=00400050 INST=3c1f0040 branch=0 jump=0 next=00400054 expected=00400054
+PASS: ra upper
+ra lower PC=00400054 INST=37ff0064 branch=0 jump=0 next=00400058 expected=00400058
+PASS: ra lower
+JR through ra PC=00400058 INST=03e00008 branch=0 jump=1 next=00400064 expected=00400064
+PASS: JR through ra
+BNE not taken PC=00400064 INST=15000009 branch=0 jump=0 next=00400068 expected=00400068
+PASS: BNE not taken
+BGEZ taken after JR PC=00400068 INST=05410001 branch=1 jump=0 next=00400070 expected=00400070
+PASS: BGEZ taken after JR
+J after conditional branch PC=00400070 INST=0810001e branch=0 jump=1 next=00400078 expected=00400078
+PASS: J after conditional branch
+JR loop upper PC=00400078 INST=3c0f0040 branch=0 jump=0 next=0040007c expected=0040007c
+PASS: JR loop upper
+JR loop lower PC=0040007c INST=35ef0084 branch=0 jump=0 next=00400080 expected=00400080
+PASS: JR loop lower
+initialize JR loop PC=00400080 INST=200e0002 branch=0 jump=0 next=00400084 expected=00400084
+PASS: initialize JR loop
+JR loop decrement PC=00400084 INST=21ceffff branch=0 jump=0 next=00400088 expected=00400088
+PASS: JR loop decrement
+BEQ exit JR loop PC=00400088 INST=11c00002 branch=0 jump=0 next=0040008c expected=0040008c
+PASS: BEQ exit JR loop
+JR backward loop PC=0040008c INST=01e00008 branch=0 jump=1 next=00400084 expected=00400084
+PASS: JR backward loop
+JR loop decrement PC=00400084 INST=21ceffff branch=0 jump=0 next=00400088 expected=00400088
+PASS: JR loop decrement
+BEQ exit JR loop PC=00400088 INST=11c00002 branch=1 jump=0 next=00400094 expected=00400094
+PASS: BEQ exit JR loop
+J forward to end PC=00400094 INST=08100027 branch=0 jump=1 next=0040009c expected=0040009c
+PASS: J forward to end
+J self loop PC=0040009c INST=08100027 branch=0 jump=1 next=0040009c expected=0040009c
+PASS: J self loop
+Reset/restart and final state checks passed
+==========================================
+Total Tests : 36
+Passed      : 36
+Failed      : 0
+ALL 36 BASIC JUMP CHECKS PASSED
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\jump_basic_tb.v:191: $finish called at 971000 (1ps)

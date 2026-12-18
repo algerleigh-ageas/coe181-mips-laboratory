@@ -1,0 +1,24 @@
+﻿WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:64: $readmemh(benchmarks/nbhelloworld/nbhelloworld.data_ram0.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:65: $readmemh(benchmarks/nbhelloworld/nbhelloworld.data_ram1.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:66: $readmemh(benchmarks/nbhelloworld/nbhelloworld.data_ram2.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:67: $readmemh(benchmarks/nbhelloworld/nbhelloworld.data_ram3.memh): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile hello_1us.vcd opened for output.
+[370 ns] Serial: H
+[410 ns] Serial: e
+[450 ns] Serial: l
+[490 ns] Serial: l
+[530 ns] Serial: o
+[570 ns] Serial:  
+[610 ns] Serial: W
+[650 ns] Serial: o
+[690 ns] Serial: r
+[730 ns] Serial: l
+[770 ns] Serial: d
+================================
+Simulation: 1000 ns
+Expected: Hello World
+Actual  : Hello World
+Characters: 11 / 11
+Result: PASS
+================================
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\hello_tb.v:78: $finish called at 1000000 (1ps)

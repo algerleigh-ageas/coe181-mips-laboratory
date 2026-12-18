@@ -1,0 +1,114 @@
+﻿WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:64: $readmemh(benchmarks/lab7-test/lab7-test.data_ram0.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:65: $readmemh(benchmarks/lab7-test/lab7-test.data_ram1.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:66: $readmemh(benchmarks/lab7-test/lab7-test.data_ram2.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:67: $readmemh(benchmarks/lab7-test/lab7-test.data_ram3.memh): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile jump_link_tb.vcd opened for output.
+poison sentinel PC=00400000 INST=20080000 jump=0 link=0 dest=8 WB=00000000 next=00400004
+PASS: poison sentinel
+return counter PC=00400004 INST=20090000 jump=0 link=0 dest=9 WB=00000000 next=00400008
+PASS: return counter
+stack base PC=00400008 INST=3c1d7fff jump=0 link=0 dest=29 WB=7fff0000 next=0040000c
+PASS: stack base
+stack pointer PC=0040000c INST=37bd0ff0 jump=0 link=0 dest=29 WB=7fff0ff0 next=00400010
+PASS: stack pointer
+JAL outer call PC=00400010 INST=0c100028 jump=1 link=1 dest=31 WB=00400014 next=004000a0
+PASS: JAL outer call
+push stack PC=004000a0 INST=27bdfffc jump=0 link=0 dest=29 WB=7fff0fec next=004000a4
+PASS: push stack
+save outer link PC=004000a4 INST=afbf0000 jump=0 link=0 dest=31 WB=7fff0fec next=004000a8
+PASS: save outer link
+nested JAL PC=004000a8 INST=0c10002e jump=1 link=1 dest=31 WB=004000ac next=004000b8
+PASS: nested JAL
+nested function body PC=004000b8 INST=200e0007 jump=0 link=0 dest=14 WB=00000007 next=004000bc
+PASS: nested function body
+nested JR return PC=004000bc INST=03e00008 jump=1 link=0 dest=0 WB=004000ac next=004000ac
+PASS: nested JR return
+restore outer link PC=004000ac INST=8fbf0000 jump=0 link=0 dest=31 WB=00400014 next=004000b0
+PASS: restore outer link
+pop stack PC=004000b0 INST=27bd0004 jump=0 link=0 dest=29 WB=7fff0ff0 next=004000b4
+PASS: pop stack
+outer JR return PC=004000b4 INST=03e00008 jump=1 link=0 dest=0 WB=00400014 next=00400014
+PASS: outer JR return
+first return PC+4 PC=00400014 INST=21290001 jump=0 link=0 dest=9 WB=00000001 next=00400018
+PASS: first return PC+4
+indirect target upper PC=00400018 INST=3c0a0040 jump=0 link=0 dest=10 WB=00400000 next=0040001c
+PASS: indirect target upper
+indirect target lower PC=0040001c INST=354a00c0 jump=0 link=0 dest=10 WB=004000c0 next=00400020
+PASS: indirect target lower
+JALR custom link s0 PC=00400020 INST=01408009 jump=1 link=1 dest=16 WB=00400024 next=004000c0
+PASS: JALR custom link s0
+consume custom link immediately PC=004000c0 INST=22120000 jump=0 link=0 dest=18 WB=00400024 next=004000c4
+PASS: consume custom link immediately
+JR custom link PC=004000c4 INST=02000008 jump=1 link=0 dest=0 WB=00400024 next=00400024
+PASS: JR custom link
+second return PC+4 PC=00400024 INST=21290001 jump=0 link=0 dest=9 WB=00000002 next=00400028
+PASS: second return PC+4
+JAL repeat call PC=00400028 INST=0c100028 jump=1 link=1 dest=31 WB=0040002c next=004000a0
+PASS: JAL repeat call
+push stack PC=004000a0 INST=27bdfffc jump=0 link=0 dest=29 WB=7fff0fec next=004000a4
+PASS: push stack
+save outer link PC=004000a4 INST=afbf0000 jump=0 link=0 dest=31 WB=7fff0fec next=004000a8
+PASS: save outer link
+nested JAL PC=004000a8 INST=0c10002e jump=1 link=1 dest=31 WB=004000ac next=004000b8
+PASS: nested JAL
+nested function body PC=004000b8 INST=200e0007 jump=0 link=0 dest=14 WB=00000007 next=004000bc
+PASS: nested function body
+nested JR return PC=004000bc INST=03e00008 jump=1 link=0 dest=0 WB=004000ac next=004000ac
+PASS: nested JR return
+restore outer link PC=004000ac INST=8fbf0000 jump=0 link=0 dest=31 WB=0040002c next=004000b0
+PASS: restore outer link
+pop stack PC=004000b0 INST=27bd0004 jump=0 link=0 dest=29 WB=7fff0ff0 next=004000b4
+PASS: pop stack
+outer JR return PC=004000b4 INST=03e00008 jump=1 link=0 dest=0 WB=0040002c next=0040002c
+PASS: outer JR return
+third return PC+4 PC=0040002c INST=21290001 jump=0 link=0 dest=9 WB=00000003 next=00400030
+PASS: third return PC+4
+target upper PC=00400030 INST=3c0a0040 jump=0 link=0 dest=10 WB=00400000 next=00400034
+PASS: target upper
+target lower PC=00400034 INST=354a00e0 jump=0 link=0 dest=10 WB=004000e0 next=00400038
+PASS: target lower
+JALR ra PC=00400038 INST=0140f809 jump=1 link=1 dest=31 WB=0040003c next=004000e0
+PASS: JALR ra
+consume ra link immediately PC=004000e0 INST=23f30000 jump=0 link=0 dest=19 WB=0040003c next=004000e4
+PASS: consume ra link immediately
+JR ra PC=004000e4 INST=03e00008 jump=1 link=0 dest=0 WB=0040003c next=0040003c
+PASS: JR ra
+fourth return PC+4 PC=0040003c INST=21290001 jump=0 link=0 dest=9 WB=00000004 next=00400040
+PASS: fourth return PC+4
+target upper PC=00400040 INST=3c0a0040 jump=0 link=0 dest=10 WB=00400000 next=00400044
+PASS: target upper
+target lower PC=00400044 INST=354a00f0 jump=0 link=0 dest=10 WB=004000f0 next=00400048
+PASS: target lower
+JALR zero link PC=00400048 INST=01400009 jump=1 link=1 dest=0 WB=0040004c next=004000f0
+PASS: JALR zero link
+read zero after JALR PC=004000f0 INST=200c0001 jump=0 link=0 dest=12 WB=00000001 next=004000f4
+PASS: read zero after JALR
+continue after zero link PC=004000f4 INST=08100014 jump=1 link=0 dest=16 WB=00000000 next=00400050
+PASS: continue after zero link
+data base PC=00400050 INST=3c0b1000 jump=0 link=0 dest=11 WB=10000000 next=00400054
+PASS: data base
+target upper PC=00400054 INST=3c0a0040 jump=0 link=0 dest=10 WB=00400000 next=00400058
+PASS: target upper
+target lower PC=00400058 INST=354a0100 jump=0 link=0 dest=10 WB=00400100 next=0040005c
+PASS: target lower
+store target PC=0040005c INST=ad6a0000 jump=0 link=0 dest=10 WB=10000000 next=00400060
+PASS: store target
+load target PC=00400060 INST=8d6d0000 jump=0 link=0 dest=13 WB=00400100 next=00400064
+PASS: load target
+JALR immediately after LW PC=00400064 INST=01a08809 jump=1 link=1 dest=17 WB=00400068 next=00400100
+PASS: JALR immediately after LW
+consume loaded-target link PC=00400100 INST=22340000 jump=0 link=0 dest=20 WB=00400068 next=00400104
+PASS: consume loaded-target link
+JR loaded-target link PC=00400104 INST=02200008 jump=1 link=0 dest=0 WB=00400068 next=00400068
+PASS: JR loaded-target link
+fifth return PC+4 PC=00400068 INST=21290001 jump=0 link=0 dest=9 WB=00000005 next=0040006c
+PASS: fifth return PC+4
+jump to final pending JAL PC=0040006c INST=08100046 jump=1 link=0 dest=16 WB=00000000 next=00400118
+PASS: jump to final pending JAL
+Reset/restart and final state checks passed
+==========================================
+Total Tests : 51
+Passed      : 51
+Failed      : 0
+ALL 51 JUMP AND LINK CHECKS PASSED
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\jump_link_tb.v:232: $finish called at 1271000 (1ps)

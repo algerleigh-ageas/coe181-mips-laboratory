@@ -1,0 +1,36 @@
+﻿WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:64: $readmemh(benchmarks/lab7-test/lab7-test.data_ram0.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:65: $readmemh(benchmarks/lab7-test/lab7-test.data_ram1.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:66: $readmemh(benchmarks/lab7-test/lab7-test.data_ram2.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:67: $readmemh(benchmarks/lab7-test/lab7-test.data_ram3.memh): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile rom_capacity_tb.vcd opened for output.
+word=0 PC=00400000 INST=081000ff NEXT=004003fc expected=004003fc
+PASS: ROM word 0
+word=255 PC=004003fc INST=200800ff NEXT=00400400 expected=00400400
+PASS: ROM word 255
+word=256 PC=00400400 INST=21080001 NEXT=00400404 expected=00400404
+PASS: ROM word 256
+word=257 PC=00400404 INST=081001ff NEXT=004007fc expected=004007fc
+PASS: ROM word 257
+word=511 PC=004007fc INST=210800ff NEXT=00400800 expected=00400800
+PASS: ROM word 511
+word=512 PC=00400800 INST=21080001 NEXT=00400804 expected=00400804
+PASS: ROM word 512
+word=513 PC=00400804 INST=081002ff NEXT=00400bfc expected=00400bfc
+PASS: ROM word 513
+word=767 PC=00400bfc INST=210800ff NEXT=00400c00 expected=00400c00
+PASS: ROM word 767
+word=768 PC=00400c00 INST=21080001 NEXT=00400c04 expected=00400c04
+PASS: ROM word 768
+word=769 PC=00400c04 INST=081003ff NEXT=00400ffc expected=00400ffc
+PASS: ROM word 769
+word=1023 PC=00400ffc INST=08100001 NEXT=00400004 expected=00400004
+PASS: ROM word 1023
+word=1 PC=00400004 INST=20091234 NEXT=00400008 expected=00400008
+PASS: ROM word 1
+word=2 PC=00400008 INST=08100002 NEXT=00400008 expected=00400008
+PASS: ROM word 2
+Total Tests : 13
+Passed      : 13
+Failed      : 0
+ALL 13 ROM CAPACITY CHECKS PASSED
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\rom_capacity_tb.v:76: $finish called at 471000 (1ps)

@@ -1,0 +1,39 @@
+﻿VCD info: dumpfile application_benchmark.vcd opened for output.
+SERIAL cycle=58 pc=004005bc byte=53
+SERIAL cycle=100 pc=004005bc byte=0a
+SERIAL cycle=406 pc=004005bc byte=30
+SERIAL cycle=448 pc=004005bc byte=0a
+SERIAL cycle=755 pc=004005bc byte=31
+SERIAL cycle=797 pc=004005bc byte=0a
+SERIAL cycle=1104 pc=004005bc byte=31
+SERIAL cycle=1146 pc=004005bc byte=0a
+SERIAL cycle=1453 pc=004005bc byte=32
+SERIAL cycle=1495 pc=004005bc byte=0a
+SERIAL cycle=1802 pc=004005bc byte=33
+SERIAL cycle=1844 pc=004005bc byte=0a
+SERIAL cycle=2151 pc=004005bc byte=35
+SERIAL cycle=2193 pc=004005bc byte=0a
+SERIAL cycle=2500 pc=004005bc byte=38
+SERIAL cycle=2542 pc=004005bc byte=0a
+SERIAL cycle=2924 pc=004005bc byte=31
+SERIAL cycle=2966 pc=004005bc byte=33
+SERIAL cycle=3008 pc=004005bc byte=0a
+SERIAL cycle=3408 pc=004005bc byte=32
+SERIAL cycle=3450 pc=004005bc byte=31
+SERIAL cycle=3492 pc=004005bc byte=0a
+SERIAL cycle=3910 pc=004005bc byte=33
+SERIAL cycle=3952 pc=004005bc byte=34
+SERIAL cycle=3994 pc=004005bc byte=0a
+SERIAL cycle=4083 pc=004005bc byte=45
+SERIAL cycle=4125 pc=004005bc byte=0a
+Completion PC: 00400020
+Cycles: 4159
+Executed instructions: 4159
+Executed canonical NOPs: 900
+Executed add zero,zero,zero: 0
+Executed SLL: 30
+Executed SRA: 30
+Serial bytes: 27
+Execution time ns: 83180
+APPLICATION BENCHMARK PASSED
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\application_benchmark_tb.v:112: $finish called at 83391000 (1ps)

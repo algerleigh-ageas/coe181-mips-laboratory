@@ -1,0 +1,116 @@
+﻿WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:64: $readmemh(benchmarks/lab7-test/lab7-test.data_ram0.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:65: $readmemh(benchmarks/lab7-test/lab7-test.data_ram1.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:66: $readmemh(benchmarks/lab7-test/lab7-test.data_ram2.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:67: $readmemh(benchmarks/lab7-test/lab7-test.data_ram3.memh): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile store_size_tb.vcd opened for output.
+Data base PC=00400000 INST=3c081000 size=11 read=0 write=0 address=00001000 store=xxxxxxxx WB=10000000
+  R8=10000000 expected=10000000
+PASS: Data base
+Seed upper PC=00400004 INST=3c091234 size=11 read=0 write=0 address=00001234 store=xxxxxxxx WB=12340000
+  R9=12340000 expected=12340000
+PASS: Seed upper
+Seed lower PC=00400008 INST=35295678 size=11 read=0 write=0 address=12345678 store=12340000 WB=12345678
+  R9=12345678 expected=12345678
+PASS: Seed lower
+Store source upper PC=0040000c INST=3c0aa1b2 size=11 read=0 write=0 address=ffffa1b2 store=xxxxxxxx WB=a1b20000
+  R10=a1b20000 expected=a1b20000
+PASS: Store source upper
+Store source lower PC=00400010 INST=354ac3d4 size=11 read=0 write=0 address=a1b2c3d4 store=a1b20000 WB=a1b2c3d4
+  R10=a1b2c3d4 expected=a1b2c3d4
+PASS: Store source lower
+SW seed word PC=00400014 INST=ad090000 size=11 read=0 write=1 address=10000000 store=12345678 WB=10000000
+  memory=12345678 expected=12345678
+PASS: SW seed word
+SW adjacent guard PC=00400018 INST=ad090004 size=11 read=0 write=1 address=10000004 store=12345678 WB=10000004
+  memory=12345678 expected=12345678
+PASS: SW adjacent guard
+LW seed PC=0040001c INST=8d0b0000 size=11 read=1 write=0 address=10000000 store=xxxxxxxx WB=12345678
+  R11=12345678 expected=12345678
+PASS: LW seed
+SB offset 0 PC=00400020 INST=a10a0000 size=00 read=0 write=1 address=10000000 store=a1b2c3d4 WB=10000000
+  memory=123456d4 expected=123456d4
+PASS: SB offset 0
+LW after SB offset 0 PC=00400024 INST=8d0b0000 size=11 read=1 write=0 address=10000000 store=12345678 WB=123456d4
+  R11=123456d4 expected=123456d4
+PASS: LW after SB offset 0
+SB offset 1 PC=00400028 INST=a10a0001 size=00 read=0 write=1 address=10000001 store=a1b2c3d4 WB=10000001
+  memory=1234d4d4 expected=1234d4d4
+PASS: SB offset 1
+LW after SB offset 1 PC=0040002c INST=8d0b0000 size=11 read=1 write=0 address=10000000 store=123456d4 WB=1234d4d4
+  R11=1234d4d4 expected=1234d4d4
+PASS: LW after SB offset 1
+SB offset 2 PC=00400030 INST=a10a0002 size=00 read=0 write=1 address=10000002 store=a1b2c3d4 WB=10000002
+  memory=12d4d4d4 expected=12d4d4d4
+PASS: SB offset 2
+LW after SB offset 2 PC=00400034 INST=8d0b0000 size=11 read=1 write=0 address=10000000 store=1234d4d4 WB=12d4d4d4
+  R11=12d4d4d4 expected=12d4d4d4
+PASS: LW after SB offset 2
+SB offset 3 PC=00400038 INST=a10a0003 size=00 read=0 write=1 address=10000003 store=a1b2c3d4 WB=10000003
+  memory=d4d4d4d4 expected=d4d4d4d4
+PASS: SB offset 3
+LW after SB offset 3 PC=0040003c INST=8d0b0000 size=11 read=1 write=0 address=10000000 store=12d4d4d4 WB=d4d4d4d4
+  R11=d4d4d4d4 expected=d4d4d4d4
+PASS: LW after SB offset 3
+SW restore seed PC=00400040 INST=ad090000 size=11 read=0 write=1 address=10000000 store=12345678 WB=10000000
+  memory=12345678 expected=12345678
+PASS: SW restore seed
+SH offset 0 PC=00400044 INST=a50a0000 size=01 read=0 write=1 address=10000000 store=a1b2c3d4 WB=10000000
+  memory=1234c3d4 expected=1234c3d4
+PASS: SH offset 0
+LW after SH offset 0 PC=00400048 INST=8d0b0000 size=11 read=1 write=0 address=10000000 store=d4d4d4d4 WB=1234c3d4
+  R11=1234c3d4 expected=1234c3d4
+PASS: LW after SH offset 0
+SH offset 2 PC=0040004c INST=a50a0002 size=01 read=0 write=1 address=10000002 store=a1b2c3d4 WB=10000002
+  memory=c3d4c3d4 expected=c3d4c3d4
+PASS: SH offset 2
+LW after SH offset 2 PC=00400050 INST=8d0b0000 size=11 read=1 write=0 address=10000000 store=1234c3d4 WB=c3d4c3d4
+  R11=c3d4c3d4 expected=c3d4c3d4
+PASS: LW after SH offset 2
+LW adjacent word unchanged PC=00400054 INST=8d0c0004 size=11 read=1 write=0 address=10000004 store=xxxxxxxx WB=12345678
+  R12=12345678 expected=12345678
+PASS: LW adjacent word unchanged
+Base plus 4 PC=00400058 INST=250d0004 size=11 read=0 write=0 address=10000004 store=xxxxxxxx WB=10000004
+  R13=10000004 expected=10000004
+PASS: Base plus 4
+SB negative offset PC=0040005c INST=a1a9ffff size=00 read=0 write=1 address=10000003 store=12345678 WB=10000003
+  memory=78d4c3d4 expected=78d4c3d4
+PASS: SB negative offset
+LW after negative offset PC=00400060 INST=8d0b0000 size=11 read=1 write=0 address=10000000 store=c3d4c3d4 WB=78d4c3d4
+  R11=78d4c3d4 expected=78d4c3d4
+PASS: LW after negative offset
+LW guard after negative offset PC=00400064 INST=8d0c0004 size=11 read=1 write=0 address=10000004 store=12345678 WB=12345678
+  R12=12345678 expected=12345678
+PASS: LW guard after negative offset
+Stack base upper PC=00400068 INST=3c0e7fff size=11 read=0 write=0 address=00007fff store=xxxxxxxx WB=7fff0000
+  R14=7fff0000 expected=7fff0000
+PASS: Stack base upper
+Stack base lower PC=0040006c INST=35cef000 size=11 read=0 write=0 address=7ffff000 store=7fff0000 WB=7ffff000
+  R14=7ffff000 expected=7ffff000
+PASS: Stack base lower
+Stack SW seed PC=00400070 INST=adc90000 size=11 read=0 write=1 address=7ffff000 store=12345678 WB=7ffff000
+  memory=12345678 expected=12345678
+PASS: Stack SW seed
+Stack SB offset 1 PC=00400074 INST=a1ca0001 size=00 read=0 write=1 address=7ffff001 store=a1b2c3d4 WB=7ffff001
+  memory=1234d478 expected=1234d478
+PASS: Stack SB offset 1
+Stack LW after SB PC=00400078 INST=8dcf0000 size=11 read=1 write=0 address=7ffff000 store=xxxxxxxx WB=1234d478
+  R15=1234d478 expected=1234d478
+PASS: Stack LW after SB
+Stack SH offset 2 PC=0040007c INST=a5ca0002 size=01 read=0 write=1 address=7ffff002 store=a1b2c3d4 WB=7ffff002
+  memory=c3d4d478 expected=c3d4d478
+PASS: Stack SH offset 2
+Stack LW after SH PC=00400080 INST=8dcf0000 size=11 read=1 write=0 address=7ffff000 store=1234d478 WB=c3d4d478
+  R15=c3d4d478 expected=c3d4d478
+PASS: Stack LW after SH
+SW after subword stores PC=00400084 INST=ad090000 size=11 read=0 write=1 address=10000000 store=12345678 WB=10000000
+  memory=12345678 expected=12345678
+PASS: SW after subword stores
+Final LW word regression PC=00400088 INST=8d0b0000 size=11 read=1 write=0 address=10000000 store=78d4c3d4 WB=12345678
+  R11=12345678 expected=12345678
+PASS: Final LW word regression
+==========================================
+Total Tests : 35
+Passed      : 35
+Failed      : 0
+ALL 35 STORE SIZE CHECKS PASSED
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\store_size_tb.v:178: $finish called at 911000 (1ps)

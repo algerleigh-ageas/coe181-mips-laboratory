@@ -1,0 +1,27 @@
+﻿WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:64: $readmemh(benchmarks/lab7-test/lab7-test.data_ram0.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:65: $readmemh(benchmarks/lab7-test/lab7-test.data_ram1.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:66: $readmemh(benchmarks/lab7-test/lab7-test.data_ram2.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:67: $readmemh(benchmarks/lab7-test/lab7-test.data_ram3.memh): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile application_benchmark.vcd opened for output.
+SERIAL cycle=7 pc=00400018 byte=48
+SERIAL cycle=10 pc=00400024 byte=65
+SERIAL cycle=13 pc=00400030 byte=6c
+SERIAL cycle=16 pc=0040003c byte=6c
+SERIAL cycle=19 pc=00400048 byte=6f
+SERIAL cycle=22 pc=00400054 byte=20
+SERIAL cycle=25 pc=00400060 byte=57
+SERIAL cycle=28 pc=0040006c byte=6f
+SERIAL cycle=31 pc=00400078 byte=72
+SERIAL cycle=34 pc=00400084 byte=6c
+SERIAL cycle=37 pc=00400090 byte=64
+Completion PC: 004000a0
+Cycles: 40
+Executed instructions: 40
+Executed canonical NOPs: 13
+Executed add zero,zero,zero: 0
+Executed SLL: 0
+Executed SRA: 0
+Serial bytes: 11
+Execution time ns: 800
+APPLICATION BENCHMARK PASSED
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\application_benchmark_tb.v:112: $finish called at 1011000 (1ps)

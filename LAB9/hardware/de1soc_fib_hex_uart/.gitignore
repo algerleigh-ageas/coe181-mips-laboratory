@@ -1,0 +1,21 @@
+﻿# Generated Quartus and simulation files
+**/db/
+**/incremental_db/
+**/output_files/
+**/*.qws
+**/*.vcd
+**/*.vvp
+**/*.out
+**/*.sof
+**/*.pof
+**/*.jic
+
+# Instructor-provided protected resources
+**/async_memory.v
+**/benchmarks/
+**/c5_pin_model_dump.txt
+**/simulation/
+
+# Temporary backups
+**/uart_backup_*/
+**/backup_*/

@@ -1,0 +1,35 @@
+Info: Starting: Create block symbol file (.bsf)
+Info: qsys-generate C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\hardware\de1soc_hello_uart\jtag_uart_system.qsys --block-symbol-file --output-directory=C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\hardware\de1soc_hello_uart\jtag_uart_system --family="Cyclone V" --part=5CSEMA5F31C6
+Progress: Loading de1soc_hello_uart/jtag_uart_system.qsys
+Progress: Reading input file
+Progress: Adding clk_0 [clock_source 25.1]
+Progress: Parameterizing module clk_0
+Progress: Adding jtag_uart_0 [altera_avalon_jtag_uart 25.1]
+Progress: Parameterizing module jtag_uart_0
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: jtag_uart_system.jtag_uart_0: JTAG UART IP input clock need to be at least double (2x) the operating frequency of JTAG TCK on board
+Info: qsys-generate succeeded.
+Info: Finished: Create block symbol file (.bsf)
+Info: 
+Info: Starting: Create HDL design files for synthesis
+Info: qsys-generate C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\hardware\de1soc_hello_uart\jtag_uart_system.qsys --synthesis=VERILOG --output-directory=C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\hardware\de1soc_hello_uart\jtag_uart_system\synthesis --family="Cyclone V" --part=5CSEMA5F31C6
+Progress: Loading de1soc_hello_uart/jtag_uart_system.qsys
+Progress: Reading input file
+Progress: Adding clk_0 [clock_source 25.1]
+Progress: Parameterizing module clk_0
+Progress: Adding jtag_uart_0 [altera_avalon_jtag_uart 25.1]
+Progress: Parameterizing module jtag_uart_0
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: jtag_uart_system.jtag_uart_0: JTAG UART IP input clock need to be at least double (2x) the operating frequency of JTAG TCK on board
+Info: jtag_uart_system: Generating "jtag_uart_system" for QUARTUS_SYNTH
+Info: jtag_uart_0: "jtag_uart_system" instantiated altera_avalon_jtag_uart "jtag_uart_0"
+Info: rst_controller: "jtag_uart_system" instantiated altera_reset_controller "rst_controller"
+Info: jtag_uart_system: Done "jtag_uart_system" with 3 modules, 10 files
+Info: qsys-generate succeeded.
+Info: Finished: Create HDL design files for synthesis

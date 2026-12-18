@@ -1,0 +1,61 @@
+﻿WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:64: $readmemh(benchmarks/lab7-test/lab7-test.data_ram0.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:65: $readmemh(benchmarks/lab7-test/lab7-test.data_ram1.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:66: $readmemh(benchmarks/lab7-test/lab7-test.data_ram2.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:67: $readmemh(benchmarks/lab7-test/lab7-test.data_ram3.memh): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile upper_compare_tb.vcd opened for output.
+LUI normal immediate PC=00400000 INST=3c081234 LUI=1 zero=0 src=1 func=100000 A=00000000 B=00001234 ALU=00001234 WB=12340000 expected=12340000 dest=8
+PASS: LUI normal immediate
+LUI sign-bit boundary PC=00400004 INST=3c098000 LUI=1 zero=0 src=1 func=100000 A=00000000 B=ffff8000 ALU=ffff8000 WB=80000000 expected=80000000 dest=9
+PASS: LUI sign-bit boundary
+LUI all ones PC=00400008 INST=3c0affff LUI=1 zero=0 src=1 func=100000 A=00000000 B=ffffffff ALU=ffffffff WB=ffff0000 expected=ffff0000 dest=10
+PASS: LUI all ones
+LUI zero PC=0040000c INST=3c0b0000 LUI=1 zero=0 src=1 func=100000 A=00000000 B=00000000 ALU=00000000 WB=00000000 expected=00000000 dest=11
+PASS: LUI zero
+ORI after LUI PC=00400010 INST=350c5678 LUI=0 zero=1 src=1 func=100101 A=12340000 B=00005678 ALU=12345678 WB=12345678 expected=12345678 dest=12
+PASS: ORI after LUI
+ADDIU negative setup PC=00400014 INST=240dffff LUI=0 zero=0 src=1 func=100001 A=00000000 B=ffffffff ALU=ffffffff WB=ffffffff expected=ffffffff dest=13
+PASS: ADDIU negative setup
+ADDI positive setup PC=00400018 INST=200e0001 LUI=0 zero=0 src=1 func=100000 A=00000000 B=00000001 ALU=00000001 WB=00000001 expected=00000001 dest=14
+PASS: ADDI positive setup
+SLT negative vs positive PC=0040001c INST=01ae782a LUI=0 zero=0 src=0 func=101010 A=ffffffff B=00000001 ALU=00000001 WB=00000001 expected=00000001 dest=15
+PASS: SLT negative vs positive
+SLTU negative bits vs positive PC=00400020 INST=01ae802b LUI=0 zero=0 src=0 func=101011 A=ffffffff B=00000001 ALU=00000000 WB=00000000 expected=00000000 dest=16
+PASS: SLTU negative bits vs positive
+SLT positive vs negative PC=00400024 INST=01cd882a LUI=0 zero=0 src=0 func=101010 A=00000001 B=ffffffff ALU=00000000 WB=00000000 expected=00000000 dest=17
+PASS: SLT positive vs negative
+SLTU positive vs negative bits PC=00400028 INST=01cd902b LUI=0 zero=0 src=0 func=101011 A=00000001 B=ffffffff ALU=00000001 WB=00000001 expected=00000001 dest=18
+PASS: SLTU positive vs negative bits
+SLT two negative values PC=0040002c INST=012a982a LUI=0 zero=0 src=0 func=101010 A=80000000 B=ffff0000 ALU=00000001 WB=00000001 expected=00000001 dest=19
+PASS: SLT two negative values
+SLTU two high unsigned values PC=00400030 INST=012aa02b LUI=0 zero=0 src=0 func=101011 A=80000000 B=ffff0000 ALU=00000001 WB=00000001 expected=00000001 dest=20
+PASS: SLTU two high unsigned values
+SLT equal PC=00400034 INST=01ada82a LUI=0 zero=0 src=0 func=101010 A=ffffffff B=ffffffff ALU=00000000 WB=00000000 expected=00000000 dest=21
+PASS: SLT equal
+SLTU equal PC=00400038 INST=01adb02b LUI=0 zero=0 src=0 func=101011 A=ffffffff B=ffffffff ALU=00000000 WB=00000000 expected=00000000 dest=22
+PASS: SLTU equal
+SLT zero vs minimum signed PC=0040003c INST=0009b82a LUI=0 zero=0 src=0 func=101010 A=00000000 B=80000000 ALU=00000000 WB=00000000 expected=00000000 dest=23
+PASS: SLT zero vs minimum signed
+SLTU zero vs high unsigned PC=00400040 INST=0009c02b LUI=0 zero=0 src=0 func=101011 A=00000000 B=80000000 ALU=00000001 WB=00000001 expected=00000001 dest=24
+PASS: SLTU zero vs high unsigned
+LUI targets architectural zero PC=00400044 INST=3c00ffff LUI=1 zero=0 src=1 func=100000 A=00000000 B=ffffffff ALU=ffffffff WB=ffff0000 expected=ffff0000 dest=0
+PASS: LUI targets architectural zero
+ADDI reads zero after LUI PC=00400048 INST=20190001 LUI=0 zero=0 src=1 func=100000 A=00000000 B=00000001 ALU=00000001 WB=00000001 expected=00000001 dest=25
+PASS: ADDI reads zero after LUI
+SLT positive greater than positive PC=0040004c INST=018ec82a LUI=0 zero=0 src=0 func=101010 A=12345678 B=00000001 ALU=00000000 WB=00000000 expected=00000000 dest=25
+PASS: SLT positive greater than positive
+SLTU smaller positive PC=00400050 INST=01ccc82b LUI=0 zero=0 src=0 func=101011 A=00000001 B=12345678 ALU=00000001 WB=00000001 expected=00000001 dest=25
+PASS: SLTU smaller positive
+ANDI regression PC=00400054 INST=31aaffff LUI=0 zero=1 src=1 func=100100 A=ffffffff B=0000ffff ALU=0000ffff WB=0000ffff expected=0000ffff dest=10
+PASS: ANDI regression
+XORI regression PC=00400058 INST=39adffff LUI=0 zero=1 src=1 func=100110 A=ffffffff B=0000ffff ALU=ffff0000 WB=ffff0000 expected=ffff0000 dest=13
+PASS: XORI regression
+ADDU regression PC=0040005c INST=01c97021 LUI=0 zero=0 src=0 func=100001 A=00000001 B=80000000 ALU=80000001 WB=80000001 expected=80000001 dest=14
+PASS: ADDU regression
+SUBU regression PC=00400060 INST=01c97023 LUI=0 zero=0 src=0 func=100011 A=80000001 B=80000000 ALU=00000001 WB=00000001 expected=00000001 dest=14
+PASS: SUBU regression
+==========================================
+Total Tests : 25
+Passed      : 25
+Failed      : 0
+ALL 25 UPPER IMMEDIATE AND COMPARISON CHECKS PASSED
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\upper_compare_tb.v:158: $finish called at 711000 (1ps)

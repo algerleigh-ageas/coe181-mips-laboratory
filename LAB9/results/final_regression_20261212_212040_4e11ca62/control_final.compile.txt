@@ -1,0 +1,4 @@
+﻿C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\sign_extender.v:1: warning: timescale for sign_extender inherited from another file.
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\alu.v:1: ...: The inherited timescale is here.
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\mux2.v:2: warning: timescale for mux2 inherited from another file.
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\zero_extender.v:1: ...: The inherited timescale is here.

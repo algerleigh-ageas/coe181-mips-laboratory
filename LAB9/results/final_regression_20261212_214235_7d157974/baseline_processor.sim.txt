@@ -1,0 +1,954 @@
+﻿WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:64: $readmemh(benchmarks/lab7-test/lab7-test.data_ram0.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:65: $readmemh(benchmarks/lab7-test/lab7-test.data_ram1.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:66: $readmemh(benchmarks/lab7-test/lab7-test.data_ram2.memh): Not enough words in the file for the requested range [0:1023].
+WARNING: C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\async_memory.v:67: $readmemh(benchmarks/lab7-test/lab7-test.data_ram3.memh): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile lab7-test.vcd opened for output.
+PASS: First PC | actual=00400000 expected=00400000
+PASS: First instruction | actual=200a4000 expected=200a4000
+[230 ns] PC=00400000 INST=200a4000
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=10 rd=8 A=00000000 B=00004000 ALU=00004000
+  memory_read=00000000 store_data=xxxxxxxx write_addr=10 write_data=00004000
+PASS: First R[10] write | actual=00004000 expected=00004000
+[250 ns] PC=00400004 INST=014a5020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=10 rt=10 rd=10 A=00004000 B=00004000 ALU=00008000
+  memory_read=00000000 store_data=00004000 write_addr=10 write_data=00008000
+[270 ns] PC=00400008 INST=014a5020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=10 rt=10 rd=10 A=00008000 B=00008000 ALU=00010000
+  memory_read=00000000 store_data=00008000 write_addr=10 write_data=00010000
+[290 ns] PC=0040000c INST=014a5020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=10 rt=10 rd=10 A=00010000 B=00010000 ALU=00020000
+  memory_read=00000000 store_data=00010000 write_addr=10 write_data=00020000
+[310 ns] PC=00400010 INST=014a5020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=10 rt=10 rd=10 A=00020000 B=00020000 ALU=00040000
+  memory_read=00000000 store_data=00020000 write_addr=10 write_data=00040000
+[330 ns] PC=00400014 INST=014a5020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=10 rt=10 rd=10 A=00040000 B=00040000 ALU=00080000
+  memory_read=00000000 store_data=00040000 write_addr=10 write_data=00080000
+[350 ns] PC=00400018 INST=014a5020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=10 rt=10 rd=10 A=00080000 B=00080000 ALU=00100000
+  memory_read=00000000 store_data=00080000 write_addr=10 write_data=00100000
+[370 ns] PC=0040001c INST=014a5020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=10 rt=10 rd=10 A=00100000 B=00100000 ALU=00200000
+  memory_read=00000000 store_data=00100000 write_addr=10 write_data=00200000
+[390 ns] PC=00400020 INST=014a5020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=10 rt=10 rd=10 A=00200000 B=00200000 ALU=00400000
+  memory_read=00000000 store_data=00200000 write_addr=10 write_data=00400000
+[410 ns] PC=00400024 INST=014a5020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=10 rt=10 rd=10 A=00400000 B=00400000 ALU=00800000
+  memory_read=00000000 store_data=00400000 write_addr=10 write_data=00800000
+[430 ns] PC=00400028 INST=014a5020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=10 rt=10 rd=10 A=00800000 B=00800000 ALU=01000000
+  memory_read=00000000 store_data=00800000 write_addr=10 write_data=01000000
+[450 ns] PC=0040002c INST=014a5020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=10 rt=10 rd=10 A=01000000 B=01000000 ALU=02000000
+  memory_read=00000000 store_data=01000000 write_addr=10 write_data=02000000
+[470 ns] PC=00400030 INST=014a5020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=10 rt=10 rd=10 A=02000000 B=02000000 ALU=04000000
+  memory_read=00000000 store_data=02000000 write_addr=10 write_data=04000000
+[490 ns] PC=00400034 INST=014a5020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=10 rt=10 rd=10 A=04000000 B=04000000 ALU=08000000
+  memory_read=00000000 store_data=04000000 write_addr=10 write_data=08000000
+[510 ns] PC=00400038 INST=014a5020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=10 rt=10 rd=10 A=08000000 B=08000000 ALU=10000000
+  memory_read=adadadad store_data=08000000 write_addr=10 write_data=10000000
+[530 ns] PC=0040003c INST=200b0001
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=11 rd=0 A=00000000 B=00000001 ALU=00000001
+  memory_read=00000000 store_data=xxxxxxxx write_addr=11 write_data=00000001
+[550 ns] PC=00400040 INST=ad4b0000
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000000 ALU=10000000
+  memory_read=adadadad store_data=00000001 write_addr=11 write_data=10000000
+[570 ns] PC=00400044 INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00000001 B=00000001 ALU=00000002
+  memory_read=00000000 store_data=00000001 write_addr=11 write_data=00000002
+[590 ns] PC=00400048 INST=ad4b0004
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000004 ALU=10000004
+  memory_read=adadadad store_data=00000002 write_addr=11 write_data=10000004
+[610 ns] PC=0040004c INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00000002 B=00000002 ALU=00000004
+  memory_read=00000000 store_data=00000002 write_addr=11 write_data=00000004
+[630 ns] PC=00400050 INST=ad4b0008
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000008 ALU=10000008
+  memory_read=adadadad store_data=00000004 write_addr=11 write_data=10000008
+[650 ns] PC=00400054 INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00000004 B=00000004 ALU=00000008
+  memory_read=00000000 store_data=00000004 write_addr=11 write_data=00000008
+[670 ns] PC=00400058 INST=ad4b000c
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=0000000c ALU=1000000c
+  memory_read=adadadad store_data=00000008 write_addr=11 write_data=1000000c
+[690 ns] PC=0040005c INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00000008 B=00000008 ALU=00000010
+  memory_read=00000000 store_data=00000008 write_addr=11 write_data=00000010
+[710 ns] PC=00400060 INST=ad4b0010
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000010 ALU=10000010
+  memory_read=adadadad store_data=00000010 write_addr=11 write_data=10000010
+[730 ns] PC=00400064 INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00000010 B=00000010 ALU=00000020
+  memory_read=00000000 store_data=00000010 write_addr=11 write_data=00000020
+[750 ns] PC=00400068 INST=ad4b0014
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000014 ALU=10000014
+  memory_read=adadadad store_data=00000020 write_addr=11 write_data=10000014
+[770 ns] PC=0040006c INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00000020 B=00000020 ALU=00000040
+  memory_read=00000000 store_data=00000020 write_addr=11 write_data=00000040
+[790 ns] PC=00400070 INST=ad4b0018
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000018 ALU=10000018
+  memory_read=adadadad store_data=00000040 write_addr=11 write_data=10000018
+[810 ns] PC=00400074 INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00000040 B=00000040 ALU=00000080
+  memory_read=00000000 store_data=00000040 write_addr=11 write_data=00000080
+[830 ns] PC=00400078 INST=ad4b001c
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=0000001c ALU=1000001c
+  memory_read=adadadad store_data=00000080 write_addr=11 write_data=1000001c
+[850 ns] PC=0040007c INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00000080 B=00000080 ALU=00000100
+  memory_read=00000000 store_data=00000080 write_addr=11 write_data=00000100
+[870 ns] PC=00400080 INST=ad4b0020
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000020 ALU=10000020
+  memory_read=adadadad store_data=00000100 write_addr=11 write_data=10000020
+[890 ns] PC=00400084 INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00000100 B=00000100 ALU=00000200
+  memory_read=00000000 store_data=00000100 write_addr=11 write_data=00000200
+[910 ns] PC=00400088 INST=ad4b0024
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000024 ALU=10000024
+  memory_read=adadadad store_data=00000200 write_addr=11 write_data=10000024
+[930 ns] PC=0040008c INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00000200 B=00000200 ALU=00000400
+  memory_read=00000000 store_data=00000200 write_addr=11 write_data=00000400
+[950 ns] PC=00400090 INST=ad4b0028
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000028 ALU=10000028
+  memory_read=adadadad store_data=00000400 write_addr=11 write_data=10000028
+[970 ns] PC=00400094 INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00000400 B=00000400 ALU=00000800
+  memory_read=00000000 store_data=00000400 write_addr=11 write_data=00000800
+[990 ns] PC=00400098 INST=ad4b002c
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=0000002c ALU=1000002c
+  memory_read=adadadad store_data=00000800 write_addr=11 write_data=1000002c
+[1010 ns] PC=0040009c INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00000800 B=00000800 ALU=00001000
+  memory_read=00000000 store_data=00000800 write_addr=11 write_data=00001000
+[1030 ns] PC=004000a0 INST=ad4b0030
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000030 ALU=10000030
+  memory_read=adadadad store_data=00001000 write_addr=11 write_data=10000030
+[1050 ns] PC=004000a4 INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00001000 B=00001000 ALU=00002000
+  memory_read=00000000 store_data=00001000 write_addr=11 write_data=00002000
+[1070 ns] PC=004000a8 INST=ad4b0034
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000034 ALU=10000034
+  memory_read=adadadad store_data=00002000 write_addr=11 write_data=10000034
+[1090 ns] PC=004000ac INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00002000 B=00002000 ALU=00004000
+  memory_read=00000000 store_data=00002000 write_addr=11 write_data=00004000
+[1110 ns] PC=004000b0 INST=ad4b0038
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000038 ALU=10000038
+  memory_read=adadadad store_data=00004000 write_addr=11 write_data=10000038
+[1130 ns] PC=004000b4 INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00004000 B=00004000 ALU=00008000
+  memory_read=00000000 store_data=00004000 write_addr=11 write_data=00008000
+[1150 ns] PC=004000b8 INST=ad4b003c
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=0000003c ALU=1000003c
+  memory_read=adadadad store_data=00008000 write_addr=11 write_data=1000003c
+[1170 ns] PC=004000bc INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00008000 B=00008000 ALU=00010000
+  memory_read=00000000 store_data=00008000 write_addr=11 write_data=00010000
+[1190 ns] PC=004000c0 INST=ad4b0040
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000040 ALU=10000040
+  memory_read=adadadad store_data=00010000 write_addr=11 write_data=10000040
+[1210 ns] PC=004000c4 INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00010000 B=00010000 ALU=00020000
+  memory_read=00000000 store_data=00010000 write_addr=11 write_data=00020000
+[1230 ns] PC=004000c8 INST=ad4b0044
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000044 ALU=10000044
+  memory_read=adadadad store_data=00020000 write_addr=11 write_data=10000044
+[1250 ns] PC=004000cc INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00020000 B=00020000 ALU=00040000
+  memory_read=00000000 store_data=00020000 write_addr=11 write_data=00040000
+[1270 ns] PC=004000d0 INST=ad4b0048
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000048 ALU=10000048
+  memory_read=adadadad store_data=00040000 write_addr=11 write_data=10000048
+[1290 ns] PC=004000d4 INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00040000 B=00040000 ALU=00080000
+  memory_read=00000000 store_data=00040000 write_addr=11 write_data=00080000
+[1310 ns] PC=004000d8 INST=ad4b004c
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=0000004c ALU=1000004c
+  memory_read=adadadad store_data=00080000 write_addr=11 write_data=1000004c
+[1330 ns] PC=004000dc INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00080000 B=00080000 ALU=00100000
+  memory_read=00000000 store_data=00080000 write_addr=11 write_data=00100000
+[1350 ns] PC=004000e0 INST=ad4b0050
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000050 ALU=10000050
+  memory_read=adadadad store_data=00100000 write_addr=11 write_data=10000050
+[1370 ns] PC=004000e4 INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00100000 B=00100000 ALU=00200000
+  memory_read=00000000 store_data=00100000 write_addr=11 write_data=00200000
+[1390 ns] PC=004000e8 INST=ad4b0054
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000054 ALU=10000054
+  memory_read=adadadad store_data=00200000 write_addr=11 write_data=10000054
+[1410 ns] PC=004000ec INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00200000 B=00200000 ALU=00400000
+  memory_read=00000000 store_data=00200000 write_addr=11 write_data=00400000
+[1430 ns] PC=004000f0 INST=ad4b0058
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000058 ALU=10000058
+  memory_read=adadadad store_data=00400000 write_addr=11 write_data=10000058
+[1450 ns] PC=004000f4 INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00400000 B=00400000 ALU=00800000
+  memory_read=00000000 store_data=00400000 write_addr=11 write_data=00800000
+[1470 ns] PC=004000f8 INST=ad4b005c
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=0000005c ALU=1000005c
+  memory_read=adadadad store_data=00800000 write_addr=11 write_data=1000005c
+[1490 ns] PC=004000fc INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=00800000 B=00800000 ALU=01000000
+  memory_read=00000000 store_data=00800000 write_addr=11 write_data=01000000
+[1510 ns] PC=00400100 INST=ad4b0060
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000060 ALU=10000060
+  memory_read=adadadad store_data=01000000 write_addr=11 write_data=10000060
+[1530 ns] PC=00400104 INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=01000000 B=01000000 ALU=02000000
+  memory_read=00000000 store_data=01000000 write_addr=11 write_data=02000000
+[1550 ns] PC=00400108 INST=ad4b0064
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000064 ALU=10000064
+  memory_read=adadadad store_data=02000000 write_addr=11 write_data=10000064
+[1570 ns] PC=0040010c INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=02000000 B=02000000 ALU=04000000
+  memory_read=00000000 store_data=02000000 write_addr=11 write_data=04000000
+[1590 ns] PC=00400110 INST=ad4b0068
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000068 ALU=10000068
+  memory_read=adadadad store_data=04000000 write_addr=11 write_data=10000068
+[1610 ns] PC=00400114 INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=04000000 B=04000000 ALU=08000000
+  memory_read=00000000 store_data=04000000 write_addr=11 write_data=08000000
+[1630 ns] PC=00400118 INST=ad4b006c
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=0000006c ALU=1000006c
+  memory_read=adadadad store_data=08000000 write_addr=11 write_data=1000006c
+[1650 ns] PC=0040011c INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=08000000 B=08000000 ALU=10000000
+  memory_read=00000001 store_data=08000000 write_addr=11 write_data=10000000
+[1670 ns] PC=00400120 INST=ad4b0070
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000070 ALU=10000070
+  memory_read=adadadad store_data=10000000 write_addr=11 write_data=10000070
+[1690 ns] PC=00400124 INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=10000000 B=10000000 ALU=20000000
+  memory_read=00000000 store_data=10000000 write_addr=11 write_data=20000000
+[1710 ns] PC=00400128 INST=ad4b0074
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000074 ALU=10000074
+  memory_read=adadadad store_data=20000000 write_addr=11 write_data=10000074
+[1730 ns] PC=0040012c INST=016b5820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=11 A=20000000 B=20000000 ALU=40000000
+  memory_read=00000000 store_data=20000000 write_addr=11 write_data=40000000
+[1750 ns] PC=00400130 INST=ad4b0078
+  reg_dst=0 reg_write=0 alu_src=1 alu_func=100000 mem_read=0 mem_write=1 mem_to_reg=0
+  rs=10 rt=11 rd=0 A=10000000 B=00000078 ALU=10000078
+  memory_read=adadadad store_data=40000000 write_addr=11 write_data=10000078
+[1770 ns] PC=00400134 INST=8d4b0070
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=11 rd=0 A=10000000 B=00000070 ALU=10000070
+  memory_read=10000000 store_data=40000000 write_addr=11 write_data=10000000
+[1790 ns] PC=00400138 INST=8d54006c
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=0000006c ALU=1000006c
+  memory_read=08000000 store_data=xxxxxxxx write_addr=20 write_data=08000000
+[1810 ns] PC=0040013c INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[1830 ns] PC=00400140 INST=01745825
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100101 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=20 rd=11 A=10000000 B=08000000 ALU=18000000
+  memory_read=00000000 store_data=08000000 write_addr=11 write_data=18000000
+[1850 ns] PC=00400144 INST=8d540064
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000064 ALU=10000064
+  memory_read=02000000 store_data=08000000 write_addr=20 write_data=02000000
+[1870 ns] PC=00400148 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[1890 ns] PC=0040014c INST=01745825
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100101 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=20 rd=11 A=18000000 B=02000000 ALU=1a000000
+  memory_read=00000000 store_data=02000000 write_addr=11 write_data=1a000000
+[1910 ns] PC=00400150 INST=8d54005c
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=0000005c ALU=1000005c
+  memory_read=00800000 store_data=02000000 write_addr=20 write_data=00800000
+[1930 ns] PC=00400154 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[1950 ns] PC=00400158 INST=01745825
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100101 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=20 rd=11 A=1a000000 B=00800000 ALU=1a800000
+  memory_read=00000000 store_data=00800000 write_addr=11 write_data=1a800000
+[1970 ns] PC=0040015c INST=8d540054
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000054 ALU=10000054
+  memory_read=00200000 store_data=00800000 write_addr=20 write_data=00200000
+[1990 ns] PC=00400160 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[2010 ns] PC=00400164 INST=01745825
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100101 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=20 rd=11 A=1a800000 B=00200000 ALU=1aa00000
+  memory_read=00000000 store_data=00200000 write_addr=11 write_data=1aa00000
+[2030 ns] PC=00400168 INST=8d540050
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000050 ALU=10000050
+  memory_read=00100000 store_data=00200000 write_addr=20 write_data=00100000
+[2050 ns] PC=0040016c INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[2070 ns] PC=00400170 INST=01745825
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100101 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=20 rd=11 A=1aa00000 B=00100000 ALU=1ab00000
+  memory_read=00000000 store_data=00100000 write_addr=11 write_data=1ab00000
+[2090 ns] PC=00400174 INST=216b0003
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=11 rt=11 rd=0 A=1ab00000 B=00000003 ALU=1ab00003
+  memory_read=00000000 store_data=1ab00000 write_addr=11 write_data=1ab00003
+[2110 ns] PC=00400178 INST=200c0001
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=12 rd=0 A=00000000 B=00000001 ALU=00000001
+  memory_read=00000000 store_data=xxxxxxxx write_addr=12 write_data=00000001
+[2130 ns] PC=0040017c INST=000c6022
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=12 rd=12 A=00000000 B=00000001 ALU=ffffffff
+  memory_read=00000000 store_data=00000001 write_addr=12 write_data=ffffffff
+[2150 ns] PC=00400180 INST=8d54006c
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=0000006c ALU=1000006c
+  memory_read=08000000 store_data=00100000 write_addr=20 write_data=08000000
+[2170 ns] PC=00400184 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[2190 ns] PC=00400188 INST=01946022
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=12 rt=20 rd=12 A=ffffffff B=08000000 ALU=f7ffffff
+  memory_read=00000000 store_data=08000000 write_addr=12 write_data=f7ffffff
+[2210 ns] PC=0040018c INST=8d540068
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000068 ALU=10000068
+  memory_read=04000000 store_data=08000000 write_addr=20 write_data=04000000
+[2230 ns] PC=00400190 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[2250 ns] PC=00400194 INST=01946022
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=12 rt=20 rd=12 A=f7ffffff B=04000000 ALU=f3ffffff
+  memory_read=00000000 store_data=04000000 write_addr=12 write_data=f3ffffff
+[2270 ns] PC=00400198 INST=8d540060
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000060 ALU=10000060
+  memory_read=01000000 store_data=04000000 write_addr=20 write_data=01000000
+[2290 ns] PC=0040019c INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[2310 ns] PC=004001a0 INST=01946022
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=12 rt=20 rd=12 A=f3ffffff B=01000000 ALU=f2ffffff
+  memory_read=00000000 store_data=01000000 write_addr=12 write_data=f2ffffff
+[2330 ns] PC=004001a4 INST=8d54005c
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=0000005c ALU=1000005c
+  memory_read=00800000 store_data=01000000 write_addr=20 write_data=00800000
+[2350 ns] PC=004001a8 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[2370 ns] PC=004001ac INST=01946022
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=12 rt=20 rd=12 A=f2ffffff B=00800000 ALU=f27fffff
+  memory_read=00000000 store_data=00800000 write_addr=12 write_data=f27fffff
+[2390 ns] PC=004001b0 INST=8d540058
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000058 ALU=10000058
+  memory_read=00400000 store_data=00800000 write_addr=20 write_data=00400000
+[2410 ns] PC=004001b4 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[2430 ns] PC=004001b8 INST=01946022
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=12 rt=20 rd=12 A=f27fffff B=00400000 ALU=f23fffff
+  memory_read=00000000 store_data=00400000 write_addr=12 write_data=f23fffff
+[2450 ns] PC=004001bc INST=8d540054
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000054 ALU=10000054
+  memory_read=00200000 store_data=00400000 write_addr=20 write_data=00200000
+[2470 ns] PC=004001c0 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[2490 ns] PC=004001c4 INST=01946022
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=12 rt=20 rd=12 A=f23fffff B=00200000 ALU=f21fffff
+  memory_read=00000000 store_data=00200000 write_addr=12 write_data=f21fffff
+[2510 ns] PC=004001c8 INST=8d54004c
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=0000004c ALU=1000004c
+  memory_read=00080000 store_data=00200000 write_addr=20 write_data=00080000
+[2530 ns] PC=004001cc INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[2550 ns] PC=004001d0 INST=01946022
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=12 rt=20 rd=12 A=f21fffff B=00080000 ALU=f217ffff
+  memory_read=00000000 store_data=00080000 write_addr=12 write_data=f217ffff
+[2570 ns] PC=004001d4 INST=8d540048
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000048 ALU=10000048
+  memory_read=00040000 store_data=00080000 write_addr=20 write_data=00040000
+[2590 ns] PC=004001d8 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[2610 ns] PC=004001dc INST=01946022
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=12 rt=20 rd=12 A=f217ffff B=00040000 ALU=f213ffff
+  memory_read=00000000 store_data=00040000 write_addr=12 write_data=f213ffff
+[2630 ns] PC=004001e0 INST=200d0001
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=13 rd=0 A=00000000 B=00000001 ALU=00000001
+  memory_read=00000000 store_data=xxxxxxxx write_addr=13 write_data=00000001
+[2650 ns] PC=004001e4 INST=000d6822
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=13 rd=13 A=00000000 B=00000001 ALU=ffffffff
+  memory_read=00000000 store_data=00000001 write_addr=13 write_data=ffffffff
+[2670 ns] PC=004001e8 INST=8d540000
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000000 ALU=10000000
+  memory_read=00000001 store_data=00040000 write_addr=20 write_data=00000001
+[2690 ns] PC=004001ec INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[2710 ns] PC=004001f0 INST=01b46822
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=ffffffff B=00000001 ALU=fffffffe
+  memory_read=00000000 store_data=00000001 write_addr=13 write_data=fffffffe
+[2730 ns] PC=004001f4 INST=8d540008
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000008 ALU=10000008
+  memory_read=00000004 store_data=00000001 write_addr=20 write_data=00000004
+[2750 ns] PC=004001f8 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[2770 ns] PC=004001fc INST=01b46822
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=fffffffe B=00000004 ALU=fffffffa
+  memory_read=00000001 store_data=00000004 write_addr=13 write_data=fffffffa
+[2790 ns] PC=00400200 INST=8d54000c
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=0000000c ALU=1000000c
+  memory_read=00000008 store_data=00000004 write_addr=20 write_data=00000008
+[2810 ns] PC=00400204 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[2830 ns] PC=00400208 INST=01b46822
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=fffffffa B=00000008 ALU=fffffff2
+  memory_read=00000000 store_data=00000008 write_addr=13 write_data=fffffff2
+[2850 ns] PC=0040020c INST=8d540014
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000014 ALU=10000014
+  memory_read=00000020 store_data=00000008 write_addr=20 write_data=00000020
+[2870 ns] PC=00400210 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[2890 ns] PC=00400214 INST=01b46822
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=fffffff2 B=00000020 ALU=ffffffd2
+  memory_read=00000000 store_data=00000020 write_addr=13 write_data=ffffffd2
+[2910 ns] PC=00400218 INST=8d540018
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000018 ALU=10000018
+  memory_read=00000040 store_data=00000020 write_addr=20 write_data=00000040
+[2930 ns] PC=0040021c INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[2950 ns] PC=00400220 INST=01b46822
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=ffffffd2 B=00000040 ALU=ffffff92
+  memory_read=00000000 store_data=00000040 write_addr=13 write_data=ffffff92
+[2970 ns] PC=00400224 INST=8d54001c
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=0000001c ALU=1000001c
+  memory_read=00000080 store_data=00000040 write_addr=20 write_data=00000080
+[2990 ns] PC=00400228 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3010 ns] PC=0040022c INST=01b46822
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=ffffff92 B=00000080 ALU=ffffff12
+  memory_read=00000000 store_data=00000080 write_addr=13 write_data=ffffff12
+[3030 ns] PC=00400230 INST=8d540020
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000020 ALU=10000020
+  memory_read=00000100 store_data=00000080 write_addr=20 write_data=00000100
+[3050 ns] PC=00400234 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3070 ns] PC=00400238 INST=01b46822
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=ffffff12 B=00000100 ALU=fffffe12
+  memory_read=00000000 store_data=00000100 write_addr=13 write_data=fffffe12
+[3090 ns] PC=0040023c INST=8d540028
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000028 ALU=10000028
+  memory_read=00000400 store_data=00000100 write_addr=20 write_data=00000400
+[3110 ns] PC=00400240 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3130 ns] PC=00400244 INST=01b46822
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=fffffe12 B=00000400 ALU=fffffa12
+  memory_read=00000000 store_data=00000400 write_addr=13 write_data=fffffa12
+[3150 ns] PC=00400248 INST=8d54002c
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=0000002c ALU=1000002c
+  memory_read=00000800 store_data=00000400 write_addr=20 write_data=00000800
+[3170 ns] PC=0040024c INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3190 ns] PC=00400250 INST=01b46822
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100010 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=fffffa12 B=00000800 ALU=fffff212
+  memory_read=00000000 store_data=00000800 write_addr=13 write_data=fffff212
+[3210 ns] PC=00400254 INST=018d6026
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100110 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=12 rt=13 rd=12 A=f213ffff B=fffff212 ALU=0dec0ded
+  memory_read=00000000 store_data=fffff212 write_addr=12 write_data=0dec0ded
+[3230 ns] PC=00400258 INST=200d0000
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=13 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=fffff212 write_addr=13 write_data=00000000
+[3250 ns] PC=0040025c INST=8d540010
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000010 ALU=10000010
+  memory_read=00000010 store_data=00000800 write_addr=20 write_data=00000010
+[3270 ns] PC=00400260 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3290 ns] PC=00400264 INST=01b46820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=00000000 B=00000010 ALU=00000010
+  memory_read=00000000 store_data=00000010 write_addr=13 write_data=00000010
+[3310 ns] PC=00400268 INST=8d540028
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000028 ALU=10000028
+  memory_read=00000400 store_data=00000010 write_addr=20 write_data=00000400
+[3330 ns] PC=0040026c INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3350 ns] PC=00400270 INST=01b46820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=00000010 B=00000400 ALU=00000410
+  memory_read=00000000 store_data=00000400 write_addr=13 write_data=00000410
+[3370 ns] PC=00400274 INST=8d540034
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000034 ALU=10000034
+  memory_read=00002000 store_data=00000400 write_addr=20 write_data=00002000
+[3390 ns] PC=00400278 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3410 ns] PC=0040027c INST=01b46820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=00000410 B=00002000 ALU=00002410
+  memory_read=00000000 store_data=00002000 write_addr=13 write_data=00002410
+[3430 ns] PC=00400280 INST=8d54003c
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=0000003c ALU=1000003c
+  memory_read=00008000 store_data=00002000 write_addr=20 write_data=00008000
+[3450 ns] PC=00400284 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3470 ns] PC=00400288 INST=01b46820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=00002410 B=00008000 ALU=0000a410
+  memory_read=00000000 store_data=00008000 write_addr=13 write_data=0000a410
+[3490 ns] PC=0040028c INST=8d540040
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000040 ALU=10000040
+  memory_read=00010000 store_data=00008000 write_addr=20 write_data=00010000
+[3510 ns] PC=00400290 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3530 ns] PC=00400294 INST=01b46820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=0000a410 B=00010000 ALU=0001a410
+  memory_read=00000000 store_data=00010000 write_addr=13 write_data=0001a410
+[3550 ns] PC=00400298 INST=8d540054
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000054 ALU=10000054
+  memory_read=00200000 store_data=00010000 write_addr=20 write_data=00200000
+[3570 ns] PC=0040029c INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3590 ns] PC=004002a0 INST=01b46820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=0001a410 B=00200000 ALU=0021a410
+  memory_read=00000000 store_data=00200000 write_addr=13 write_data=0021a410
+[3610 ns] PC=004002a4 INST=8d540064
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000064 ALU=10000064
+  memory_read=02000000 store_data=00200000 write_addr=20 write_data=02000000
+[3630 ns] PC=004002a8 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3650 ns] PC=004002ac INST=01b46820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=0021a410 B=02000000 ALU=0221a410
+  memory_read=00000000 store_data=02000000 write_addr=13 write_data=0221a410
+[3670 ns] PC=004002b0 INST=8d540068
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000068 ALU=10000068
+  memory_read=04000000 store_data=02000000 write_addr=20 write_data=04000000
+[3690 ns] PC=004002b4 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3710 ns] PC=004002b8 INST=01b46820
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=20 rd=13 A=0221a410 B=04000000 ALU=0621a410
+  memory_read=00000000 store_data=04000000 write_addr=13 write_data=0621a410
+[3730 ns] PC=004002bc INST=8d540074
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000074 ALU=10000074
+  memory_read=20000000 store_data=04000000 write_addr=20 write_data=20000000
+[3750 ns] PC=004002c0 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3770 ns] PC=004002c4 INST=200e0000
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=14 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=xxxxxxxx write_addr=14 write_data=00000000
+[3790 ns] PC=004002c8 INST=8d540000
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000000 ALU=10000000
+  memory_read=00000001 store_data=20000000 write_addr=20 write_data=00000001
+[3810 ns] PC=004002cc INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3830 ns] PC=004002d0 INST=01d47020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=14 rt=20 rd=14 A=00000000 B=00000001 ALU=00000001
+  memory_read=00000000 store_data=00000001 write_addr=14 write_data=00000001
+[3850 ns] PC=004002d4 INST=8d540010
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000010 ALU=10000010
+  memory_read=00000010 store_data=00000001 write_addr=20 write_data=00000010
+[3870 ns] PC=004002d8 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3890 ns] PC=004002dc INST=01d47020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=14 rt=20 rd=14 A=00000001 B=00000010 ALU=00000011
+  memory_read=00000000 store_data=00000010 write_addr=14 write_data=00000011
+[3910 ns] PC=004002e0 INST=8d540014
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000014 ALU=10000014
+  memory_read=00000020 store_data=00000010 write_addr=20 write_data=00000020
+[3930 ns] PC=004002e4 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[3950 ns] PC=004002e8 INST=01d47020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=14 rt=20 rd=14 A=00000011 B=00000020 ALU=00000031
+  memory_read=00000000 store_data=00000020 write_addr=14 write_data=00000031
+[3970 ns] PC=004002ec INST=8d540020
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000020 ALU=10000020
+  memory_read=00000100 store_data=00000020 write_addr=20 write_data=00000100
+[3990 ns] PC=004002f0 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[4010 ns] PC=004002f4 INST=01d47020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=14 rt=20 rd=14 A=00000031 B=00000100 ALU=00000131
+  memory_read=00000000 store_data=00000100 write_addr=14 write_data=00000131
+[4030 ns] PC=004002f8 INST=8d540028
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000028 ALU=10000028
+  memory_read=00000400 store_data=00000100 write_addr=20 write_data=00000400
+[4050 ns] PC=004002fc INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[4070 ns] PC=00400300 INST=01d47020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=14 rt=20 rd=14 A=00000131 B=00000400 ALU=00000531
+  memory_read=00000000 store_data=00000400 write_addr=14 write_data=00000531
+[4090 ns] PC=00400304 INST=8d540030
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000030 ALU=10000030
+  memory_read=00001000 store_data=00000400 write_addr=20 write_data=00001000
+[4110 ns] PC=00400308 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[4130 ns] PC=0040030c INST=01d47020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=14 rt=20 rd=14 A=00000531 B=00001000 ALU=00001531
+  memory_read=00000000 store_data=00001000 write_addr=14 write_data=00001531
+[4150 ns] PC=00400310 INST=8d540034
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000034 ALU=10000034
+  memory_read=00002000 store_data=00001000 write_addr=20 write_data=00002000
+[4170 ns] PC=00400314 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[4190 ns] PC=00400318 INST=01d47020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=14 rt=20 rd=14 A=00001531 B=00002000 ALU=00003531
+  memory_read=00000000 store_data=00002000 write_addr=14 write_data=00003531
+[4210 ns] PC=0040031c INST=8d540038
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000038 ALU=10000038
+  memory_read=00004000 store_data=00002000 write_addr=20 write_data=00004000
+[4230 ns] PC=00400320 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[4250 ns] PC=00400324 INST=01d47020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=14 rt=20 rd=14 A=00003531 B=00004000 ALU=00007531
+  memory_read=00000000 store_data=00004000 write_addr=14 write_data=00007531
+[4270 ns] PC=00400328 INST=8d54003c
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=0000003c ALU=1000003c
+  memory_read=00008000 store_data=00004000 write_addr=20 write_data=00008000
+[4290 ns] PC=0040032c INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[4310 ns] PC=00400330 INST=01d47020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=14 rt=20 rd=14 A=00007531 B=00008000 ALU=0000f531
+  memory_read=00000000 store_data=00008000 write_addr=14 write_data=0000f531
+[4330 ns] PC=00400334 INST=8d540060
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000060 ALU=10000060
+  memory_read=01000000 store_data=00008000 write_addr=20 write_data=01000000
+[4350 ns] PC=00400338 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[4370 ns] PC=0040033c INST=01d47020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=14 rt=20 rd=14 A=0000f531 B=01000000 ALU=0100f531
+  memory_read=00000000 store_data=01000000 write_addr=14 write_data=0100f531
+[4390 ns] PC=00400340 INST=8d540068
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000068 ALU=10000068
+  memory_read=04000000 store_data=01000000 write_addr=20 write_data=04000000
+[4410 ns] PC=00400344 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[4430 ns] PC=00400348 INST=01d47020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=14 rt=20 rd=14 A=0100f531 B=04000000 ALU=0500f531
+  memory_read=00000000 store_data=04000000 write_addr=14 write_data=0500f531
+[4450 ns] PC=0040034c INST=8d54006c
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=0000006c ALU=1000006c
+  memory_read=08000000 store_data=04000000 write_addr=20 write_data=08000000
+[4470 ns] PC=00400350 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[4490 ns] PC=00400354 INST=01d47020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=14 rt=20 rd=14 A=0500f531 B=08000000 ALU=0d00f531
+  memory_read=00000000 store_data=08000000 write_addr=14 write_data=0d00f531
+[4510 ns] PC=00400358 INST=8d540070
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000070 ALU=10000070
+  memory_read=10000000 store_data=08000000 write_addr=20 write_data=10000000
+[4530 ns] PC=0040035c INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[4550 ns] PC=00400360 INST=01d47020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=14 rt=20 rd=14 A=0d00f531 B=10000000 ALU=1d00f531
+  memory_read=00000000 store_data=10000000 write_addr=14 write_data=1d00f531
+[4570 ns] PC=00400364 INST=8d540074
+  reg_dst=0 reg_write=1 alu_src=1 alu_func=100000 mem_read=1 mem_write=0 mem_to_reg=1
+  rs=10 rt=20 rd=0 A=10000000 B=00000074 ALU=10000074
+  memory_read=20000000 store_data=10000000 write_addr=20 write_data=20000000
+[4590 ns] PC=00400368 INST=00000020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+[4610 ns] PC=0040036c INST=01d47020
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=14 rt=20 rd=14 A=1d00f531 B=20000000 ALU=3d00f531
+  memory_read=00000000 store_data=20000000 write_addr=14 write_data=3d00f531
+[4630 ns] PC=00400370 INST=01ae6827
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100111 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=13 rt=14 rd=13 A=0621a410 B=3d00f531 ALU=c0de0ace
+  memory_read=00000000 store_data=3d00f531 write_addr=13 write_data=c0de0ace
+[4650 ns] PC=00400374 INST=01ce7026
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100110 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=14 rt=14 rd=14 A=3d00f531 B=3d00f531 ALU=00000000
+  memory_read=00000000 store_data=3d00f531 write_addr=14 write_data=00000000
+[4670 ns] PC=00400378 INST=014a5026
+  reg_dst=1 reg_write=1 alu_src=0 alu_func=100110 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=10 rt=10 rd=10 A=10000000 B=10000000 ALU=00000000
+  memory_read=00000000 store_data=10000000 write_addr=10 write_data=00000000
+[4690 ns] PC=0040037c INST=00000000
+  reg_dst=0 reg_write=0 alu_src=0 alu_func=100000 mem_read=0 mem_write=0 mem_to_reg=0
+  rs=0 rt=0 rd=0 A=00000000 B=00000000 ALU=00000000
+  memory_read=00000000 store_data=00000000 write_addr=0 write_data=00000000
+==========================================
+FINAL REGISTER VALUES AT 5000 ns
+==========================================
+R[0] = 00000000 (architectural zero)
+R[1] = xxxxxxxx
+R[2] = xxxxxxxx
+R[3] = xxxxxxxx
+R[4] = xxxxxxxx
+R[5] = xxxxxxxx
+R[6] = xxxxxxxx
+R[7] = xxxxxxxx
+R[8] = xxxxxxxx
+R[9] = xxxxxxxx
+R[10] = 00000000
+R[11] = 1ab00003
+R[12] = 0dec0ded
+R[13] = c0de0ace
+R[14] = 00000000
+R[15] = xxxxxxxx
+R[16] = xxxxxxxx
+R[17] = xxxxxxxx
+R[18] = xxxxxxxx
+R[19] = xxxxxxxx
+R[20] = 20000000
+R[21] = xxxxxxxx
+R[22] = xxxxxxxx
+R[23] = xxxxxxxx
+R[24] = xxxxxxxx
+R[25] = xxxxxxxx
+R[26] = xxxxxxxx
+R[27] = xxxxxxxx
+R[28] = xxxxxxxx
+R[29] = xxxxxxxx
+R[30] = xxxxxxxx
+R[31] = xxxxxxxx
+==========================================
+FINAL BENCHMARK CHECKS
+PASS: R[10] t2 | actual=00000000 expected=00000000
+PASS: R[11] t3 | actual=1ab00003 expected=1ab00003
+PASS: R[12] t4 | actual=0dec0ded expected=0dec0ded
+PASS: R[13] t5 | actual=c0de0ace expected=c0de0ace
+PASS: R[14] t6 | actual=00000000 expected=00000000
+PASS: R[20] s4 | actual=20000000 expected=20000000
+==========================================
+Total Tests : 9
+Passed      : 9
+Failed      : 0
+==========================================
+ALL 9 BENCHMARK CHECKS PASSED
+C:\Users\alger\Desktop\COE181\coe181-mips-laboratory\LAB9\testbench.v:137: $finish called at 5000000 (1ps)
